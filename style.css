@@ -246,3 +246,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .mi-tags a:hover { background: var(--bg); }
 @media (max-width: 1000px) { .mi-read, .mi-grid { grid-template-columns: repeat(2, 1fr); } .mi-style { grid-template-columns: 1fr 1fr; } .mi-hero img { height: 400px; } }
 @media (max-width: 720px) { .mi-read, .mi-grid, .mi-hoods, .mi-style { grid-template-columns: 1fr; } .mi-hero-t { padding: 60px 22px 22px; } }
+
+/* veredito */
+.ver { position: absolute; top: 14px; left: 14px; font-size: 10px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; padding: 5px 12px; border-radius: 20px; background: var(--white); color: var(--ink); }
+.ver.apostar { background: var(--ink); color: var(--white); }
+.ver.adaptar { background: var(--sand); color: var(--white); }
+.ver.observar { background: var(--white); color: var(--mute); }
+.ver.nao { background: var(--linen); color: var(--mute); }
+.take.verdict { background: var(--bg); border-left-color: var(--ink); }
+.take.verdict.adaptar { border-left-color: var(--sand); }
+.take.verdict.observar, .take.verdict.nao { border-left-color: var(--stone); }

@@ -92,15 +92,18 @@
     window.__drawNews = drawNews;
     drawNews();
 
-    // Tendências
-    const SIG = { "": "Todas", forte: "Fortes", emergente: "Emergentes", saindo: "Saindo" };
+    // Tendências (com veredito do diretor criativo)
+    const VER = { "": "Todas", apostar: "Apostar", adaptar: "Adaptar", observar: "Observar", nao: "Não é para nós" };
+    const ORD = { apostar: 0, adaptar: 1, observar: 2, nao: 3 };
+    const tsorted = [...trends].sort((a, b) => (ORD[a.veredito] ?? 9) - (ORD[b.veredito] ?? 9));
     let sig = "";
     const drawTrends = () => {
-      $("#sigchips").innerHTML = Object.keys(SIG).map((s) => `<button data-sig="${s}" class="${s === sig ? "on" : ""}">${SIG[s]}</button>`).join("");
-      $("#trends").innerHTML = trends.filter((t) => !sig || t.sinal === sig).map((t) => `<div class="trend">
-        <div class="img">${safeImg(t.image) ? `<img loading="lazy" src="${safeImg(t.image)}" alt="">` : ""}<span class="sig ${esc(t.sinal)}">${esc(t.sinal)}</span></div>
-        <span class="kicker">${esc(t.tipo)}</span><h4>${esc(t.nome)}</h4><p>${esc(t.descricao)}</p>
-        ${t.para_hstudio ? `<div class="take"><b>Para a HStudio</b>${esc(t.para_hstudio)}</div>` : ""}
+      $("#sigchips").innerHTML = Object.keys(VER).filter((s) => !s || trends.some((t) => t.veredito === s)).map((s) => `<button data-sig="${s}" class="${s === sig ? "on" : ""}">${VER[s]}</button>`).join("");
+      $("#trends").innerHTML = tsorted.filter((t) => !sig || t.veredito === sig).map((t) => `<div class="trend">
+        <div class="img">${safeImg(t.image) ? `<img loading="lazy" src="${safeImg(t.image)}" alt="">` : ""}${t.veredito ? `<span class="ver ${esc(t.veredito)}">${esc(VER[t.veredito] || t.veredito)}</span>` : ""}</div>
+        <span class="kicker">${esc(t.tipo)} · sinal ${esc(t.sinal)}</span><h4>${esc(t.nome)}</h4><p>${esc(t.descricao)}</p>
+        ${t.porque ? `<div class="take verdict ${esc(t.veredito)}"><b>Leitura HStudio: ${esc(VER[t.veredito] || "")}</b>${esc(t.porque)}</div>` : ""}
+        ${t.para_hstudio ? `<div class="take"><b>Como testar</b>${esc(t.para_hstudio)}</div>` : ""}
         <ul class="ev">${(t.evidencias || []).map((e) => `<li><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a> · ${esc(e.fonte)}</li>`).join("")}</ul>
       </div>`).join("") || `<p class="empty">Sem tendências.</p>`;
     };

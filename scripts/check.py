@@ -74,6 +74,10 @@ def main(out, data_dir=None, only_check=False):
                     if tg not in TAGS:
                         erros.append(f"noticias[{i}] tag invalida: {tg}")
     imgs = [n.get("image") for n in dados.get("noticias", [])] + [x.get("image") for x in (dados.get("tendencias") or {}).get("tendencias", [])]
+    VERS = {"apostar", "adaptar", "observar", "nao"}
+    for i, tt in enumerate((dados.get("tendencias") or {}).get("tendencias", [])):
+        if tt.get("veredito") not in VERS or not tt.get("porque"):
+            erros.append(f"tendencias[{i}] sem veredito/porque valido ({tt.get('nome')})")
     mi = dados.get("miami") or {}
     imgs += [(mi.get("capa") or {}).get("image")] + [x.get("image") for x in mi.get("pessoas", []) + mi.get("predios", [])]
     for im in filter(None, imgs):
