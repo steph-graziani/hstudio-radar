@@ -6,7 +6,7 @@
     "url": "https://www.minotti.com",
     "news_url": "https://www.minotti.com/en/news",
     "miami_presence": true,
-    "why": "Principal referência de sofá e living de luxo para o nosso cliente. Flagship no Miami Design District (3801 NE 2nd Ave)."
+    "why": "Principal referência de sofá e living de luxo para o nosso cliente. Flagship no Miami Design District (3801 NE 2nd Ave). Construir em cima dos lançamentos da Minotti é aposta segura no nosso mercado."
   },
   {
     "name": "B&B Italia",
@@ -315,94 +315,22 @@
     "why": "Forma orgânica e reedição de clássicos, muito usada por designers em projeto residencial."
   },
   {
-    "name": "Etel",
-    "country": "Brasil",
-    "segment": "Design brasileiro autoral em madeira",
-    "url": "https://www.etel.com.br",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Principal marca de design brasileiro autoral no exterior, referência de madeira e de como vender Brasil lá fora."
-  },
-  {
     "name": "Artefacto",
-    "country": "Brasil",
+    "country": "",
     "segment": "Móveis de alto padrão, living e área externa",
     "url": "https://www.artefacto.com",
     "news_url": null,
     "miami_presence": null,
-    "why": "Concorrente brasileiro que já atua nos EUA com o mesmo perfil de cliente de condomínio."
-  },
-  {
-    "name": "Jader Almeida",
-    "country": "Brasil",
-    "segment": "Design brasileiro autoral, madeira maciça",
-    "url": "https://www.jaderalmeida.com",
-    "news_url": null,
-    "miami_presence": false,
-    "why": "Design brasileiro em madeira com distribuição em mais de 30 países. O site diz que a chegada a Miami está prevista para 2027."
-  },
-  {
-    "name": "Sollos",
-    "country": "Brasil",
-    "segment": "Móveis de design em madeira, interno e externo",
-    "url": "https://sollos.com.br",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Fabricante brasileiro de madeira com desenho contemporâneo, referência de acabamento e fornecedor possível."
+    "why": "Uma das marcas mais fortes no mercado de Miami, no mesmo cliente de condomínio de luxo."
   },
   {
     "name": "Tidelli",
-    "country": "Brasil",
+    "country": "",
     "segment": "Móveis de área externa de alto padrão",
     "url": "https://www.tidelli.com",
     "news_url": null,
     "miami_presence": true,
-    "why": "Marca brasileira forte em outdoor de luxo nos EUA. Loja exclusiva em Miami (3650 N Miami Ave)."
-  },
-  {
-    "name": "Breton",
-    "country": "Brasil",
-    "segment": "Móveis e decoração de alto padrão",
-    "url": "https://www.breton.co",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Varejo brasileiro de alto padrão, mostra o que o cliente de luxo no Brasil está comprando."
-  },
-  {
-    "name": "Dpot",
-    "country": "Brasil",
-    "segment": "Design brasileiro, reedições e autorais",
-    "url": "https://dpot.com.br",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Reedita mestres do design brasileiro (modernismo), referência de linguagem nacional."
-  },
-  {
-    "name": "Saccaro",
-    "country": "Brasil",
-    "segment": "Móveis de alto padrão, interno e externo",
-    "url": "https://www.saccaro.com.br",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Fabricante brasileiro grande com presença internacional, compete no mesmo tipo de produto."
-  },
-  {
-    "name": "Butzke",
-    "country": "Brasil",
-    "segment": "Móveis de madeira para área externa",
-    "url": "https://www.butzke.com.br",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Madeira maciça brasileira com desenho autoral, referência para outdoor e madeira."
-  },
-  {
-    "name": "Lattoog",
-    "country": "Brasil",
-    "segment": "Design brasileiro de estofados e móveis autorais",
-    "url": "https://lattoog.com",
-    "news_url": null,
-    "miami_presence": null,
-    "why": "Marca brasileira de design autoral, bom termômetro do que os designers no Brasil estão lançando."
+    "why": "Outdoor de luxo com loja exclusiva em Miami (3650 N Miami Ave)."
   },
   {
     "name": "Boca do Lobo",

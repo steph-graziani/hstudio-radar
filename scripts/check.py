@@ -20,6 +20,22 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PROIBIDO = re.compile(r"\b(claude|anthropic|chatgpt|gerad[oa] por ia|feito com ia|intelig[eê]ncia artificial|gileno|isidro|sofinatti|tumar|arbosso|lumar)\b", re.I)
 TAGS = {"sofa", "poltrona", "mesa", "aparador", "cama", "material", "cor", "miami", "tarifa"}
 REL = {"alta", "media", "arquivo"}
+# filtro de foco (Steph, 08/12): o site e sobre Miami/EUA e o nosso cliente; nada de tendencia/mercado do Brasil
+# nem afirmacao interna sem base. Vale para todo texto, menos nome de fonte, links e imagem.
+FORA_DO_FOCO = re.compile(r"brasil|brazil|s[aã]o paulo|nossos fornecedores|despachante|j[aá] fazemos|mais pedid", re.I)
+PULA = {"source", "url", "news_url", "image", "title_original", "fonte"}
+
+
+def textos(o, chave=""):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k not in PULA:
+                yield from textos(v, k)
+    elif isinstance(o, list):
+        for v in o:
+            yield from textos(v, chave)
+    elif isinstance(o, str):
+        yield chave, o
 
 
 def main(out, data_dir=None, only_check=False):
@@ -70,6 +86,11 @@ def main(out, data_dir=None, only_check=False):
     texto = json.dumps(dados, ensure_ascii=False)
     for m in set(PROIBIDO.findall(texto)):
         erros.append(f"texto proibido para o time: '{m}'")
+    for nome, d in dados.items():
+        for k, v in textos(d):
+            m = FORA_DO_FOCO.search(v)
+            if m:
+                erros.append(f"fora do foco em {nome}.{k}: '{m.group(0)}' -> {v[:90]}")
     if "—" in texto:
         avisos.append("tem travessao (—) em algum texto")
 
