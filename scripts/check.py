@@ -22,7 +22,7 @@ TAGS = {"sofa", "poltrona", "mesa", "aparador", "cama", "material", "cor", "miam
 REL = {"alta", "media", "arquivo"}
 # filtro de foco (Steph, 08/12): o site e sobre Miami/EUA e o nosso cliente; nada de tendencia/mercado do Brasil
 # nem afirmacao interna sem base. Vale para todo texto, menos nome de fonte, links e imagem.
-FORA_DO_FOCO = re.compile(r"brasil|brazil|s[aã]o paulo|nossos fornecedores|despachante|j[aá] fazemos|mais pedid", re.I)
+FORA_DO_FOCO = re.compile(r"brasil|brazil|s[aã]o paulo|nossos fornecedores|despachante|j[aá] fazemos|j[aá] estamos|mais pedid|guia de estabilidade", re.I)
 PULA = {"source", "url", "news_url", "image", "title_original", "fonte"}
 
 
