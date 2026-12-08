@@ -84,7 +84,7 @@
         <div class="when">${esc(fmt(a.next_deadline))}<small>${d != null && d >= 0 ? `faltam ${d} dias` : past ? "prazo passou" : ""}${a.deadline_status ? " · " + esc(a.deadline_status) : ""}</small></div>
         <div><h4><a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a></h4>
           <p>${esc(a.organizer)} · ${esc(a.categories_relevant)}</p>
-          <p><b>Quem pode:</b> ${esc(a.eligibility)}</p>
+          ${a.eligibility ? `<p><b>Quem pode:</b> ${esc(a.eligibility)}</p>` : ""}
           <p>${esc(a.why)}</p></div>
         <div class="side">${d != null && d >= 0 && d <= 45 ? `<span class="badge soon">prazo próximo</span><br>` : ""}<span class="badge ${esc(a.prestige)}">prestígio ${esc(a.prestige)}</span><br>${a.entry_fee ? `inscrição: ${esc(a.entry_fee)}` : ""}</div>
       </div>`;
