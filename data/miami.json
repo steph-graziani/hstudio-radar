@@ -1,0 +1,243 @@
+{
+  "atualizado": "2026-12-08",
+  "capa": {
+    "image": "data/img/miami_cma.jpg",
+    "credito": "CMA Design Studio, Coral Gables",
+    "url": "https://cma.design/",
+    "titulo": "Tudo começa pela arquitetura",
+    "texto": "Em Miami, os prédios de marca e as casas de arquiteto definem cor, forma e material. O interior vem atrás para combinar. É daqui que a criação parte."
+  },
+  "leitura": [
+    {
+      "titulo": "Mercado que muda rápido",
+      "texto": "Quem está em alta hoje não estava há cinco anos. O interior design ficou pulverizado em estúdios menores e independentes, sem um nome que domine tudo."
+    },
+    {
+      "titulo": "O cliente vive no hotel de luxo",
+      "texto": "Ritz-Carlton, Rosewood, Four Seasons, St. Regis, Waldorf Astoria. Quem compra num prédio de marca quer viver em casa o lifestyle daquele hotel."
+    },
+    {
+      "titulo": "Mercado regional",
+      "texto": "Miami absorve pouca tendência europeia direto. Vale olhar o que está entrando nesses condomínios e nas casas novas."
+    },
+    {
+      "titulo": "Conforto acima de tudo",
+      "texto": "O cliente americano quer tudo confortável. Profundidade e maciez decidem a venda tanto quanto o desenho."
+    }
+  ],
+  "estilo": [
+    {
+      "nome": "Tropical modern",
+      "texto": "Casa integrada ao jardim, muita madeira, beirais largos e brises. O estilo que mais aparece nas casas novas, muito próximo do modernismo brasileiro."
+    },
+    {
+      "nome": "Travertino com madeira clara",
+      "texto": "Combinação muito presente nos interiores novos. Pedra clara e porosa com madeira de tom natural."
+    },
+    {
+      "nome": "Vidro grosso",
+      "texto": "Vidro espesso e fundido aparece cada vez mais em mesas e peças de destaque."
+    },
+    {
+      "nome": "Praia urbana",
+      "texto": "Tons pastel e azul. Verde menta em alta na Flórida."
+    },
+    {
+      "nome": "Geometria e simetria",
+      "texto": "Formas geométricas e composição simétrica agradam sempre, inclusive em tapete. Menos maximalismo, nada étnico."
+    }
+  ],
+  "pessoas": [
+    {
+      "nome": "CMA Design Studio",
+      "pessoa": "Cesar Molina",
+      "tipo": "Arquitetura e interiores",
+      "cidade": "Coral Gables",
+      "texto": "Arquitetura, planejamento e interiores. A referência do tropical modern nas casas de alto padrão de Miami.",
+      "url": "https://cma.design/",
+      "image": "data/img/miami_cma.jpg"
+    },
+    {
+      "nome": "Tamara Feldman Design Studio",
+      "pessoa": "Tamara Feldman",
+      "tipo": "Interiores",
+      "cidade": "Miami",
+      "texto": "Uma das designers mais em alta hoje. Linguagem com influência do México e das linhas limpas do Japão.",
+      "url": "https://www.tamarafeldman.com/",
+      "image": "data/img/miami_tamarafeldman.jpg"
+    },
+    {
+      "nome": "Britto Charette",
+      "pessoa": "",
+      "tipo": "Interiores",
+      "cidade": "Miami",
+      "texto": "Escritório de interiores residenciais de luxo, muito forte em Miami.",
+      "url": "https://www.brittocharette.com/",
+      "image": ""
+    },
+    {
+      "nome": "Design Solutions",
+      "pessoa": "Luciana Fragali",
+      "tipo": "Interiores",
+      "cidade": "Miami",
+      "texto": "Estúdio de interiores de Miami.",
+      "url": "https://ds-miami.com/",
+      "image": ""
+    },
+    {
+      "nome": "Arquitectonica",
+      "pessoa": "",
+      "tipo": "Arquitetura",
+      "cidade": "Miami",
+      "texto": "Escritório nascido em Miami, com projetos no mundo todo. Arquitetura do St. Regis Residences Sunny Isles.",
+      "url": "https://arquitectonica.com/",
+      "image": ""
+    },
+    {
+      "nome": "BAMO",
+      "pessoa": "",
+      "tipo": "Interiores",
+      "cidade": "",
+      "texto": "Interiores do Waldorf Astoria Residences Pompano Beach.",
+      "url": "https://bamo.com/",
+      "image": "data/img/miami_bamo.jpg"
+    },
+    {
+      "nome": "Anastassiadis",
+      "pessoa": "",
+      "tipo": "Interiores",
+      "cidade": "",
+      "texto": "Interiores do St. Regis Residences Sunny Isles.",
+      "url": "",
+      "image": ""
+    },
+    {
+      "nome": "Nichols Architects",
+      "pessoa": "",
+      "tipo": "Arquitetura",
+      "cidade": "",
+      "texto": "Arquitetura do Waldorf Astoria Residences Pompano Beach.",
+      "url": "",
+      "image": ""
+    }
+  ],
+  "predios": [
+    {
+      "nome": "Rosewood Residences Hillsboro Beach",
+      "local": "Hillsboro Beach",
+      "ficha": [
+        "Frente para o mar, na Hillsboro Mile"
+      ],
+      "url": "https://residenceshillsborobeach.com/",
+      "image": "data/img/miami_rosewood_hillsboro.jpg"
+    },
+    {
+      "nome": "St. Regis Residences Sunny Isles Beach",
+      "local": "Sunny Isles Beach",
+      "ficha": [
+        "Arquitetura: Arquitectonica",
+        "Interiores: Anastassiadis",
+        "Residências a partir de US$ 5,1 mi"
+      ],
+      "url": "https://srresidencessunnyislesbeach.com/",
+      "image": ""
+    },
+    {
+      "nome": "Waldorf Astoria Residences Pompano Beach",
+      "local": "Pompano Beach",
+      "ficha": [
+        "Related Group e Merrimac Ventures",
+        "Arquitetura: Nichols Architects",
+        "Interiores: BAMO"
+      ],
+      "url": "https://waldorfpompanoresidence.com/",
+      "image": ""
+    },
+    {
+      "nome": "The Ritz-Carlton Yacht Collection",
+      "local": "Iates",
+      "ficha": [
+        "O mesmo cliente dos prédios de marca, no mar"
+      ],
+      "url": "https://www.ritzcarltonyachtcollection.com/",
+      "image": ""
+    },
+    {
+      "nome": "Four Seasons Palm Beach",
+      "local": "Palm Beach",
+      "ficha": [
+        "Hotel de luxo de referência do cliente"
+      ],
+      "url": "https://www.fourseasons.com/palmbeach/",
+      "image": ""
+    }
+  ],
+  "bairros": [
+    {
+      "regiao": "Sul",
+      "nomes": [
+        "Coral Gables",
+        "Cocoplum",
+        "Coconut Grove",
+        "Pinecrest"
+      ],
+      "texto": "Casas grandes, muito verde, onde o tropical modern mais aparece."
+    },
+    {
+      "regiao": "Ilhas e praias",
+      "nomes": [
+        "Ilhas de Miami Beach",
+        "La Gorce",
+        "Indian Creek",
+        "Bay Harbor",
+        "Bal Harbour",
+        "Sunny Isles",
+        "Golden Beach"
+      ],
+      "texto": "Tudo perto da água é o mais caro. Casas de frente para a baía ou o mar e os prédios de marca."
+    }
+  ],
+  "vendas": {
+    "texto": "Para ver arquitetura e preço: no Zillow, filtrar vendidos nos últimos 18 meses acima de US$ 5 a 10 mi nesses bairros.",
+    "url": "https://www.zillow.com/",
+    "exemplos": [
+      {
+        "endereco": "291 Costanera Rd",
+        "bairro": "Coral Gables",
+        "valor": "US$ 17,4 mi"
+      },
+      {
+        "endereco": "255 Ocean Blvd",
+        "bairro": "Golden Beach",
+        "valor": "US$ 69,5 mi"
+      }
+    ]
+  },
+  "tapetes": [
+    {
+      "nome": "The Rug Company",
+      "texto": "Tapetes feitos à mão, com coleções assinadas por designers. A referência de luxo em tapete. No site, Shag Mohair a partir de US$ 2.400 e Sheared Mohair a partir de US$ 4.800 (dezembro de 2026).",
+      "url": "https://www.therugcompany.com/"
+    },
+    {
+      "nome": "STARK",
+      "texto": "A maior do mercado americano. Padrões icônicos, colaborações com designers e sob medida. Fundada em 1938.",
+      "url": "https://starkcarpet.com/"
+    },
+    {
+      "nome": "Atelier Février",
+      "texto": "Referência de desenho de tapete contemporâneo.",
+      "url": "https://www.atelierfevrier.com/"
+    },
+    {
+      "nome": "ERDEN",
+      "texto": "Referência de desenho de tapete contemporâneo.",
+      "url": "https://www.erden.studio/"
+    }
+  ],
+  "marcas": [
+    "Minotti",
+    "Artefacto",
+    "Holly Hunt"
+  ]
+}

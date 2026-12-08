@@ -11,7 +11,7 @@ REQ = {
     "noticias": ["date", "title", "source", "url", "category", "resumo"],
     "feiras": ["name", "city", "country", "start_date", "url", "relevance"],
     "concursos": ["name", "organizer", "url", "prestige"],
-    "concorrentes": ["name", "country", "url"],
+    "concorrentes": ["name", "url"],
     "fontes": ["name", "url"],
 }
 CATS = {"lancamento", "feira", "tendencia", "mercado", "imoveis", "concurso"}
@@ -58,6 +58,8 @@ def main(out, data_dir=None, only_check=False):
                     if tg not in TAGS:
                         erros.append(f"noticias[{i}] tag invalida: {tg}")
     imgs = [n.get("image") for n in dados.get("noticias", [])] + [x.get("image") for x in (dados.get("tendencias") or {}).get("tendencias", [])]
+    mi = dados.get("miami") or {}
+    imgs += [(mi.get("capa") or {}).get("image")] + [x.get("image") for x in mi.get("pessoas", []) + mi.get("predios", [])]
     for im in filter(None, imgs):
         if not re.match(r"^data/img/[\w.-]+$", im) or not (DATA / "img" / im.split("/")[-1]).exists():
             erros.append(f"imagem nao encontrada: {im}")

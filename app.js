@@ -1,5 +1,5 @@
 (function () {
-  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo"];
+  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo", "miami"];
   const CAT = { lancamento: "Lançamento", feira: "Feira", tendencia: "Tendência", mercado: "Mercado", imoveis: "Imóveis", concurso: "Concurso" };
   const TAG = { sofa: "Sofás", poltrona: "Poltronas", mesa: "Mesas", aparador: "Aparadores", cama: "Camas", material: "Materiais", cor: "Cor", miami: "Miami", tarifa: "Tarifas" };
   const D = {};
@@ -148,7 +148,25 @@
       </div>`;
     }).join("");
 
-    $("#brands").innerHTML = (D.concorrentes || []).map((b) => `<div class="brand-c"><h4>${esc(b.name)}</h4><p class="sub">${esc(b.country)} · ${esc(b.segment)}${b.miami_presence ? " · em Miami" : ""}</p><p>${esc(b.why)}</p>
+    // Miami
+    const M = D.miami || {};
+    const link = (u, t) => (u ? `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${t}</a>` : "");
+    const c = M.capa || {};
+    $("#mi-capa").innerHTML = c.titulo ? `<div class="mi-hero">${safeImg(c.image) ? `<img src="${safeImg(c.image)}" alt="">` : ""}
+      <div class="mi-hero-t"><h2>${esc(c.titulo)}</h2><p>${esc(c.texto)}</p>${c.credito ? `<small>${link(c.url, esc(c.credito))}</small>` : ""}</div></div>` : "";
+    $("#mi-leitura").innerHTML = (M.leitura || []).map((l) => `<div><h4>${esc(l.titulo)}</h4><p>${esc(l.texto)}</p></div>`).join("");
+    $("#mi-estilo").innerHTML = (M.estilo || []).map((e, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.nome)}</h4><p>${esc(e.texto)}</p></div>`).join("");
+    const card = (img, kick, title, sub, body, url) => `<div class="mi-card">${safeImg(img) ? `<div class="img"><img loading="lazy" src="${safeImg(img)}" alt=""></div>` : `<div class="img ph"><span>${esc(title)}</span></div>`}
+      <span class="kicker">${esc(kick)}</span><h4>${esc(title)}</h4>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}${body}${link(url, "Site")}</div>`;
+    $("#mi-pessoas").innerHTML = (M.pessoas || []).map((p) => card(p.image, p.tipo, p.nome, [p.pessoa, p.cidade].filter(Boolean).join(" · "), `<p>${esc(p.texto)}</p>`, p.url)).join("");
+    $("#mi-predios").innerHTML = (M.predios || []).map((p) => card(p.image, p.local, p.nome, "", `<ul>${(p.ficha || []).map((f) => `<li>${esc(f)}</li>`).join("")}</ul>`, p.url)).join("");
+    $("#mi-bairros").innerHTML = (M.bairros || []).map((b) => `<div><h4>${esc(b.regiao)}</h4><p class="names">${(b.nomes || []).map(esc).join(" · ")}</p><p>${esc(b.texto)}</p></div>`).join("");
+    const V = M.vendas || {};
+    $("#mi-vendas").innerHTML = V.texto ? `<p>${esc(V.texto)} ${link(V.url, "Zillow")}</p><div class="sales">${(V.exemplos || []).map((x) => `<div><b>${esc(x.valor)}</b><span>${esc(x.endereco)}, ${esc(x.bairro)}</span></div>`).join("")}</div>` : "";
+    $("#mi-tapetes").innerHTML = (M.tapetes || []).map((t) => `<div class="brand-c"><h4>${esc(t.nome)}</h4><p>${esc(t.texto)}</p>${link(t.url, "Site")}</div>`).join("");
+    $("#mi-marcas").innerHTML = (M.marcas || []).map((m) => `<a data-tab="marcas">${esc(m)}</a>`).join("");
+
+    $("#brands").innerHTML = (D.concorrentes || []).map((b) => `<div class="brand-c"><h4>${esc(b.name)}</h4><p class="sub">${[b.country, b.segment].filter(Boolean).map(esc).join(" · ")}${b.miami_presence ? " · em Miami" : ""}</p><p>${esc(b.why)}</p>
       <a href="${safeUrl(b.url)}" target="_blank" rel="noopener">Site</a>${b.news_url ? `<a href="${safeUrl(b.news_url)}" target="_blank" rel="noopener">Novidades</a>` : ""}</div>`).join("");
     $("#sources").innerHTML = (D.fontes || []).map((s) => `<div class="brand-c"><h4>${esc(s.name)}</h4><p>${esc(s.why)}</p><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">Abrir</a></div>`).join("");
   }
