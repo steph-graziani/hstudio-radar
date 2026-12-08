@@ -1,33 +1,46 @@
 (function () {
-  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes"];
+  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo"];
   const CAT = { lancamento: "Lançamento", feira: "Feira", tendencia: "Tendência", mercado: "Mercado", imoveis: "Imóveis", concurso: "Concurso" };
+  const TAG = { sofa: "Sofás", poltrona: "Poltronas", mesa: "Mesas", aparador: "Aparadores", cama: "Camas", material: "Materiais", cor: "Cor", miami: "Miami", tarifa: "Tarifas" };
   const D = {};
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "#");
+  const safeImg = (u) => (/^data\/img\/[\w.-]+$/.test(u || "") ? u : "");
   const MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  const MESL = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
   const parse = (s) => { if (!s) return null; const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d || 1); };
   const fmt = (s) => { const d = parse(s); return d ? `${d.getDate()} ${MES[d.getMonth()]} ${d.getFullYear()}` : "a confirmar"; };
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const days = (s) => { const d = parse(s); return d ? Math.round((d - today) / 86400000) : null; };
+  const dayBox = (s) => { const d = parse(s); return d ? `<b>${d.getDate()}</b><small>${MES[d.getMonth()]}</small>` : `<b>?</b><small>a confirmar</small>`; };
+  const rank = { alta: 0, media: 1, arquivo: 2 };
 
   Promise.all(FILES.map((f) => fetch(`data/${f}.json?v=${Date.now()}`).then((r) => (r.ok ? r.json() : null)).catch(() => null)))
-    .then((res) => { FILES.forEach((f, i) => (D[f] = res[i])); render(); });
+    .then((res) => { FILES.forEach((f, i) => (D[f] = res[i])); render(); route(); });
+  window.addEventListener("hashchange", () => route());
+
+  const state = { sel: "sel", tag: "", cat: "", q: "" };
 
   function newsCard(n) {
-    return `<article class="card">
-      <div class="meta"><span>${esc(fmt(n.date))}</span><span>·</span><span>${esc(n.source)}</span><span class="tag">${esc(CAT[n.category] || n.category)}</span></div>
+    const img = safeImg(n.image);
+    return `<article class="card ${img ? "" : "noimg"}">
+      ${img ? `<a class="img" href="${safeUrl(n.url)}" target="_blank" rel="noopener"><img loading="lazy" src="${img}" alt=""></a>` : ""}
+      <div class="meta">${n.relevancia === "alta" ? `<span class="star" title="Seleção HStudio"></span>` : ""}<span class="cat">${esc(CAT[n.category] || n.category)}</span><span>${esc(n.source)}</span><span>${esc(fmt(n.date))}</span></div>
       <h4><a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h4>
-      <p>${esc(n.resumo)}</p>
+      <p class="res">${esc(n.resumo)}</p>
       ${n.para_hstudio ? `<div class="take"><b>Para a HStudio</b>${esc(n.para_hstudio)}</div>` : ""}
+      ${(n.tags || []).length ? `<div class="tags">${n.tags.map((t) => `<span data-tagjump="${esc(t)}">${esc(TAG[t] || t)}</span>`).join("")}</div>` : ""}
     </article>`;
   }
 
   function render() {
     const ed = D.edicao || {};
-    $("#stamp").textContent = ed.data ? `Edição ${ed.numero || ""} · atualizado em ${fmt(ed.data)}` : "";
+    $("#stamp").textContent = ed.data ? `Edição ${ed.numero || ""} · ${fmt(ed.data)}` : "";
 
     const news = (D.noticias || []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    const sel = news.filter((n) => n.relevancia !== "arquivo");
+    const top = news.filter((n) => n.relevancia === "alta");
     const trends = (D.tendencias && D.tendencias.tendencias) || [];
     const fairs = (D.feiras || []).slice().sort((a, b) => (a.start_date || "9999").localeCompare(b.start_date || "9999"));
     const awards = (D.concursos || []).slice().sort((a, b) => {
@@ -36,72 +49,128 @@
       return ka - kb;
     });
 
-    // Resumo
-    $("#destaques").innerHTML = (ed.destaques || []).map((d) => `<div class="dest"><h4>${esc(d.titulo)}</h4><p>${esc(d.texto)}</p></div>`).join("");
-    const nextAwards = awards.filter((a) => (days(a.next_deadline) ?? -1) >= 0).slice(0, 5);
-    $("#r-concursos").innerHTML = nextAwards.length ? nextAwards.map((a) => `<div class="mini"><b>${esc(a.name)}</b><span>${esc(fmt(a.next_deadline))} · faltam ${days(a.next_deadline)} dias${a.deadline_status === "a confirmar" ? " · a confirmar" : ""}</span></div>`).join("") : `<p class="empty">Nenhum prazo confirmado à frente.</p>`;
-    const nextFairs = fairs.filter((f) => (days(f.end_date || f.start_date) ?? -1) >= 0).slice(0, 5);
-    $("#r-feiras").innerHTML = nextFairs.map((f) => `<div class="mini"><b>${esc(f.name)}</b><span>${esc(fmt(f.start_date))} · ${esc(f.city)}${f.date_status === "a confirmar" ? " · a confirmar" : ""}</span></div>`).join("") || `<p class="empty">Sem feiras cadastradas.</p>`;
-    $("#r-tend").innerHTML = trends.filter((t) => t.sinal === "forte").slice(0, 5).map((t) => `<div class="mini"><b>${esc(t.nome)}</b><span>${esc(t.tipo)}</span></div>`).join("") || `<p class="empty">Sem tendências cadastradas.</p>`;
-    $("#r-news").innerHTML = news.slice(0, 6).map(newsCard).join("");
+    // Capa
+    const design = (n) => ["lancamento", "feira", "tendencia"].includes(n.category) && safeImg(n.image);
+    const h = news.find((n) => n.url === ed.capa && safeImg(n.image)) || top.find(design) || news.find(design);
+    $("#hero").innerHTML = h ? `<div class="hero"><img src="${safeImg(h.image)}" alt=""><a class="cover" href="${safeUrl(h.url)}" target="_blank" rel="noopener"></a>
+      <div class="hero-in wrap"><span class="kicker">Capa · Edição ${esc(ed.numero || "")} · ${esc(fmt(ed.data))}</span><h1>${esc(h.title)}</h1><p>${esc(h.para_hstudio || h.resumo)}</p><div class="src">${esc(h.source)} · ${esc(fmt(h.date))}</div></div></div>` : "";
 
-    // Notícias com filtro
-    const cats = ["todas", ...Object.keys(CAT).filter((c) => news.some((n) => n.category === c))];
-    let cur = "todas";
-    $("#chips").innerHTML = cats.map((c) => `<button data-c="${c}" class="${c === cur ? "on" : ""}">${c === "todas" ? "Todas" : CAT[c]}</button>`).join("");
-    const drawNews = () => {
-      const q = ($("#q").value || "").toLowerCase().trim();
-      const list = news.filter((n) => (cur === "todas" || n.category === cur) && (!q || JSON.stringify(n).toLowerCase().includes(q)));
-      $("#news").innerHTML = list.map(newsCard).join("") || `<p class="empty">Nada encontrado.</p>`;
+    $("#destaques").innerHTML = (ed.destaques || []).map((d) => `<li><h4>${esc(d.titulo)}</h4><p>${esc(d.texto)}</p></li>`).join("");
+    $("#r-news").innerHTML = top.filter((n) => n !== h && design(n)).slice(0, 6).map(newsCard).join("");
+
+    const seen = new Set();
+    const strong = trends.filter((t) => t.sinal === "forte" && safeImg(t.image) && !seen.has(t.image) && seen.add(t.image));
+    $("#r-mood").innerHTML = strong.slice(0, 5).map((t) => `<a data-go="tendencias"><img loading="lazy" src="${safeImg(t.image)}" alt=""><span>${esc(t.nome)}</span></a>`).join("");
+
+    const nextAwards = awards.filter((a) => (days(a.next_deadline) ?? -1) >= 0).slice(0, 5);
+    $("#r-concursos").innerHTML = nextAwards.map((a) => { const d = days(a.next_deadline); return `<a class="ag" href="${safeUrl(a.url)}" target="_blank" rel="noopener"><div class="d">${dayBox(a.next_deadline)}</div><div><h5>${esc(a.name)}</h5><p>${a.deadline_status === "a confirmar" ? "data a confirmar" : "inscrição"}</p></div><span class="pill ${d <= 21 ? "hot" : ""}">${d === 0 ? "hoje" : `${d} dias`}</span></a>`; }).join("") || `<p class="empty">Nenhum prazo confirmado à frente.</p>`;
+    const nextFairs = fairs.filter((f) => (days(f.end_date || f.start_date) ?? -1) >= 0).slice(0, 5);
+    $("#r-feiras").innerHTML = nextFairs.map((f) => `<a class="ag" href="${safeUrl(f.url)}" target="_blank" rel="noopener"><div class="d">${dayBox(f.start_date)}</div><div><h5>${esc(f.name)}</h5><p>${esc(f.city)}${f.date_status === "a confirmar" ? " · a confirmar" : ""}</p></div><span class="pill ${esc(f.relevance)}">${esc(f.relevance)}</span></a>`).join("") || `<p class="empty">Sem feiras cadastradas.</p>`;
+
+    // Notícias
+    const pool = () => (state.sel === "sel" ? sel : news);
+    const drawChips = () => {
+      const p = pool();
+      const tc = Object.keys(TAG).map((t) => [t, p.filter((n) => (n.tags || []).includes(t)).length]).filter((x) => x[1]);
+      $("#tagchips").innerHTML = [`<button data-tag="" class="${!state.tag ? "on" : ""}">Tudo</button>`, ...tc.map(([t, c]) => `<button data-tag="${t}" class="${state.tag === t ? "on" : ""}">${TAG[t]}<small>${c}</small></button>`)].join("");
+      const cc = Object.keys(CAT).map((c) => [c, p.filter((n) => n.category === c).length]).filter((x) => x[1]);
+      $("#catchips").innerHTML = [`<button data-cat="" class="${!state.cat ? "on" : ""}">Todos</button>`, ...cc.map(([c, k]) => `<button data-cat="${c}" class="${state.cat === c ? "on" : ""}">${CAT[c]}<small>${k}</small></button>`)].join("");
+      [...$("#sel").children].forEach((b) => b.classList.toggle("on", b.dataset.s === state.sel));
     };
-    $("#chips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.c; [...$("#chips").children].forEach((x) => x.classList.toggle("on", x === b)); drawNews(); });
-    $("#q").addEventListener("input", drawNews);
+    const drawNews = () => {
+      drawChips();
+      const q = state.q.toLowerCase().trim();
+      let list = pool().filter((n) => (!state.tag || (n.tags || []).includes(state.tag)) && (!state.cat || n.category === state.cat) && (!q || JSON.stringify(n).toLowerCase().includes(q)));
+      if (state.sel === "sel") list = list.slice().sort((a, b) => (rank[a.relevancia] ?? 1) - (rank[b.relevancia] ?? 1) || (b.date || "").localeCompare(a.date || ""));
+      $("#news").innerHTML = list.map(newsCard).join("") || `<p class="empty">Nada com esse filtro.</p>`;
+      $("#count").textContent = `${list.length} ${list.length === 1 ? "notícia" : "notícias"}`;
+    };
+    $("#sel").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { state.sel = b.dataset.s; drawNews(); } });
+    $("#tagchips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { state.tag = b.dataset.tag; drawNews(); } });
+    $("#catchips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { state.cat = b.dataset.cat; drawNews(); } });
+    $("#q").addEventListener("input", (e) => { state.q = e.target.value; drawNews(); });
+    window.__drawNews = drawNews;
     drawNews();
 
-    $("#launch").innerHTML = news.filter((n) => n.category === "lancamento").map(newsCard).join("") || `<p class="empty">Sem lançamentos nesta edição.</p>`;
+    // Tendências
+    const SIG = { "": "Todas", forte: "Fortes", emergente: "Emergentes", saindo: "Saindo" };
+    let sig = "";
+    const drawTrends = () => {
+      $("#sigchips").innerHTML = Object.keys(SIG).map((s) => `<button data-sig="${s}" class="${s === sig ? "on" : ""}">${SIG[s]}</button>`).join("");
+      $("#trends").innerHTML = trends.filter((t) => !sig || t.sinal === sig).map((t) => `<div class="trend">
+        <div class="img">${safeImg(t.image) ? `<img loading="lazy" src="${safeImg(t.image)}" alt="">` : ""}<span class="sig ${esc(t.sinal)}">${esc(t.sinal)}</span></div>
+        <span class="kicker">${esc(t.tipo)}</span><h4>${esc(t.nome)}</h4><p>${esc(t.descricao)}</p>
+        ${t.para_hstudio ? `<div class="take"><b>Para a HStudio</b>${esc(t.para_hstudio)}</div>` : ""}
+        <ul class="ev">${(t.evidencias || []).map((e) => `<li><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a> · ${esc(e.fonte)}</li>`).join("")}</ul>
+      </div>`).join("") || `<p class="empty">Sem tendências.</p>`;
+    };
+    $("#sigchips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { sig = b.dataset.sig; drawTrends(); } });
+    drawTrends();
 
-    $("#trends").innerHTML = trends.map((t) => `<div class="trend">
-      <span class="sig ${esc(t.sinal)}">${esc(t.sinal)}</span> <span class="tag">${esc(t.tipo)}</span>
-      <h4>${esc(t.nome)}</h4><p>${esc(t.descricao)}</p>
-      <ul class="ev">${(t.evidencias || []).map((e) => `<li><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a> · ${esc(e.fonte)}</li>`).join("")}</ul>
-      ${t.para_hstudio ? `<div class="take"><b>Para a HStudio</b>${esc(t.para_hstudio)}</div>` : ""}
-    </div>`).join("") || `<p class="empty">Sem tendências cadastradas.</p>`;
+    // Fluxo de criação
+    const P = D.processo || {};
+    $("#fluxo-intro").textContent = P.intro || "";
+    $("#steps").innerHTML = (P.etapas || []).map((s) => `<div class="step"><div class="n">${esc(s.n)}</div><h3>${esc(s.nome)}</h3><p class="fr">${esc(s.frase)}</p>
+      <ul>${(s.itens || []).map((i) => `<li>${esc(i)}</li>`).join("")}</ul>
+      ${(s.radar || []).length ? `<div class="go">${s.radar.map((r) => `<a data-go="${esc(r.tab)}" data-gtag="${esc(r.tag || "")}" data-gcat="${esc(r.cat || "")}">${esc(r.rotulo)}</a>`).join("")}</div>` : ""}</div>`).join("");
+    $("#pipe").innerHTML = (P.status || []).map((s, i, arr) => `<span class="${i === arr.length - 1 ? "end" : ""}">${esc(s)}</span>`).join("<i></i>") + ((P.status_fora || []).length ? `<span class="sep">fora do fluxo</span>${P.status_fora.map((s) => `<span class="out">${esc(s)}</span>`).join("")}` : "");
 
-    $("#fairs").innerHTML = fairs.map((f) => {
-      const past = (days(f.end_date || f.start_date) ?? 1) < 0;
-      const range = f.end_date && f.end_date !== f.start_date ? `${fmt(f.start_date)} a ${fmt(f.end_date)}` : fmt(f.start_date);
-      return `<div class="row ${past ? "past" : ""}">
-        <div class="when">${esc(fmt(f.start_date))}<small>${esc(f.date_status || "")}</small></div>
-        <div><h4><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a></h4><p>${esc(f.city)}, ${esc(f.country)} · ${esc(range)}</p><p>${esc(f.why)}</p></div>
-        <div class="side"><span class="badge ${esc(f.relevance)}">relevância ${esc(f.relevance)}</span></div>
-      </div>`;
-    }).join("");
+    // Feiras
+    let fsel = "next";
+    const drawFairs = () => {
+      const list = fsel === "next" ? fairs.filter((f) => (days(f.end_date || f.start_date) ?? 1) >= 0) : fairs;
+      let last = "", html = "";
+      list.forEach((f) => {
+        const d = parse(f.start_date); const key = d ? `${MESL[d.getMonth()]} ${d.getFullYear()}` : "a confirmar";
+        if (key !== last) { html += `<div class="month">${esc(key)}</div>`; last = key; }
+        const past = (days(f.end_date || f.start_date) ?? 1) < 0;
+        const range = f.end_date && f.end_date !== f.start_date ? `${fmt(f.start_date)} a ${fmt(f.end_date)}` : fmt(f.start_date);
+        html += `<div class="row ${past ? "past" : ""}"><div class="when">${d ? `<b>${d.getDate()}</b>` : "<b>?</b>"}<small>${esc(f.date_status || "")}</small></div>
+          <div><h4><a href="${safeUrl(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a></h4><p>${esc(f.city)}, ${esc(f.country)} · ${esc(range)}</p><p>${esc(f.why)}</p></div>
+          <div class="side"><span class="pill ${esc(f.relevance)}">relevância ${esc(f.relevance)}</span></div></div>`;
+      });
+      $("#fairs").innerHTML = html || `<p class="empty">Sem feiras.</p>`;
+      [...$("#fairsel").children].forEach((b) => b.classList.toggle("on", b.dataset.s === fsel));
+    };
+    $("#fairsel").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { fsel = b.dataset.s; drawFairs(); } });
+    drawFairs();
 
+    // Concursos
     $("#awards").innerHTML = awards.map((a) => {
-      const d = days(a.next_deadline);
-      const past = d != null && d < 0;
+      const d = days(a.next_deadline); const past = d != null && d < 0; const dd = parse(a.next_deadline);
       return `<div class="row ${past ? "past" : ""}">
-        <div class="when">${esc(fmt(a.next_deadline))}<small>${d != null && d >= 0 ? `faltam ${d} dias` : past ? "prazo passou" : ""}${a.deadline_status ? " · " + esc(a.deadline_status) : ""}</small></div>
+        <div class="when">${dd ? `<b>${dd.getDate()} ${MES[dd.getMonth()]}</b>` : "<b>?</b>"}<small>${dd ? dd.getFullYear() + " · " : ""}${d != null && d >= 0 ? `faltam ${d} dias` : past ? "prazo passou" : ""}${a.deadline_status ? " · " + esc(a.deadline_status) : ""}</small></div>
         <div><h4><a href="${safeUrl(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a></h4>
           <p>${esc(a.organizer)} · ${esc(a.categories_relevant)}</p>
           ${a.eligibility ? `<p><b>Quem pode:</b> ${esc(a.eligibility)}</p>` : ""}
           <p>${esc(a.why)}</p></div>
-        <div class="side">${d != null && d >= 0 && d <= 45 ? `<span class="badge soon">prazo próximo</span><br>` : ""}<span class="badge ${esc(a.prestige)}">prestígio ${esc(a.prestige)}</span><br>${a.entry_fee ? `inscrição: ${esc(a.entry_fee)}` : ""}</div>
+        <div class="side">${d != null && d >= 0 && d <= 45 ? `<span class="pill hot">prazo próximo</span>` : ""}<span class="pill ${esc(a.prestige)}">prestígio ${esc(a.prestige)}</span>${a.entry_fee ? `<span>${esc(a.entry_fee)}</span>` : ""}</div>
       </div>`;
     }).join("");
 
-    $("#brands").innerHTML = (D.concorrentes || []).map((b) => `<div class="brand-c"><h4>${esc(b.name)}</h4><p>${esc(b.country)} · ${esc(b.segment)}${b.miami_presence ? " · em Miami" : ""}</p><p>${esc(b.why)}</p>
-      <a href="${safeUrl(b.url)}" target="_blank" rel="noopener">site</a>${b.news_url ? `<a href="${safeUrl(b.news_url)}" target="_blank" rel="noopener">novidades</a>` : ""}</div>`).join("");
-
-    $("#sources").innerHTML = (D.fontes || []).map((s) => `<div class="brand-c"><h4>${esc(s.name)}</h4><p>${esc(s.why)}</p><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">abrir</a></div>`).join("");
+    $("#brands").innerHTML = (D.concorrentes || []).map((b) => `<div class="brand-c"><h4>${esc(b.name)}</h4><p class="sub">${esc(b.country)} · ${esc(b.segment)}${b.miami_presence ? " · em Miami" : ""}</p><p>${esc(b.why)}</p>
+      <a href="${safeUrl(b.url)}" target="_blank" rel="noopener">Site</a>${b.news_url ? `<a href="${safeUrl(b.news_url)}" target="_blank" rel="noopener">Novidades</a>` : ""}</div>`).join("");
+    $("#sources").innerHTML = (D.fontes || []).map((s) => `<div class="brand-c"><h4>${esc(s.name)}</h4><p>${esc(s.why)}</p><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">Abrir</a></div>`).join("");
   }
 
+  function show(id) {
+    if (!document.getElementById(id)) id = "resumo";
+    document.querySelectorAll(".tab").forEach((s) => s.classList.toggle("on", s.id === id));
+    document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === id));
+    if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
+    window.scrollTo(0, 0);
+  }
+  function route() { show(location.hash.slice(1) || "resumo"); }
+
   document.addEventListener("click", (e) => {
+    const j = e.target.closest("[data-tagjump]");
+    if (j) { state.tag = j.dataset.tagjump; state.cat = ""; state.sel = "all"; window.__drawNews && window.__drawNews(); show("noticias"); return; }
     const t = e.target.closest("[data-tab],[data-go]");
     if (!t) return;
     const id = t.dataset.tab || t.dataset.go;
-    document.querySelectorAll(".tab").forEach((s) => s.classList.toggle("on", s.id === id));
-    document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === id));
-    window.scrollTo(0, 0);
+    if (id === "noticias" && (t.dataset.gtag !== undefined || t.dataset.gcat !== undefined)) {
+      state.tag = t.dataset.gtag || ""; state.cat = t.dataset.gcat || ""; state.sel = "all"; window.__drawNews && window.__drawNews();
+    }
+    show(id);
   });
 })();

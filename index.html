@@ -7,22 +7,20 @@
 <title>HStudio Radar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <div class="brand">
-      <span class="logo">HStudio</span><span class="logo-sub">Radar</span>
-    </div>
+    <a class="brand" data-tab="resumo"><span class="logo">HStudio</span><span class="logo-sub">Radar</span></a>
     <div class="stamp" id="stamp"></div>
   </div>
   <nav class="wrap tabs" id="tabs">
     <button data-tab="resumo" class="on">Resumo</button>
     <button data-tab="noticias">Notícias</button>
-    <button data-tab="lancamentos">Lançamentos</button>
     <button data-tab="tendencias">Tendências</button>
+    <button data-tab="fluxo">Fluxo de criação</button>
     <button data-tab="feiras">Feiras</button>
     <button data-tab="concursos">Concursos</button>
     <button data-tab="marcas">Marcas</button>
@@ -30,63 +28,88 @@
   </nav>
 </header>
 
-<main class="wrap">
+<main>
   <section id="resumo" class="tab on">
-    <div class="intro">
-      <h1>O que está acontecendo no mercado</h1>
-      <p>Notícias, lançamentos, feiras, tendências e concursos filtrados para a criação de produto da HStudio. Para ler antes de começar uma peça nova.</p>
+    <div id="hero"></div>
+    <div class="wrap">
+      <div class="edition">
+        <div class="ed-head"><span class="kicker">Nesta edição</span><h2 class="h2">O que importa para a criação</h2></div>
+        <ol id="destaques" class="dest"></ol>
+      </div>
+
+      <div class="sec-head"><div><span class="kicker">Seleção HStudio</span><h2 class="h2">Para ler antes de desenhar</h2></div><a class="more" data-go="noticias">Todas as notícias</a></div>
+      <div id="r-news" class="cards"></div>
+
+      <div class="sec-head"><div><span class="kicker">Moodboard</span><h2 class="h2">Tendências fortes</h2></div><a class="more" data-go="tendencias">Ver tendências</a></div>
+      <div id="r-mood" class="mood"></div>
+
+      <div class="agenda">
+        <div><div class="sec-head small"><div><span class="kicker">Agenda</span><h3 class="h3">Prazos de concursos</h3></div><a class="more" data-go="concursos">Todos</a></div><div id="r-concursos"></div></div>
+        <div><div class="sec-head small"><div><span class="kicker">Agenda</span><h3 class="h3">Próximas feiras</h3></div><a class="more" data-go="feiras">Calendário</a></div><div id="r-feiras"></div></div>
+      </div>
     </div>
-    <div id="destaques"></div>
-    <div class="grid3">
-      <div class="panel"><h3>Prazos de concursos</h3><div id="r-concursos"></div><a class="more" data-go="concursos">Ver todos</a></div>
-      <div class="panel"><h3>Próximas feiras</h3><div id="r-feiras"></div><a class="more" data-go="feiras">Ver calendário</a></div>
-      <div class="panel"><h3>Tendências fortes</h3><div id="r-tend"></div><a class="more" data-go="tendencias">Ver tendências</a></div>
-    </div>
-    <h2 class="sec">Últimas notícias</h2>
-    <div id="r-news" class="cards"></div>
   </section>
 
   <section id="noticias" class="tab">
-    <div class="tools">
-      <input id="q" type="search" placeholder="Buscar marca, material, feira...">
-      <div class="chips" id="chips"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Notícias</span><h1 class="h1">Mercado, lançamentos e Miami</h1></div>
+      <div class="filters" id="filters">
+        <div class="seg" id="sel"><button data-s="sel" class="on">Seleção HStudio</button><button data-s="all">Tudo</button></div>
+        <div class="frow"><span class="flabel">O que fazemos</span><div class="chips" id="tagchips"></div></div>
+        <div class="frow"><span class="flabel">Tipo</span><div class="chips" id="catchips"></div></div>
+        <div class="frow"><input id="q" type="search" placeholder="Buscar marca, material, feira..."><span class="count" id="count"></span></div>
+      </div>
+      <div id="news" class="cards"></div>
     </div>
-    <div id="news" class="cards"></div>
-  </section>
-
-  <section id="lancamentos" class="tab">
-    <h2 class="sec">Lançamentos de coleção</h2>
-    <div id="launch" class="cards"></div>
   </section>
 
   <section id="tendencias" class="tab">
-    <h2 class="sec">Tendências de design</h2>
-    <div id="trends" class="tgrid"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Tendências</span><h1 class="h1">Para onde o design está indo</h1></div>
+      <div class="filters"><div class="chips" id="sigchips"></div></div>
+      <div id="trends" class="tgrid"></div>
+    </div>
+  </section>
+
+  <section id="fluxo" class="tab">
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Fluxo de criação</span><h1 class="h1">Da ideia ao lançamento</h1><p class="lead" id="fluxo-intro"></p></div>
+      <div id="steps" class="steps"></div>
+      <div class="pipe-wrap"><span class="kicker">Status da peça</span><div id="pipe" class="pipe"></div></div>
+    </div>
   </section>
 
   <section id="feiras" class="tab">
-    <h2 class="sec">Feiras e semanas de design</h2>
-    <div id="fairs" class="list"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Agenda</span><h1 class="h1">Feiras e semanas de design</h1></div>
+      <div class="filters"><div class="seg" id="fairsel"><button data-s="next" class="on">Próximas</button><button data-s="all">Todas</button></div></div>
+      <div id="fairs"></div>
+    </div>
   </section>
 
   <section id="concursos" class="tab">
-    <h2 class="sec">Concursos e prêmios</h2>
-    <p class="note">Ordenado pelo próximo prazo. Datas "a confirmar" são da última edição; conferir no site antes de inscrever.</p>
-    <div id="awards" class="list"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Agenda</span><h1 class="h1">Concursos e prêmios</h1><p class="lead">Ordenado pelo próximo prazo. Datas "a confirmar" são da última edição; conferir no site antes de inscrever.</p></div>
+      <div id="awards" class="list"></div>
+    </div>
   </section>
 
   <section id="marcas" class="tab">
-    <h2 class="sec">Marcas de referência</h2>
-    <div id="brands" class="bgrid"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Referência</span><h1 class="h1">Marcas que acompanhamos</h1></div>
+      <div id="brands" class="bgrid"></div>
+    </div>
   </section>
 
   <section id="fontes" class="tab">
-    <h2 class="sec">Fontes acompanhadas</h2>
-    <div id="sources" class="bgrid"></div>
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Referência</span><h1 class="h1">Fontes acompanhadas</h1></div>
+      <div id="sources" class="bgrid"></div>
+    </div>
   </section>
 </main>
 
-<footer class="wrap foot">HStudio Miami · uso interno do time de produto</footer>
+<footer class="foot"><div class="wrap"><span class="logo small">HStudio</span><span>Radar · uso interno do time de produto</span></div></footer>
 <script src="app.js"></script>
 </body>
 </html>

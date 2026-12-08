@@ -1,4 +1,4 @@
-﻿"""Monta o Radar HStudio: confere os JSON de radar/data e copia site + dados para a pasta de saida.
+"""Monta o Radar HStudio: confere os JSON de radar/data e copia site + dados para a pasta de saida.
 Uso: python build.py <pasta_saida>
 Sai com erro se algum JSON estiver quebrado ou faltar campo obrigatorio."""
 import json, re, shutil, sys
@@ -17,7 +17,9 @@ REQ = {
 CATS = {"lancamento", "feira", "tendencia", "mercado", "imoveis", "concurso"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # palavras que nao entram no texto do site
-PROIBIDO = re.compile(r"\b(claude|anthropic|chatgpt|gerad[oa] por ia|feito com ia|intelig[eê]ncia artificial)\b", re.I)
+PROIBIDO = re.compile(r"\b(claude|anthropic|chatgpt|gerad[oa] por ia|feito com ia|intelig[eê]ncia artificial|gileno|isidro|sofinatti|tumar|arbosso|lumar)\b", re.I)
+TAGS = {"sofa", "poltrona", "mesa", "aparador", "cama", "material", "cor", "miami", "tarifa"}
+REL = {"alta", "media", "arquivo"}
 
 
 def main(out, data_dir=None, only_check=False):
@@ -49,6 +51,16 @@ def main(out, data_dir=None, only_check=False):
                         erros.append(f"{nome}[{i}].{k} fora do formato AAAA-MM-DD: {v}")
             if nome == "noticias" and item.get("category") not in CATS:
                 erros.append(f"noticias[{i}] categoria invalida: {item.get('category')}")
+            if nome == "noticias":
+                if item.get("relevancia", "media") not in REL:
+                    erros.append(f"noticias[{i}] relevancia invalida: {item.get('relevancia')}")
+                for tg in item.get("tags", []):
+                    if tg not in TAGS:
+                        erros.append(f"noticias[{i}] tag invalida: {tg}")
+    imgs = [n.get("image") for n in dados.get("noticias", [])] + [x.get("image") for x in (dados.get("tendencias") or {}).get("tendencias", [])]
+    for im in filter(None, imgs):
+        if not re.match(r"^data/img/[\w.-]+$", im) or not (DATA / "img" / im.split("/")[-1]).exists():
+            erros.append(f"imagem nao encontrada: {im}")
     urls = [n.get("url") for n in dados.get("noticias", [])]
     dup = {u for u in urls if urls.count(u) > 1}
     if dup:
@@ -76,6 +88,11 @@ def main(out, data_dir=None, only_check=False):
             shutil.copy2(f, out / f.name)
     for f in DATA.glob("*.json"):
         shutil.copy2(f, out / "data" / f.name)
+    (out / "data" / "img").mkdir(exist_ok=True)
+    for f in (DATA / "img").glob("*.jpg"):
+        dst = out / "data" / "img" / f.name
+        if not dst.exists() or dst.stat().st_size != f.stat().st_size:
+            shutil.copy2(f, dst)
     (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     print("OK:", {k: (len(v) if isinstance(v, list) else len(v.get("tendencias", v.get("destaques", [])))) for k, v in dados.items()})
 

@@ -7,11 +7,24 @@
       "sinal": "forte",
       "descricao": "As grandes marcas italianas lançaram em 2026 sistemas modulares baixos, profundos e com almofadas grandes, muitos com referência às salas rebaixadas dos anos 70. Exemplos: Untitled (B&B Italia), Ruffle (Minotti), Quincy (Flexform) e Julian (Molteni&C).",
       "evidencias": [
-        {"titulo": "These Italian Furniture Brands Captivated Us at Milan Design Week", "fonte": "Azure", "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/"},
-        {"titulo": "Five products listed by Flexform on Dezeen Showroom", "fonte": "Dezeen", "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/"},
-        {"titulo": "The new interior design trends we spotted at Salone del Mobile 2026", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"}
+        {
+          "titulo": "These Italian Furniture Brands Captivated Us at Milan Design Week",
+          "fonte": "Azure",
+          "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/"
+        },
+        {
+          "titulo": "Five products listed by Flexform on Dezeen Showroom",
+          "fonte": "Dezeen",
+          "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/"
+        },
+        {
+          "titulo": "The new interior design trends we spotted at Salone del Mobile 2026",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"
+        }
       ],
-      "para_hstudio": "Testar um sistema modular com assento mais fundo e almofadas soltas maiores, com módulos de canto curvo. Conferir profundidade e altura de assento contra o guideline interno antes de fechar medida."
+      "para_hstudio": "Testar um sistema modular com assento mais fundo e almofadas soltas maiores, com módulos de canto curvo. Conferir profundidade e altura de assento contra o guideline interno antes de fechar medida.",
+      "image": "data/img/d0305e4be889.jpg"
     },
     {
       "nome": "Silhueta exagerada e escala generosa",
@@ -19,10 +32,19 @@
       "sinal": "forte",
       "descricao": "No High Point de outono 2026, o tema central foi proporção generosa e silhueta exagerada: giratórias escultóricas, sectionals sinuosos e mesas de centro monolíticas. Em Milão, a Azure também apontou formas grandes e ousadas como a poltrona Corsetto.",
       "evidencias": [
-        {"titulo": "15 striking silhouettes making a splash this season", "fonte": "Business of Home", "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"},
-        {"titulo": "These Italian Furniture Brands Captivated Us at Milan Design Week", "fonte": "Azure", "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/"}
+        {
+          "titulo": "15 striking silhouettes making a splash this season",
+          "fonte": "Business of Home",
+          "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"
+        },
+        {
+          "titulo": "These Italian Furniture Brands Captivated Us at Milan Design Week",
+          "fonte": "Azure",
+          "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/"
+        }
       ],
-      "para_hstudio": "Uma poltrona giratória escultórica de volume grande é a tipologia mais pedida para salas de condomínio. Vale desenvolver uma com base giratória escondida e estofado contínuo."
+      "para_hstudio": "Uma poltrona giratória escultórica de volume grande é a tipologia mais pedida para salas de condomínio. Vale desenvolver uma com base giratória escondida e estofado contínuo.",
+      "image": "data/img/b5c28593d62b.jpg"
     },
     {
       "nome": "Laca no estofado e nas bases",
@@ -30,10 +52,19 @@
       "sinal": "forte",
       "descricao": "A laca saiu do casegood e entrou em sofá e poltrona, em estruturas e molduras brilhantes. A Wallpaper chamou de 'laca infiltrando o estofado' no Salone, e a Tacchini lançou 11 novos acabamentos de laca brilhante e fosca na coleção 2026.",
       "evidencias": [
-        {"titulo": "The new interior design trends we spotted at Salone del Mobile 2026", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"},
-        {"titulo": "New Collection 2026", "fonte": "Tacchini", "url": "https://tacchini.it/en/collections/new-collection-2026"}
+        {
+          "titulo": "The new interior design trends we spotted at Salone del Mobile 2026",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"
+        },
+        {
+          "titulo": "New Collection 2026",
+          "fonte": "Tacchini",
+          "url": "https://tacchini.it/en/collections/new-collection-2026"
+        }
       ],
-      "para_hstudio": "Testar base ou moldura de sofá laqueada em cor (bordô, verde oliva, chocolate) com estofado neutro. Conferir com o fornecedor a resistência da laca a impacto em peça de assento."
+      "para_hstudio": "Testar base ou moldura de sofá laqueada em cor (bordô, verde oliva, chocolate) com estofado neutro. Conferir com o fornecedor a resistência da laca a impacto em peça de assento.",
+      "image": "data/img/20c67e281b10.jpg"
     },
     {
       "nome": "Mesa escultórica e monolítica",
@@ -41,10 +72,19 @@
       "sinal": "forte",
       "descricao": "Mesas com base escultural, muitas em pedra ou madeira bem figurada, viraram peça de destaque. Aparecem no Salone (Abaco da B&B Italia, Tara da Flexform, Blaine da Minotti) e no High Point (Solmere, da Theodore Alexander).",
       "evidencias": [
-        {"titulo": "The new interior design trends we spotted at Salone del Mobile 2026", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"},
-        {"titulo": "15 striking silhouettes making a splash this season", "fonte": "Business of Home", "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"}
+        {
+          "titulo": "The new interior design trends we spotted at Salone del Mobile 2026",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"
+        },
+        {
+          "titulo": "15 striking silhouettes making a splash this season",
+          "fonte": "Business of Home",
+          "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"
+        }
       ],
-      "para_hstudio": "Mesa de centro ou lateral com base monolítica em pedra ou madeira maciça, com tampo do mesmo material. Checar peso e estabilidade no guia de estabilidade de mesas."
+      "para_hstudio": "Mesa de centro ou lateral com base monolítica em pedra ou madeira maciça, com tampo do mesmo material. Checar peso e estabilidade no guia de estabilidade de mesas.",
+      "image": "data/img/20c67e281b10.jpg"
     },
     {
       "nome": "Pedra expressiva: mármore colorido, travertino e alabastro",
@@ -52,10 +92,19 @@
       "sinal": "forte",
       "descricao": "Designers trocam o mármore branco clássico por pedras coloridas e de veio forte, usadas também em móvel, com bordas empilhadas tipo bullnose. No High Point de outono, mármore, travertino e alabastro foram tendência recorrente, inclusive em painéis de aparador.",
       "evidencias": [
-        {"titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027", "fonte": "Country & Town House", "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"},
-        {"titulo": "High Point Market Fall 2026: Our Editors Share Their Highlights", "fonte": "LUXE Interiors + Design", "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/"}
+        {
+          "titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027",
+          "fonte": "Country & Town House",
+          "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"
+        },
+        {
+          "titulo": "High Point Market Fall 2026: Our Editors Share Their Highlights",
+          "fonte": "LUXE Interiors + Design",
+          "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/"
+        }
       ],
-      "para_hstudio": "Propor tampos em pedra brasileira colorida e de veio marcado, e testar uma borda empilhada em mesa de centro. Painel de pedra em frente de aparador é outro teste direto."
+      "para_hstudio": "Propor tampos em pedra brasileira colorida e de veio marcado, e testar uma borda empilhada em mesa de centro. Painel de pedra em frente de aparador é outro teste direto.",
+      "image": "data/img/b27e7a3b9250.jpg"
     },
     {
       "nome": "Reedição de ícones e inspiração anos 70",
@@ -63,12 +112,29 @@
       "sinal": "forte",
       "descricao": "Marcas estão voltando ao próprio arquivo: B&B Italia reeditou a Nena (1984), Roche Bobois relançou a Ovalia, Etel reeditou Percival Lafer na Espasso em Miami e a Rowe trouxe de volta o sofá Gondola de 1966. Em Milão, os anos 70 apareceram em várias peças modulares.",
       "evidencias": [
-        {"titulo": "B&B Italia, industrial leverage between heritage and new markets", "fonte": "Il Sole 24 Ore", "url": "https://en.ilsole24ore.com/art/bb-italia-industrial-lever-heritage-and-new-markets-AI6GjbWC"},
-        {"titulo": "Design: Roche Bobois Maroc présente sa nouvelle collection autour du fauteuil Ovalia d'Henrik Thor-Larsen", "fonte": "Le360", "url": "https://fr.le360.ma/lifestyle/design-roche-bobois-maroc-presente-sa-nouvelle-collection-autour-du-fauteuil-ovalia-dhenrik-thor_54ANSYHNEZDOXII5RJIGSMACJE/"},
-        {"titulo": "The Most Spectacular Design Moments at Miami Art Week", "fonte": "Galerie", "url": "https://galeriemagazine.com/the-most-spectacular-design-moments-at-miami-art-week/"},
-        {"titulo": "15 striking silhouettes making a splash this season", "fonte": "Business of Home", "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"}
+        {
+          "titulo": "B&B Italia, industrial leverage between heritage and new markets",
+          "fonte": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/bb-italia-industrial-lever-heritage-and-new-markets-AI6GjbWC"
+        },
+        {
+          "titulo": "Design: Roche Bobois Maroc présente sa nouvelle collection autour du fauteuil Ovalia d'Henrik Thor-Larsen",
+          "fonte": "Le360",
+          "url": "https://fr.le360.ma/lifestyle/design-roche-bobois-maroc-presente-sa-nouvelle-collection-autour-du-fauteuil-ovalia-dhenrik-thor_54ANSYHNEZDOXII5RJIGSMACJE/"
+        },
+        {
+          "titulo": "The Most Spectacular Design Moments at Miami Art Week",
+          "fonte": "Galerie",
+          "url": "https://galeriemagazine.com/the-most-spectacular-design-moments-at-miami-art-week/"
+        },
+        {
+          "titulo": "15 striking silhouettes making a splash this season",
+          "fonte": "Business of Home",
+          "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season"
+        }
       ],
-      "para_hstudio": "Levantar os produtos antigos de maior sucesso da Harmony e escolher um ou dois para relançar com ergonomia e acabamento atualizados (casa com a aba Relançamentos do HUB)."
+      "para_hstudio": "Levantar os produtos antigos de maior sucesso da Harmony e escolher um ou dois para relançar com ergonomia e acabamento atualizados (casa com a aba Relançamentos do HUB).",
+      "image": "data/img/47ff959ea5c5.jpg"
     },
     {
       "nome": "Cerâmica e vidro fundido como material de móvel",
@@ -76,11 +142,24 @@
       "sinal": "emergente",
       "descricao": "Na Design Miami 2026, a Uchronia ganhou prêmio com 11 móveis de cerâmica e o Sten Studio mostrou vidro fundido em formas de cristal. Na Art Week, Natalia Triantafylli apresentou mesas e banquetas em cerâmica e porcelana.",
       "evidencias": [
-        {"titulo": "Design Miami: Marine life, mailboxes and musical furniture", "fonte": "The Art Newspaper", "url": "https://www.theartnewspaper.com/2026/12/02/design-miami-in-pictures-marine-life-mailboxes-and-musical-furniture"},
-        {"titulo": "The Most Captivating Works at Design Miami 2026", "fonte": "Galerie", "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/"},
-        {"titulo": "designboom's guide to miami art week 2026: what to see in and out of the fairs", "fonte": "designboom", "url": "https://www.designboom.com/?p=1216975"}
+        {
+          "titulo": "Design Miami: Marine life, mailboxes and musical furniture",
+          "fonte": "The Art Newspaper",
+          "url": "https://www.theartnewspaper.com/2026/12/02/design-miami-in-pictures-marine-life-mailboxes-and-musical-furniture"
+        },
+        {
+          "titulo": "The Most Captivating Works at Design Miami 2026",
+          "fonte": "Galerie",
+          "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/"
+        },
+        {
+          "titulo": "designboom's guide to miami art week 2026: what to see in and out of the fairs",
+          "fonte": "designboom",
+          "url": "https://www.designboom.com/?p=1216975"
+        }
       ],
-      "para_hstudio": "Usar o vidro fundido que já estamos desenvolvendo com o Gileno em tampo de mesa lateral ou de centro, como peça de destaque. Cerâmica pode entrar como tampo de mesa de apoio."
+      "para_hstudio": "Usar o vidro fundido que já estamos desenvolvendo em tampo de mesa lateral ou de centro, como peça de destaque. Cerâmica pode entrar como tampo de mesa de apoio.",
+      "image": "data/img/173733aa8ee9.jpg"
     },
     {
       "nome": "Pergaminho, couro trançado e superfície artesanal",
@@ -88,11 +167,24 @@
       "sinal": "emergente",
       "descricao": "O pergaminho voltou no design colecionável: Achille Salvagni revestiu madeira e lustre com pergaminho na Design Miami, e a StudioDanielK mostrou biombo de pergaminho e bronze em Paris. A coleção Via, da Fendi Casa, usa couro de sela tecido à mão sobre aço tubular.",
       "evidencias": [
-        {"titulo": "The Most Captivating Works at Design Miami 2026", "fonte": "Galerie", "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/"},
-        {"titulo": "Best of Design Miami Paris 2026", "fonte": "Wallpaper*", "url": "https://www.wallpaper.com/design-interiors/design-events/best-of-design-miami-paris-2026"},
-        {"titulo": "A furniture collection inspired by the streets of Rome", "fonte": "Wallpaper*", "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome"}
+        {
+          "titulo": "The Most Captivating Works at Design Miami 2026",
+          "fonte": "Galerie",
+          "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/"
+        },
+        {
+          "titulo": "Best of Design Miami Paris 2026",
+          "fonte": "Wallpaper*",
+          "url": "https://www.wallpaper.com/design-interiors/design-events/best-of-design-miami-paris-2026"
+        },
+        {
+          "titulo": "A furniture collection inspired by the streets of Rome",
+          "fonte": "Wallpaper*",
+          "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome"
+        }
       ],
-      "para_hstudio": "Testar couro trançado em assento ou encosto de cadeira de jantar, e frente de casegood revestida em couro ou efeito pergaminho. Conferir com o fornecedor a limpeza e o desgaste."
+      "para_hstudio": "Testar couro trançado em assento ou encosto de cadeira de jantar, e frente de casegood revestida em couro ou efeito pergaminho. Conferir com o fornecedor a limpeza e o desgaste.",
+      "image": "data/img/454f2d690a48.jpg"
     },
     {
       "nome": "Metal tubular e cromo de volta",
@@ -100,11 +192,24 @@
       "sinal": "emergente",
       "descricao": "A cadeira de tubo metálico ganhou novas versões no Salone (Avalon da Flexform, reedição CH66 pela Cassina, Graffetta da Lema). A coleção Via da Fendi Casa usa sofá em aço tubular, e a Flexform lançou a linha externa Margherì com estrutura de inox curva.",
       "evidencias": [
-        {"titulo": "The new interior design trends we spotted at Salone del Mobile 2026", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"},
-        {"titulo": "A furniture collection inspired by the streets of Rome", "fonte": "Wallpaper*", "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome"},
-        {"titulo": "Five products listed by Flexform on Dezeen Showroom", "fonte": "Dezeen", "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/"}
+        {
+          "titulo": "The new interior design trends we spotted at Salone del Mobile 2026",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile"
+        },
+        {
+          "titulo": "A furniture collection inspired by the streets of Rome",
+          "fonte": "Wallpaper*",
+          "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome"
+        },
+        {
+          "titulo": "Five products listed by Flexform on Dezeen Showroom",
+          "fonte": "Dezeen",
+          "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/"
+        }
       ],
-      "para_hstudio": "Cadeira de jantar ou poltrona leve em tubo de inox ou metal polido com couro. Estofado com estrutura de metal também fica fora da camada 232 de estofado com estrutura de madeira, ponto a confirmar com o despachante."
+      "para_hstudio": "Cadeira de jantar ou poltrona leve em tubo de inox ou metal polido com couro. Estofado com estrutura de metal também fica fora da camada 232 de estofado com estrutura de madeira, ponto a confirmar com o despachante.",
+      "image": "data/img/688c73d0fb68.jpg"
     },
     {
       "nome": "Textura sobre textura: mohair, bouclé e tecidos táteis",
@@ -112,10 +217,19 @@
       "sinal": "forte",
       "descricao": "Designers dizem que textura passou a importar tanto quanto cor, com contraste entre superfícies lisas e ásperas. No High Point de outono, mohair, bouclé e tapeçaria apareceram nas principais estreias de estofado.",
       "evidencias": [
-        {"titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027", "fonte": "Country & Town House", "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"},
-        {"titulo": "High Point Market Fall 2026: Our Editors Share Their Highlights", "fonte": "LUXE Interiors + Design", "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/"}
+        {
+          "titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027",
+          "fonte": "Country & Town House",
+          "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"
+        },
+        {
+          "titulo": "High Point Market Fall 2026: Our Editors Share Their Highlights",
+          "fonte": "LUXE Interiors + Design",
+          "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/"
+        }
       ],
-      "para_hstudio": "Montar opções de estofado em mohair e tecidos de relevo nos mostruários, e combinar tecido texturizado com madeira lisa ou pedra polida na mesma peça."
+      "para_hstudio": "Montar opções de estofado em mohair e tecidos de relevo nos mostruários, e combinar tecido texturizado com madeira lisa ou pedra polida na mesma peça.",
+      "image": "data/img/e34ea5e31af8.jpg"
     },
     {
       "nome": "Azul-esverdeado e verdes frios como acento",
@@ -123,11 +237,24 @@
       "sinal": "emergente",
       "descricao": "A Pantone escolheu Aqua Splash para 2027, Sherwin-Williams escolheu Celery e Benjamin Moore escolheu Webster Green, todos tons frios. Designers já usam o aqua como acento em tecidos e estampas.",
       "evidencias": [
-        {"titulo": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"},
-        {"titulo": "Pantone's 2027 Color of the Year is Aqua Splash, a bold swim away from Cloud Dancer", "fonte": "Gulf News", "url": "https://gulfnews.com/lifestyle/pantones-2027-color-of-the-year-is-aqua-splash-a-bold-swim-away-from-cloud-dancer-1.500767582"},
-        {"titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027", "fonte": "Country & Town House", "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"}
+        {
+          "titulo": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"
+        },
+        {
+          "titulo": "Pantone's 2027 Color of the Year is Aqua Splash, a bold swim away from Cloud Dancer",
+          "fonte": "Gulf News",
+          "url": "https://gulfnews.com/lifestyle/pantones-2027-color-of-the-year-is-aqua-splash-a-bold-swim-away-from-cloud-dancer-1.500767582"
+        },
+        {
+          "titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027",
+          "fonte": "Country & Town House",
+          "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"
+        }
       ],
-      "para_hstudio": "Usar só em acento: um tecido de almofada, um tapete ou uma poltrona de destaque nas fotos e renders. Não vale mudar a linha base por cor de ano."
+      "para_hstudio": "Usar só em acento: um tecido de almofada, um tapete ou uma poltrona de destaque nas fotos e renders. Não vale mudar a linha base por cor de ano.",
+      "image": "data/img/026d73598141.jpg"
     },
     {
       "nome": "Neutro frio total (branco e cinza) perdendo força",
@@ -135,10 +262,19 @@
       "sinal": "saindo",
       "descricao": "Depois do branco Cloud Dancer de 2026, que foi criticado, a Pantone voltou ao pigmento em 2027. Designers ouvidos pela Country & Town House dizem que marrons quentes como o chocolate estão substituindo os cinzas frios.",
       "evidencias": [
-        {"titulo": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment", "fonte": "Wallpaper*", "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"},
-        {"titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027", "fonte": "Country & Town House", "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"}
+        {
+          "titulo": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment",
+          "fonte": "Wallpaper*",
+          "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"
+        },
+        {
+          "titulo": "Chocolate Hues, Texturemaxxing & Indoor Gardens: Interior Designers Reveal The Biggest Home Trends For 2027",
+          "fonte": "Country & Town House",
+          "url": "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/"
+        }
       ],
-      "para_hstudio": "Rever os acabamentos padrão de renders e catálogo: trocar cinza frio por marrom chocolate, madeira escura ou bege quente onde fizer sentido."
+      "para_hstudio": "Rever os acabamentos padrão de renders e catálogo: trocar cinza frio por marrom chocolate, madeira escura ou bege quente onde fizer sentido.",
+      "image": "data/img/026d73598141.jpg"
     }
   ]
 }

@@ -1,0 +1,67 @@
+{
+  "intro": "Como uma peça nova nasce na HStudio, da ideia ao lançamento. Cada etapa mostra o que precisa estar pronto para passar para a próxima e onde o Radar ajuda.",
+  "etapas": [
+    {
+      "n": "01",
+      "nome": "Brief",
+      "frase": "Por que essa peça precisa existir",
+      "itens": [
+        "Tipologia e nicho: sofá, poltrona, jantar, centro, lateral, cama, aparador, tapete",
+        "Motivo: buraco na linha, pedido de projeto, tendência, relançamento ou coleção",
+        "Faixa de preço e limites de fabricação do fornecedor provável",
+        "Uso interno ou externo (outdoor muda material e norma)"
+      ],
+      "radar": [{"rotulo": "Tendências", "tab": "tendencias"}, {"rotulo": "Mercado de Miami", "tab": "noticias", "tag": "miami"}]
+    },
+    {
+      "n": "02",
+      "nome": "Referência",
+      "frase": "O que o mercado já está fazendo",
+      "itens": [
+        "Lançamentos das marcas de referência na mesma tipologia",
+        "Benchmark de 2 a 4 peças com medida publicada e link",
+        "Conferir se a ideia não repete algo que já temos na linha",
+        "Tendência forte, emergente ou saindo"
+      ],
+      "radar": [{"rotulo": "Lançamentos", "tab": "noticias", "cat": "lancamento"}, {"rotulo": "Marcas", "tab": "marcas"}]
+    },
+    {
+      "n": "03",
+      "nome": "Desenho",
+      "frase": "Forma, proporção e material",
+      "itens": [
+        "Medidas pelo nosso guideline primeiro, ergonomia para o que ele não cobre",
+        "Material e construção coerentes com quem vai fabricar",
+        "Variações de tamanho com a mesma base sempre que der",
+        "Forma original primeiro; variação de forma entra como extra"
+      ],
+      "radar": [{"rotulo": "Materiais", "tab": "noticias", "tag": "material"}, {"rotulo": "Cor", "tab": "noticias", "tag": "cor"}]
+    },
+    {
+      "n": "04",
+      "nome": "Validação",
+      "frase": "Funciona, para em pé e passa na norma",
+      "itens": [
+        "Ergonomia: assento, encosto, braço, altura de mesa e assento, circulação",
+        "Normas dos EUA: estofado, tombamento, madeira importada, vidro, pedra",
+        "Estabilidade de mesa e peso de tampo",
+        "O que não tiver fonte fica marcado como a validar"
+      ],
+      "radar": [{"rotulo": "Tarifas", "tab": "noticias", "tag": "tarifa"}]
+    },
+    {
+      "n": "05",
+      "nome": "Entrega",
+      "frase": "Pronta para precificar e prototipar",
+      "itens": [
+        "Ideação no board com o nome da ficha",
+        "3D no padrão, com todas as variações",
+        "Ficha com medidas em cm e polegadas, materiais e acabamento",
+        "Brief para o fornecedor com o checklist de norma"
+      ],
+      "radar": [{"rotulo": "Concursos", "tab": "concursos"}, {"rotulo": "Feiras", "tab": "feiras"}]
+    }
+  ],
+  "status": ["Ideação", "Ideação aprovada", "Ficha", "Precificação", "Prototipagem", "Finalizado", "Lançado"],
+  "status_fora": ["Parado", "Cancelado"]
+}
