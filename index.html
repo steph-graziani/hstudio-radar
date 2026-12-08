@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HStudio Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <span class="logo">HStudio</span><span class="logo-sub">Radar</span>
+    </div>
+    <div class="stamp" id="stamp"></div>
+  </div>
+  <nav class="wrap tabs" id="tabs">
+    <button data-tab="resumo" class="on">Resumo</button>
+    <button data-tab="noticias">Notícias</button>
+    <button data-tab="lancamentos">Lançamentos</button>
+    <button data-tab="tendencias">Tendências</button>
+    <button data-tab="feiras">Feiras</button>
+    <button data-tab="concursos">Concursos</button>
+    <button data-tab="marcas">Marcas</button>
+    <button data-tab="fontes">Fontes</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="resumo" class="tab on">
+    <div class="intro">
+      <h1>O que está acontecendo no mercado</h1>
+      <p>Notícias, lançamentos, feiras, tendências e concursos filtrados para a criação de produto da HStudio. Para ler antes de começar uma peça nova.</p>
+    </div>
+    <div id="destaques"></div>
+    <div class="grid3">
+      <div class="panel"><h3>Prazos de concursos</h3><div id="r-concursos"></div><a class="more" data-go="concursos">Ver todos</a></div>
+      <div class="panel"><h3>Próximas feiras</h3><div id="r-feiras"></div><a class="more" data-go="feiras">Ver calendário</a></div>
+      <div class="panel"><h3>Tendências fortes</h3><div id="r-tend"></div><a class="more" data-go="tendencias">Ver tendências</a></div>
+    </div>
+    <h2 class="sec">Últimas notícias</h2>
+    <div id="r-news" class="cards"></div>
+  </section>
+
+  <section id="noticias" class="tab">
+    <div class="tools">
+      <input id="q" type="search" placeholder="Buscar marca, material, feira...">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div id="news" class="cards"></div>
+  </section>
+
+  <section id="lancamentos" class="tab">
+    <h2 class="sec">Lançamentos de coleção</h2>
+    <div id="launch" class="cards"></div>
+  </section>
+
+  <section id="tendencias" class="tab">
+    <h2 class="sec">Tendências de design</h2>
+    <div id="trends" class="tgrid"></div>
+  </section>
+
+  <section id="feiras" class="tab">
+    <h2 class="sec">Feiras e semanas de design</h2>
+    <div id="fairs" class="list"></div>
+  </section>
+
+  <section id="concursos" class="tab">
+    <h2 class="sec">Concursos e prêmios</h2>
+    <p class="note">Ordenado pelo próximo prazo. Datas "a confirmar" são da última edição; conferir no site antes de inscrever.</p>
+    <div id="awards" class="list"></div>
+  </section>
+
+  <section id="marcas" class="tab">
+    <h2 class="sec">Marcas de referência</h2>
+    <div id="brands" class="bgrid"></div>
+  </section>
+
+  <section id="fontes" class="tab">
+    <h2 class="sec">Fontes acompanhadas</h2>
+    <div id="sources" class="bgrid"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">HStudio Miami · uso interno do time de produto</footer>
+<script src="app.js"></script>
+</body>
+</html>

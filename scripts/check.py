@@ -1,0 +1,88 @@
+﻿"""Monta o Radar HStudio: confere os JSON de radar/data e copia site + dados para a pasta de saida.
+Uso: python build.py <pasta_saida>
+Sai com erro se algum JSON estiver quebrado ou faltar campo obrigatorio."""
+import json, re, shutil, sys
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent.parent
+DATA, SITE = BASE / "data", BASE / "site"
+
+REQ = {
+    "noticias": ["date", "title", "source", "url", "category", "resumo"],
+    "feiras": ["name", "city", "country", "start_date", "url", "relevance"],
+    "concursos": ["name", "organizer", "url", "prestige"],
+    "concorrentes": ["name", "country", "url"],
+    "fontes": ["name", "url"],
+}
+CATS = {"lancamento", "feira", "tendencia", "mercado", "imoveis", "concurso"}
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# palavras que nao entram no texto do site
+PROIBIDO = re.compile(r"\b(claude|anthropic|chatgpt|gerad[oa] por ia|feito com ia|intelig[eê]ncia artificial)\b", re.I)
+
+
+def main(out, data_dir=None, only_check=False):
+    global DATA
+    if data_dir:
+        DATA = Path(data_dir)
+    out = Path(out)
+    erros, avisos = [], []
+    dados = {}
+    for f in sorted(DATA.glob("*.json")):
+        try:
+            dados[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            erros.append(f"{f.name}: JSON invalido ({e})")
+    for nome, campos in REQ.items():
+        lista = dados.get(nome)
+        if not isinstance(lista, list):
+            erros.append(f"{nome}.json ausente ou nao e lista")
+            continue
+        for i, item in enumerate(lista):
+            for c in campos:
+                if not item.get(c):
+                    erros.append(f"{nome}[{i}] sem '{c}' ({item.get('name') or item.get('title')})")
+            for k, v in item.items():
+                if k.endswith("url") and v and not str(v).startswith("http"):
+                    erros.append(f"{nome}[{i}].{k} invalida: {v}")
+                if k.endswith("date") or k == "next_deadline":
+                    if v and not DATE.match(str(v)):
+                        erros.append(f"{nome}[{i}].{k} fora do formato AAAA-MM-DD: {v}")
+            if nome == "noticias" and item.get("category") not in CATS:
+                erros.append(f"noticias[{i}] categoria invalida: {item.get('category')}")
+    urls = [n.get("url") for n in dados.get("noticias", [])]
+    dup = {u for u in urls if urls.count(u) > 1}
+    if dup:
+        avisos.append(f"noticias duplicadas: {len(dup)}")
+    texto = json.dumps(dados, ensure_ascii=False)
+    for m in set(PROIBIDO.findall(texto)):
+        erros.append(f"texto proibido para o time: '{m}'")
+    if "—" in texto:
+        avisos.append("tem travessao (—) em algum texto")
+
+    for a in avisos:
+        print("AVISO:", a)
+    if erros:
+        for e in erros:
+            print("ERRO:", e)
+        sys.exit(1)
+
+    if only_check:
+        print("OK"); return
+    (out / "data").mkdir(parents=True, exist_ok=True)
+    (out / "scripts").mkdir(exist_ok=True)
+    shutil.copy2(Path(__file__), out / "scripts" / "check.py")
+    for f in SITE.iterdir():
+        if f.is_file():
+            shutil.copy2(f, out / f.name)
+    for f in DATA.glob("*.json"):
+        shutil.copy2(f, out / "data" / f.name)
+    (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    print("OK:", {k: (len(v) if isinstance(v, list) else len(v.get("tendencias", v.get("destaques", [])))) for k, v in dados.items()})
+
+
+if __name__ == "__main__":
+    if Path(__file__).name == "check.py" or (len(sys.argv) > 1 and sys.argv[1] == "--check"):
+        root = Path(__file__).resolve().parent.parent
+        main(root, root / "data", only_check=True)
+    else:
+        main(sys.argv[1] if len(sys.argv) > 1 else str(BASE / "_build"))
