@@ -1,573 +1,720 @@
 [
-  {
-    "date": "2026-12-07",
-    "title": "Tarifa 232 sobre estofado com estrutura de madeira sobe para 30% em 1º de janeiro de 2027",
-    "title_original": "Tariff on Furniture From China: Current US Rates 2026",
-    "source": "China Home Source",
-    "url": "https://www.chinahomesource.com/us/tariffs/",
-    "category": "mercado",
-    "brands": [],
-    "resumo": "A página, atualizada em 7 de dezembro de 2026, informa que a Seção 232 aplica hoje 25% sobre assentos estofados com estrutura de madeira (HTS 9401.61.4011, .4031, .6011, .6031) e que essa camada está programada para subir para 30% em 1º de janeiro de 2027. Estofados com estrutura de metal não entram nessa camada. O aumento não vale para países que fecharem acordo com os EUA.",
-    "para_hstudio": "Afeta diretamente sofás e poltronas com estrutura de madeira. Fonte é um site de sourcing focado na China, então a regra ainda precisa ser confirmada em fonte oficial.",
-    "relevancia": "alta",
-    "tags": [
-      "tarifa",
-      "sofa",
-      "poltrona"
-    ],
-    "image": "data/img/923615458042.jpg"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Os destaques de design da Miami Art Week",
-    "title_original": "The Most Spectacular Design Moments at Miami Art Week",
-    "source": "Galerie",
-    "url": "https://galeriemagazine.com/the-most-spectacular-design-moments-at-miami-art-week/",
-    "category": "feira",
-    "brands": [
-      "Poltrona Frau",
-      "Patricia Urquiola",
-      "SOM",
-      "Ralph Pucci",
-      "India Mahdavi",
-      "The Future Perfect",
-      "Design Within Reach",
-      "Kasthall",
-      "Calico Wallpaper"
-    ],
-    "resumo": "A Galerie reúne os melhores momentos de design da semana de arte em Miami. A Poltrona Frau apresentou 'The Archive Reframed', com curadoria de Patricia Urquiola, revisitando peças do SOM, e a Ralph Pucci lançou a coleção Polychromia de India Mahdavi em Plasterglass.",
-    "para_hstudio": "Arquivo revisitado e coleção assinada foram o tom das marcas no Design District durante a semana, a poucos quarteirões do nosso cliente.",
-    "relevancia": "alta",
-    "tags": [
-      "poltrona",
-      "mesa",
-      "miami"
-    ],
-    "image": "data/img/caa270d322ea.jpg"
-  },
-  {
-    "date": "2026-12-03",
-    "title": "Design Miami em imagens: vida marinha, caixas de correio e móveis musicais",
-    "title_original": "Design Miami: Marine life, mailboxes and musical furniture",
-    "source": "The Art Newspaper",
-    "url": "https://www.theartnewspaper.com/2026/12/02/design-miami-in-pictures-marine-life-mailboxes-and-musical-furniture",
-    "category": "feira",
-    "brands": [
-      "Lefebvre & Fils",
-      "Uchronia",
-      "Sabine Marcelis",
-      "Humans since 1982",
-      "Harry Nuriev",
-      "AUTOBODY",
-      "Klove Studio",
-      "Irene Cattaneo"
-    ],
-    "resumo": "A 22ª edição da Design Miami teve mais de 75 expositores, tema 'Unveiling' e curadoria de Charlene Prempeh. A Lefebvre & Fils levou o prêmio de melhor apresentação de galeria com 'Neptune's Garden', 11 móveis de cerâmica da Uchronia com o ceramista David Hicks inspirados em flores e vida marinha. Harry Nuriev mostrou o Stereotype Sofa, em couro sintético preto com caixas de som embutidas.",
-    "para_hstudio": "Cerâmica virando móvel de verdade (mesas, bancos) e formas orgânicas marinhas tiveram prêmio na feira mais próxima do nosso cliente. Bom sinal para testar tampo ou base cerâmica numa peça de apoio.",
-    "relevancia": "alta",
-    "tags": [
-      "mesa",
-      "material",
-      "miami"
-    ],
-    "image": "data/img/173733aa8ee9.jpg"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "As obras mais marcantes da Design Miami 2026",
-    "title_original": "The Most Captivating Works at Design Miami 2026",
-    "source": "Galerie",
-    "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/",
-    "category": "feira",
-    "brands": [
-      "Achille Salvagni",
-      "Fernando Mastrangelo",
-      "Cristina Grajales Gallery",
-      "Charles Zana",
-      "Irene Cattaneo",
-      "Kohler",
-      "Uchronia",
-      "Lefebvre & Fils",
-      "Sten Studio",
-      "Gustav Craft",
-      "Fendi Casa"
-    ],
-    "resumo": "A Design Miami foi de 1 a 6 de dezembro, ao lado do Miami Beach Convention Center, com mais de 75 expositores e o tema 'Unveiling'. Achille Salvagni retomou o pergaminho aplicado sobre madeira, com peles reaproveitadas da indústria alimentícia, e Sten Studio mostrou a coleção Mineraxis em vidro fundido com formas de cristal. Fernando Mastrangelo usou areia, vidro em pó e óxidos de terras raras na coleção Territories.",
-    "para_hstudio": "Pergaminho e vidro fundido apareceram como superfícies de luxo na feira mais próxima do nosso cliente. Vidro fundido pode virar tampo de mesa lateral ou de centro.",
-    "relevancia": "alta",
-    "tags": [
-      "material",
-      "mesa",
-      "miami"
-    ],
-    "image": "data/img/454f2d690a48.jpg"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Pantone escolhe Aqua Splash como cor de 2027",
-    "title_original": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment",
-    "source": "Wallpaper*",
-    "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027",
-    "category": "tendencia",
-    "brands": [
-      "Pantone",
-      "Benjamin Moore",
-      "Sherwin-Williams"
-    ],
-    "resumo": "A cor Pantone de 2027 é Aqua Splash 14-4812, um azul-esverdeado entre turquesa e verde-folha, depois do branco Cloud Dancer de 2026. Benjamin Moore escolheu Webster Green e Sherwin-Williams escolheu Celery, também tons frios. A Pantone fez uma exposição no Rubell Museum, em Miami, em 3 de dezembro, junto com a Design Miami.",
-    "para_hstudio": "Cor para usar em acento (tecido de almofada, tapete, peça de destaque), não em linha inteira. Combina com a paleta costeira de Miami.",
-    "relevancia": "media",
-    "tags": [
-      "cor"
-    ],
-    "image": "data/img/026d73598141.jpg"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "13 instalações de design para ver na Miami Art Week 2026",
-    "title_original": "Thirteen must-see design installations during Miami art week 2026",
-    "source": "Dezeen",
-    "url": "https://www.dezeen.com/?p=2390426",
-    "category": "feira",
-    "brands": [
-      "Germane Barnes",
-      "Poltrona Frau",
-      "SOM",
-      "Haworth",
-      "Patricia Urquiola",
-      "Design Within Reach",
-      "Kasthall",
-      "Studio Drift",
-      "MSCHF",
-      "Kohler"
-    ],
-    "resumo": "O Dezeen lista 13 instalações da Miami Art Week, de 30 de novembro a 6 de dezembro. Entre elas, a prévia de uma coleção de móveis do SOM com a Haworth num espaço desenhado por Patricia Urquiola, na Poltrona Frau. Na Design Miami, aparecem móveis cobertos de caixas de som de Harry Nuriev e móveis plásticos com rodas do MSCHF.",
-    "para_hstudio": "Arquitetos assinando coleções (SOM) e marcas revisitando o próprio arquivo marcaram as ativações do Design District.",
-    "relevancia": "media",
-    "tags": [
-      "miami"
-    ],
-    "image": "data/img/32e038bad57b.jpg"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Atualizações de lançamentos de luxo em Miami-Dade em novembro",
-    "title_original": "November 2026 Miami-Dade Luxury Preconstruction Condo Updates",
-    "source": "Condo Black Book",
-    "url": "https://www.condoblackbook.com/blog/november-2026-miami-dade-luxury-preconstruction-condo-updates",
-    "category": "imoveis",
-    "brands": [
-      "Mandarin Oriental",
-      "Faena",
-      "St. Regis",
-      "Rosewood",
-      "Raffles",
-      "Aman",
-      "OKO Group",
-      "Terra Group",
-      "Fortune International Group"
-    ],
-    "resumo": "O resumo de novembro traz o início das vendas do 75 Broadway em Brickell (a partir de US$ 3 milhões) e do LILLI Miami Edgewater da OKO Group (a partir de US$ 1,65 milhão). As residências do Mandarin Oriental começaram as obras em outubro, o Faena Residences no Miami River conseguiu empréstimo de US$ 817 milhões e o St. Regis Sunny Isles refinanciou US$ 463 milhões. Rosewood, Raffles e Aman (ATMA) aparecem como projetos aprovados ou propostos.",
-    "para_hstudio": "A lista de residências de marca em Miami continua crescendo, com entregas entre 2027 e 2031. É o calendário de quando esses apartamentos vão precisar de móveis.",
-    "relevancia": "media",
-    "tags": [
-      "miami"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Guia da Miami Art Week 2026: o que ver dentro e fora das feiras",
-    "title_original": "designboom's guide to miami art week 2026: what to see in and out of the fairs",
-    "source": "designboom",
-    "url": "https://www.designboom.com/?p=1216975",
-    "category": "feira",
-    "brands": [
-      "The Future Perfect",
-      "Natalia Triantafylli",
-      "Andrew Pierce Scott",
-      "Pedro y Juana",
-      "Craig Robins Collection",
-      "Emmett Moore"
-    ],
-    "resumo": "O guia da designboom destaca 'Under the Libra Sun', de Natalia Triantafylli, apresentado pela The Future Perfect na Villa Paula, com lustres de porcelana, mesas e banquetas em forma de capitel de coluna e as primeiras peças estofadas da designer. Também cita estruturas de aço enegrecido de Andrew Pierce Scott e móveis sob medida de Pedro y Juana no Bass Museum.",
-    "para_hstudio": "Mesa e banqueta com cara de capitel de coluna é uma linguagem arquitetônica clássica reinterpretada. Pode inspirar base de mesa lateral em pedra ou madeira torneada.",
-    "relevancia": "media",
-    "tags": [
-      "mesa",
-      "miami"
-    ],
-    "image": "data/img/a20307e02099.jpg"
-  },
-  {
-    "date": "2026-11-23",
-    "title": "Fendi Casa leva à Design Miami coleção inspirada nas pedras das ruas de Roma",
-    "title_original": "A furniture collection inspired by the streets of Rome",
-    "source": "Wallpaper*",
-    "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome",
-    "category": "lancamento",
-    "brands": [
-      "Fendi Casa",
-      "Gustav Craft"
-    ],
-    "resumo": "O designer sueco Gustav Craft, vencedor do primeiro Fendi Design Prize, criou a coleção 'Via' para a Fendi Casa a partir dos sampietrini, as pedras de basalto das ruas de Roma. A coleção tem assento em couro trançado, sofá com assento de couro de sela tecido à mão sobre estrutura de aço tubular, mesa de centro com tampo de vidro, espelho apoiado num bloco bruto de basalto e tapete com mapa aéreo da cidade. Ficou exposta na Design Miami de 1 a 6 de dezembro de 2026.",
-    "para_hstudio": "Aço tubular com couro trançado e pedra bruta como base, numa marca de moda que vende em Miami. Vale um estudo de poltrona ou banco em couro tecido sobre estrutura metálica fina.",
-    "relevancia": "alta",
-    "tags": [
-      "poltrona",
-      "material",
-      "miami"
-    ],
-    "image": "data/img/688c73d0fb68.jpg"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "Aman confirma ATMA, nova marca que estreia em torre de Brickell",
-    "title_original": "Aman Confirms Its Secret Third Brand Is Atma, Opening in Miami in 2031",
-    "source": "Skift",
-    "url": "https://skift.com/2026/11/10/aman-confirms-its-secret-third-brand-is-atma-opening-in-miami-in-2031/",
-    "category": "imoveis",
-    "brands": [
-      "Aman",
-      "ATMA",
-      "OKO Group",
-      "Oak Row Equities"
-    ],
-    "resumo": "A Aman confirmou que sua terceira marca é a ATMA, com estreia numa torre de 1.049 pés no waterfront de Brickell, prevista para 2031. O projeto tem residências de marca de um quarto a coberturas de seis quartos, um spa e centro de bem-estar de 120.000 pés quadrados e Novak Djokovic como parceiro de programação de longevidade.",
-    "para_hstudio": "Bem-estar e longevidade viraram argumento de venda das residências de luxo. Dá ideia para linhas pensadas em conforto e ergonomia (assento, apoio lombar, materiais naturais).",
-    "relevancia": "media",
-    "tags": [
-      "miami"
-    ],
-    "image": "data/img/41dc8a15f255.jpg"
-  },
-  {
-    "date": "2026-11-02",
-    "title": "Raffles escolhe Coconut Grove para suas primeiras residências independentes",
-    "title_original": "Raffles Chooses Coconut Grove for Its First Standalone Branded Residences",
-    "source": "Resident",
-    "url": "https://resident.com/real-estate-news/2026/11/02/raffles-chooses-coconut-grove-for-its-first-standalone-branded-residences",
-    "category": "imoveis",
-    "brands": [
-      "Raffles",
-      "Accor",
-      "Mast Capital",
-      "BH Group",
-      "Brandon Haw Architecture"
-    ],
-    "resumo": "A Raffles anunciou em 29 de outubro de 2026 seu primeiro empreendimento só residencial, em 2545 South Bayshore Drive, em Coconut Grove. São 35 residências de dois a 4,5 quartos, a partir de US$ 4,5 milhões, com projeto da Brandon Haw Architecture.",
-    "para_hstudio": "Coconut Grove foi o único mercado favorável ao vendedor no 3º trimestre, com a mediana subindo 27,4% (Condo Black Book). 35 residências a partir de US$ 4,5 milhões é a faixa do nosso cliente.",
-    "relevancia": "media",
-    "tags": [
-      "miami"
-    ],
-    "image": "data/img/12d815b534d8.jpg"
-  },
-  {
-    "date": "2026-11-02",
-    "title": "Mercado de condomínios de luxo em Miami mantém alta no 3º trimestre",
-    "title_original": "Q3 2026 Overall Miami Luxury Condo Market Report: Sales Momentum Holds Amid Seasonal Shifts",
-    "source": "Condo Black Book",
-    "url": "https://www.condoblackbook.com/blog/q3-2026-overall-miami-luxury-condo-market-report-sales-momentum-holds-amid-seasonal-shifts",
-    "category": "imoveis",
-    "brands": [],
-    "resumo": "As vendas de condomínios acima de US$ 1 milhão em Miami somaram 318 no 3º trimestre de 2026, alta de 5% e terceiro trimestre seguido de crescimento. A faixa de US$ 2 a 5 milhões liderou, com alta de 18,3%, e Coconut Grove foi o único mercado favorável ao vendedor, com mediana subindo 27,4%. O estoque caiu para 14 meses de oferta.",
-    "para_hstudio": "A faixa de US$ 2 a 5 milhões é a que mais cresce e está perto do nosso cliente. Vale calibrar coleção e preço para esse apartamento, não só para o ultra luxo.",
-    "relevancia": "alta",
-    "tags": [
-      "miami"
-    ]
-  },
-  {
-    "date": "2026-10-28",
-    "title": "Roche Bobois lança coleção em torno da poltrona Ovalia",
-    "title_original": "Design: Roche Bobois Maroc présente sa nouvelle collection autour du fauteuil Ovalia d'Henrik Thor-Larsen",
-    "source": "Le360",
-    "url": "https://fr.le360.ma/lifestyle/design-roche-bobois-maroc-presente-sa-nouvelle-collection-autour-du-fauteuil-ovalia-dhenrik-thor_54ANSYHNEZDOXII5RJIGSMACJE/",
-    "category": "lancamento",
-    "brands": [
-      "Roche Bobois",
-      "Henrik Thor-Larsen"
-    ],
-    "resumo": "A Roche Bobois Marrocos apresentou em 15 de outubro de 2026, em Casablanca, a nova coleção centrada na Ovalia, releitura contemporânea da poltrona de Henrik Thor-Larsen. A peça foi mostrada em diferentes acabamentos e cores. O texto é conteúdo de marca.",
-    "para_hstudio": "Mais uma grande marca reeditando um ícone dos anos 60 e 70 com acabamento novo. Reforça olhar os modelos antigos de sucesso da Harmony antes de criar do zero.",
-    "relevancia": "media",
-    "tags": [
-      "poltrona"
-    ],
-    "image": "data/img/b8ae60d9edb3.jpg"
-  },
-  {
-    "date": "2026-10-23",
-    "title": "As melhores estreias do High Point Market de outono 2026",
-    "title_original": "The best debuts at High Point Fall Market 2026",
-    "source": "Business of Home",
-    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-    "category": "feira",
-    "brands": [
-      "Baker",
-      "Four Hands",
-      "Century Furniture",
-      "Windsor Smith",
-      "Bernhardt",
-      "Taylor King",
-      "Chelsea House",
-      "Bassett Furniture",
-      "Loloi",
-      "Surya",
-      "Jaipur Living",
-      "Moe's Home",
-      "Kathy Kuo Home"
-    ],
-    "resumo": "A Business of Home reúne os lançamentos do High Point de outono, com padrões fortes, texturas em camadas e desenhos de inspiração antiga. A Baker lançou a coleção de Claudia Afshar (cadeira Ines, mesa de centro Bloc, mesa de jantar Alma), a Four Hands fez uma coleção de 30 anos e a Century apresentou a coleção Anthelion de Windsor Smith. Há muitas colaborações entre designers e fabricantes.",
-    "para_hstudio": "Coleções assinadas por designers de interiores dominaram as estreias do High Point, o principal mercado de móveis dos EUA.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa",
-      "poltrona"
-    ],
-    "image": "data/img/f5042ed922ed.jpg"
-  },
-  {
-    "date": "2026-10-23",
-    "title": "High Point outono 2026: os destaques dos editores da LUXE",
-    "title_original": "High Point Market Fall 2026: Our Editors Share Their Highlights",
-    "source": "LUXE Interiors + Design",
-    "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/",
-    "category": "feira",
-    "brands": [
-      "Four Hands",
-      "Hinkley",
-      "American Leather",
-      "Surya",
-      "Visual Comfort & Co.",
-      "Century Furniture",
-      "Windsor Smith",
-      "Cosentino"
-    ],
-    "resumo": "Os editores da LUXE destacaram reedições de arquivo da Four Hands, a nova linha A.L. Studio da American Leather em mohair, bouclé e couro, e a coleção Anthelion de Windsor Smith para a Century, com 40 peças, caneluras e o aparador Grython I com painéis de mármore. As tendências recorrentes foram pedra natural (mármore, travertino, alabastro), latão envelhecido, formas escultóricas e tecidos como mohair e bouclé.",
-    "para_hstudio": "Painel de mármore em aparador e caneluras apareceram entre os destaques do High Point. Vale testar um casegood com frente em pedra ou madeira canelada.",
-    "relevancia": "alta",
-    "tags": [
-      "aparador",
-      "material"
-    ],
-    "image": "data/img/e34ea5e31af8.jpg"
-  },
-  {
-    "date": "2026-10-12",
-    "title": "15 silhuetas marcantes da temporada no High Point",
-    "title_original": "15 striking silhouettes making a splash this season",
-    "source": "Business of Home",
-    "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season",
-    "category": "tendencia",
-    "brands": [
-      "Theodore Alexander",
-      "Universal Furniture",
-      "Rowe Furniture",
-      "Kravet",
-      "Precedent",
-      "Four Hands",
-      "Hickory Chair",
-      "Bernhardt",
-      "Adriana Hoyos",
-      "Currey & Company"
-    ],
-    "resumo": "A Business of Home aponta proporções generosas e silhuetas exageradas como o tema central do High Point de outono 2026. Entre as peças estão a mesa de centro monolítica Solmere da Theodore Alexander, em madeira bem figurada, o sectional sinuoso Karl da Kravet, a poltrona giratória escultórica Halleigh da Precedent e a reedição do sofá Gondola de 1966 da Rowe.",
-    "para_hstudio": "Volume grande, giratórias escultóricas e mesas monolíticas são a direção do mercado americano. Vale revisar se nossos sofás e poltronas têm escala suficiente para salas de condomínio de alto padrão.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa",
-      "poltrona",
-      "mesa"
-    ],
-    "image": "data/img/b5c28593d62b.jpg"
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Mandarin Oriental começa obras de hotel e residências em Brickell Key",
-    "title_original": "Mandarin Oriental inicia obras de novo hotel e residências em Miami",
-    "source": "Brasilturis",
-    "url": "https://brasilturis.com.br/2026/10/07/mandarin-oriental-obras-hotel-residencias-miami/",
-    "category": "imoveis",
-    "brands": [
-      "Mandarin Oriental",
-      "Swire Properties",
-      "KPF"
-    ],
-    "resumo": "Mandarin Oriental e Swire Properties fizeram a cerimônia de início das obras do hotel e das residências em Brickell Key, com as duas torres projetadas pelo KPF. As vendas residenciais já passam de US$ 1,7 bilhão, incluindo negócios com valores recordes.",
-    "para_hstudio": "Mais de US$ 1,7 bilhão vendido em residências de marca significa centenas de unidades a mobiliar no fim da obra. É um alvo claro para a área de projetos e para parceria com designers desse empreendimento.",
-    "relevancia": "media",
-    "tags": [
-      "miami"
-    ],
-    "image": "data/img/113aeac6137d.jpg"
-  },
-  {
-    "date": "2026-10-07",
-    "title": "Flexform: cinco sistemas de assento, incluindo o novo Quincy",
-    "title_original": "Five products listed by Flexform on Dezeen Showroom",
-    "source": "Dezeen",
-    "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/",
-    "category": "lancamento",
-    "brands": [
-      "Flexform",
-      "Antonio Citterio",
-      "Monica Armani"
-    ],
-    "resumo": "A Flexform reuniu cinco produtos no Dezeen Showroom, entre eles o Quincy (2026), sistema de sofá curvilíneo de Antonio Citterio com encosto sinuoso e almofadas de pluma encaixadas num recorte esculpido. Aparecem também o Groundpiece, cujos braços viram mesa lateral e prateleira, e a coleção externa Margherì, de Monica Armani, com estruturas de inox em forma de pétala.",
-    "para_hstudio": "Braço de sofá que vira mesa de apoio é um recurso funcional simples de adaptar. O Quincy mostra a curva entrando até nas marcas mais lineares.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa"
-    ],
-    "image": "data/img/d0305e4be889.jpg"
-  },
-  {
-    "date": "2026-09-19",
-    "title": "Holly Hunt lança Onward, primeira coleção da nova direção criativa",
-    "title_original": "Holly Hunt's Onward Collection Marks An Ambitious New Evolution",
-    "source": "LUXE Interiors + Design",
-    "url": "https://luxesource.com/products/holly-hunt-onward-collection/",
-    "category": "lancamento",
-    "brands": [
-      "Holly Hunt"
-    ],
-    "resumo": "A Onward é a primeira coleção da Holly Hunt sob Jo Annah Kornak e Chris Eitel, com nove peças de formas arredondadas, estrutura em madeira natural e cores ousadas. O destaque é a slipper chair Selina, de linhas escultóricas. O texto é conteúdo de parceria.",
-    "para_hstudio": "A Holly Hunt é concorrente direta no mesmo cliente. Madeira natural aparente com forma arredondada e cor forte é o caminho que ela escolheu, e dá para comparar com nossas poltronas.",
-    "relevancia": "alta",
-    "tags": [
-      "poltrona",
-      "mesa"
-    ],
-    "image": "data/img/a34307779368.jpg"
-  },
-  {
-    "date": "2026-09-18",
-    "title": "As melhores estreias da Paris Design Week",
-    "title_original": "The best debuts at Paris Design Week",
-    "source": "Business of Home",
-    "url": "https://businessofhome.com/articles/https-businessofhome-com-articles-the-best-debuts-at-paris-design-week-september-2026",
-    "category": "feira",
-    "brands": [
-      "Pierre Frey",
-      "Dedar",
-      "Veronese",
-      "Giobagnara",
-      "Franck Genser",
-      "Masquespacio",
-      "Tikamoon",
-      "L'Objet"
-    ],
-    "resumo": "A Business of Home destaca os lançamentos da Paris Design Week e da Maison&Objet de setembro, com tema 'Pulse in Motion'. Entre eles, a mesa de jantar Milo e o sofá Bellport na Pierre Frey, a luminária Cascade de cones de alabastro e a poltrona Décision em madeira na cor berinjela de Franck Genser. Os temas foram formas escultóricas e surreais, referências art déco, rosas e berinjela, e materiais artesanais como cerâmica, pedra, couro e terrazzo.",
-    "para_hstudio": "Alabastro e pedra facetada aparecem em iluminação e objetos. Para a HStudio, o recado é pedra trabalhada em peças pequenas de apoio, não só em tampo.",
-    "relevancia": "media",
-    "tags": [
-      "material"
-    ],
-    "image": "data/img/d61860e92198.jpg"
-  },
-  {
-    "date": "2026-06-16",
-    "title": "As marcas italianas que se destacaram na Milan Design Week",
-    "title_original": "These Italian Furniture Brands Captivated Us at Milan Design Week",
-    "source": "Azure",
-    "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/",
-    "category": "feira",
-    "brands": [
-      "B&B Italia",
-      "Flexform",
-      "Arflex",
-      "Poliform",
-      "Minotti",
-      "Living Divani",
-      "Molteni&C"
-    ],
-    "resumo": "A Azure destaca a volta da B&B Italia à feira depois de 25 anos, com o sistema Untitled de Vincent Van Duysen em carvalho ou faia com almofadas grandes, e o sofá Quincy da Flexform, inspirado nas salas rebaixadas dos anos 70. Também cita a cama Lanai de Yabu Pushelberg para a Poliform, com sofá integrado atrás, o sofá modular Ruffle da GamFratesi para a Minotti e a poltrona Corsetto de Cristián Mohaded para a Molteni, com cinto de couro apertando o assento.",
-    "para_hstudio": "Cama com sofá integrado e poltrona com cinta de couro são tipologias novas nas marcas italianas que vendem em Miami. O tom geral é anos 70, modular e volumoso.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa",
-      "cama",
-      "poltrona"
-    ],
-    "image": "data/img/8b31dac3380e.jpg"
-  },
-  {
-    "date": "2026-04-29",
-    "title": "As novas tendências de interiores vistas no Salone del Mobile 2026",
-    "title_original": "The new interior design trends we spotted at Salone del Mobile 2026",
-    "source": "Wallpaper*",
-    "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile",
-    "category": "tendencia",
-    "brands": [
-      "Tacchini",
-      "Minotti",
-      "Visionnaire",
-      "Molteni&C",
-      "Living Divani",
-      "B&B Italia",
-      "Flexform",
-      "Baxter",
-      "Rimadesio",
-      "Cassina",
-      "Lema",
-      "Frigerio"
-    ],
-    "resumo": "A Wallpaper aponta quatro tendências do Salone 2026: laca entrando no estofado (sofás Orion da Minotti, Julian da Molteni&C, Baton Rouge da Visionnaire), mesas escultóricas (Abaco da B&B Italia, Tara da Flexform, Blaine da Minotti), a evolução da cadeira tubular (Avalon da Flexform, reedição CH66 pela Cassina) e revestimentos de parede ricos e maximalistas.",
-    "para_hstudio": "Base ou estrutura laqueada em sofá e mesa escultórica são as duas tendências mais aplicáveis à nossa linha. Vale um teste de sofá com base laqueada colorida.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa",
-      "mesa",
-      "material"
-    ],
-    "image": "data/img/20c67e281b10.jpg"
-  },
-  {
-    "date": "2026-04-22",
-    "title": "Vencedores do EDIDA 2026, prêmio internacional da ELLE Decoration",
-    "title_original": "ELLE Decoration International Design Awards 2026",
-    "source": "ELLE Decoration UK",
-    "url": "https://www.elledecoration.co.uk/design/events/a71015554/elle-decoration-international-design-awards-2026/",
-    "category": "concurso",
-    "brands": [
-      "Tacchini",
-      "Ceccotti",
-      "Lladró",
-      "Bolzan",
-      "Dedar",
-      "Nordic Knots",
-      "Muuto",
-      "Agape",
-      "Pierre Frey",
-      "Puiforcat",
-      "Schiffini"
-    ],
-    "resumo": "O EDIDA 2026 foi anunciado durante a semana de design de Milão. Cristián Mohaded foi o designer do ano e Festen Architecture o designer de interiores do ano. Em assentos venceu o sofá Butter, de Faye Toogood para a Tacchini; em móveis, Teahouse de Christophe Pillet para a Ceccotti; e em cama, a cabeceira Rosary de India Mahdavi para a Bolzan.",
-    "para_hstudio": "O sofá Butter, macio e arredondado, foi premiado e virou família inteira na Tacchini. Mostra que forma suave e volumosa continua sendo o que as revistas premiam.",
-    "relevancia": "alta",
-    "tags": [
-      "sofa"
-    ],
-    "image": "data/img/a122ce64f66f.jpg"
-  },
-  {
-    "date": "2026-04-21",
-    "title": "B&B Italia faz 60 anos entre herança e novos mercados",
-    "title_original": "B&B Italia, industrial leverage between heritage and new markets",
-    "source": "Il Sole 24 Ore",
-    "url": "https://en.ilsole24ore.com/art/bb-italia-industrial-lever-heritage-and-new-markets-AI6GjbWC",
-    "category": "mercado",
-    "brands": [
-      "B&B Italia",
-      "Maxalto"
-    ],
-    "resumo": "A B&B Italia voltou ao Salone depois de 25 anos para marcar seus 60 anos, com novidades de Van Duysen, Anastassiades, Morrison, Citterio e Bouroullec e a reedição da poltrona Nena, de Richard Sapper. O faturamento de 2025 foi de 250 milhões de euros, contra 263,4 milhões em 2024, e cerca de 80% vem de fora da Itália. A América do Norte cresce principalmente por projetos de contract e B2B.",
-    "para_hstudio": "Até a B&B Italia caiu no alto padrão e está crescendo nos EUA via projetos. Confirma que projeto e contract residencial (condomínios de marca) são o canal a reforçar.",
-    "relevancia": "media",
-    "tags": [
-      "sofa"
-    ],
-    "image": "data/img/47ff959ea5c5.jpg"
-  }
+ {
+  "date": "2026-12-08",
+  "title": "Design Miami fecha a 22ª edição com mais de 34 mil visitantes e vendas fortes",
+  "title_original": "Design Miami Wraps Up Another Successful Year in Miami Beach",
+  "source": "My Modern Met",
+  "url": "https://mymodernmet.com/design-miami-wrap-up-2026/",
+  "category": "feira",
+  "brands": [
+   "Design Miami",
+   "Charles Burnand Gallery"
+  ],
+  "resumo": "A Design Miami 2026 recebeu mais de 34 mil visitantes em seis dias, com 75 expositores e cerca de 1.000 obras. A Korea Craft and Design Foundation vendeu 23 peças por US$ 160.500 e a Charles Burnand Gallery vendeu duas cadeiras de bronze fundido de Yanxiong Lin por US$ 35.000 cada.",
+  "para_hstudio": "O comprador de Miami segue pagando caro por peça autoral, com processo de fabricação e história por trás. Serve de régua para as peças especiais da linha.",
+  "relevancia": "media",
+  "tags": [
+   "miami",
+   "poltrona"
+  ],
+  "image": "data/img/f471b893139a.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Doze destaques da Design Miami 2026: sofá com caixas de som, estante de ônix e sofá em velvet vermelho",
+  "title_original": "Twelve Standouts From Design Miami 2026",
+  "source": "Moss & Fog",
+  "url": "https://mossandfog.com/design-miami-2026-standouts/",
+  "category": "feira",
+  "brands": [
+   "Crosby Studios",
+   "Studio Tooj",
+   "Wexler Gallery",
+   "Chris Schanck",
+   "Nathan Yong"
+  ],
+  "resumo": "A lista inclui o sofá Stereotype de Harry Nuriev (Crosby Studios), com cones de som na estofaria, a Luna Dining Chair I de Chris Schanck em alumínio fundido com estofado amarelo e a Soft Shelf de Nathan Yong em ônix. Também aparecem a cadeira Musubi Mono e o sofá Musubi Arc do Studio Tooj, com base em madeira de raiz, assento em velvet vermelho e debrum creme.",
+  "para_hstudio": "Três detalhes para testar: debrum contrastante no estofado, pedra translúcida (ônix) em móvel de apoio e madeira de raiz na base de assento.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa",
+   "poltrona",
+   "aparador",
+   "material",
+   "cor",
+   "miami"
+  ],
+  "image": "data/img/b0bff98c75be.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Wallpaper* escolhe os trabalhos que se destacaram na Design Miami",
+  "title_original": "The standout works that broke through the noise at Design Miami",
+  "source": "Wallpaper*",
+  "url": "https://www.wallpaper.com/design-interiors/design-events/design-miami-highlights-2026",
+  "category": "feira",
+  "brands": [
+   "The Future Perfect",
+   "Si Vis Pacem"
+  ],
+  "resumo": "A editora americana da Wallpaper*, Anna Fixsen, comenta o fim da 22ª edição. Entre os destaques estão objetos e móveis impressos em 3D, com brilho acetinado, de Natalia Triantafylli (The Future Perfect), e as coleções Seven Fold e Little's Land da Si Vis Pacem.",
+  "para_hstudio": "Registro do que a imprensa internacional destacou em Miami. Não cita sofás nem mesas específicos.",
+  "relevancia": "arquivo",
+  "tags": [
+   "miami"
+  ],
+  "image": "data/img/292ee8b413c4.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Cobertura do Perigon, em Miami Beach, chega ao mercado por US$ 78 milhões",
+  "title_original": "A Rarefied Miami Beach Penthouse Hits the Market for $78 Million",
+  "source": "Cottages & Gardens",
+  "url": "https://cottagesgardens.com/a-rarefied-miami-beach-penthouse-hits-the-market-for-78-million/",
+  "category": "imoveis",
+  "brands": [
+   "OMA",
+   "Tara Bernerd & Partners",
+   "Perigon"
+  ],
+  "resumo": "A cobertura superior do Perigon (5333 Collins Avenue, torre do OMA) está à venda por US$ 78 milhões, com 8.700 pés quadrados internos e mais de 10.000 de terraço. Os interiores são de Tara Bernerd & Partners, com pé-direito de 12 pés, sala de 60 pés de comprimento e bar em mármore Verde Alpi. Entrega prevista para o verão de 2027.",
+  "para_hstudio": "Sala de 60 pés pede escala: seccionais grandes, mesas de jantar longas e aparadores fora do padrão. A entrega em 2027 mostra quando esse cliente vai mobiliar.",
+  "relevancia": "alta",
+  "tags": [
+   "miami",
+   "sofa",
+   "mesa",
+   "material"
+  ],
+  "image": "data/img/a143b2fd3bfb.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Os destaques de design da Miami Art Week",
+  "title_original": "The Most Spectacular Design Moments at Miami Art Week",
+  "source": "Galerie",
+  "url": "https://galeriemagazine.com/the-most-spectacular-design-moments-at-miami-art-week/",
+  "category": "feira",
+  "brands": [
+   "Poltrona Frau",
+   "Patricia Urquiola",
+   "SOM",
+   "Ralph Pucci",
+   "India Mahdavi",
+   "The Future Perfect",
+   "Design Within Reach",
+   "Kasthall",
+   "Calico Wallpaper"
+  ],
+  "resumo": "A Galerie reúne os melhores momentos de design da semana de arte em Miami. A Poltrona Frau apresentou 'The Archive Reframed', com curadoria de Patricia Urquiola, revisitando peças do SOM, e a Ralph Pucci lançou a coleção Polychromia de India Mahdavi em Plasterglass.",
+  "para_hstudio": "Arquivo revisitado e coleção assinada foram o tom das marcas no Design District durante a semana, a poucos quarteirões do nosso cliente.",
+  "relevancia": "alta",
+  "tags": [
+   "poltrona",
+   "mesa",
+   "miami"
+  ],
+  "image": "data/img/caa270d322ea.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Design Miami em imagens: vida marinha, caixas de correio e móveis musicais",
+  "title_original": "Design Miami: Marine life, mailboxes and musical furniture",
+  "source": "The Art Newspaper",
+  "url": "https://www.theartnewspaper.com/2026/12/02/design-miami-in-pictures-marine-life-mailboxes-and-musical-furniture",
+  "category": "feira",
+  "brands": [
+   "Lefebvre & Fils",
+   "Uchronia",
+   "Sabine Marcelis",
+   "Humans since 1982",
+   "Harry Nuriev",
+   "AUTOBODY",
+   "Klove Studio",
+   "Irene Cattaneo"
+  ],
+  "resumo": "A 22ª edição da Design Miami teve mais de 75 expositores, tema 'Unveiling' e curadoria de Charlene Prempeh. A Lefebvre & Fils levou o prêmio de melhor apresentação de galeria com 'Neptune's Garden', 11 móveis de cerâmica da Uchronia com o ceramista David Hicks inspirados em flores e vida marinha. Harry Nuriev mostrou o Stereotype Sofa, em couro sintético preto com caixas de som embutidas.",
+  "para_hstudio": "Cerâmica virando móvel de verdade (mesas, bancos) e formas orgânicas marinhas tiveram prêmio na feira mais próxima do nosso cliente. Bom sinal para testar tampo ou base cerâmica numa peça de apoio.",
+  "relevancia": "alta",
+  "tags": [
+   "mesa",
+   "material",
+   "miami"
+  ],
+  "image": "data/img/173733aa8ee9.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Alaïa estreia móveis de Brett Robinson estofados com seus tecidos no Miami Design District",
+  "title_original": "ALAÏA Teams Up With Brett Robinson on Furniture for Design Miami",
+  "source": "Oui We Speak Fashion",
+  "url": "https://ouispeakfashion.com/alaia-brett-robinson-design-miami-2026/",
+  "category": "lancamento",
+  "brands": [
+   "Alaïa",
+   "Brett Robinson"
+  ],
+  "resumo": "O designer Brett Robinson, de Los Angeles, criou móveis estofados com os tecidos de moda da Alaïa, mostrados na loja da marca no Miami Design District de 1 a 6 de dezembro. Algumas peças ficam na loja como mobiliário permanente.",
+  "para_hstudio": "Grife de moda usando tecido próprio em estofado no Design District. Reforça o valor do tecido exclusivo no estofado de luxo em Miami.",
+  "relevancia": "arquivo",
+  "tags": [
+   "miami",
+   "sofa",
+   "poltrona",
+   "material"
+  ],
+  "image": "data/img/273b50c1dc26.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "As obras mais marcantes da Design Miami 2026",
+  "title_original": "The Most Captivating Works at Design Miami 2026",
+  "source": "Galerie",
+  "url": "https://galeriemagazine.com/the-most-captivating-works-at-design-miami-2026/",
+  "category": "feira",
+  "brands": [
+   "Achille Salvagni",
+   "Fernando Mastrangelo",
+   "Cristina Grajales Gallery",
+   "Charles Zana",
+   "Irene Cattaneo",
+   "Kohler",
+   "Uchronia",
+   "Lefebvre & Fils",
+   "Sten Studio",
+   "Gustav Craft",
+   "Fendi Casa"
+  ],
+  "resumo": "A Design Miami foi de 1 a 6 de dezembro, ao lado do Miami Beach Convention Center, com mais de 75 expositores e o tema 'Unveiling'. Achille Salvagni retomou o pergaminho aplicado sobre madeira, com peles reaproveitadas da indústria alimentícia, e Sten Studio mostrou a coleção Mineraxis em vidro fundido com formas de cristal. Fernando Mastrangelo usou areia, vidro em pó e óxidos de terras raras na coleção Territories.",
+  "para_hstudio": "Pergaminho e vidro fundido apareceram como superfícies de luxo na feira mais próxima do nosso cliente. Vidro fundido pode virar tampo de mesa lateral ou de centro.",
+  "relevancia": "alta",
+  "tags": [
+   "material",
+   "mesa",
+   "miami"
+  ],
+  "image": "data/img/454f2d690a48.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Pantone escolhe Aqua Splash como cor de 2027",
+  "title_original": "The 2027 Pantone Colour of the Year is a refreshing plunge back into pigment",
+  "source": "Wallpaper*",
+  "url": "https://wallpaper.com/design-interiors/pantone-colour-of-the-year-2027",
+  "category": "tendencia",
+  "brands": [
+   "Pantone",
+   "Benjamin Moore",
+   "Sherwin-Williams"
+  ],
+  "resumo": "A cor Pantone de 2027 é Aqua Splash 14-4812, um azul-esverdeado entre turquesa e verde-folha, depois do branco Cloud Dancer de 2026. Benjamin Moore escolheu Webster Green e Sherwin-Williams escolheu Celery, também tons frios. A Pantone fez uma exposição no Rubell Museum, em Miami, em 3 de dezembro, junto com a Design Miami.",
+  "para_hstudio": "Cor para usar em acento (tecido de almofada, tapete, peça de destaque), não em linha inteira. Combina com a paleta costeira de Miami.",
+  "relevancia": "media",
+  "tags": [
+   "cor"
+  ],
+  "image": "data/img/026d73598141.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "13 instalações de design para ver na Miami Art Week 2026",
+  "title_original": "Thirteen must-see design installations during Miami art week 2026",
+  "source": "Dezeen",
+  "url": "https://www.dezeen.com/?p=2390426",
+  "category": "feira",
+  "brands": [
+   "Germane Barnes",
+   "Poltrona Frau",
+   "SOM",
+   "Haworth",
+   "Patricia Urquiola",
+   "Design Within Reach",
+   "Kasthall",
+   "Studio Drift",
+   "MSCHF",
+   "Kohler"
+  ],
+  "resumo": "O Dezeen lista 13 instalações da Miami Art Week, de 30 de novembro a 6 de dezembro. Entre elas, a prévia de uma coleção de móveis do SOM com a Haworth num espaço desenhado por Patricia Urquiola, na Poltrona Frau. Na Design Miami, aparecem móveis cobertos de caixas de som de Harry Nuriev e móveis plásticos com rodas do MSCHF.",
+  "para_hstudio": "Arquitetos assinando coleções (SOM) e marcas revisitando o próprio arquivo marcaram as ativações do Design District.",
+  "relevancia": "media",
+  "tags": [
+   "miami"
+  ],
+  "image": "data/img/32e038bad57b.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Atualizações de lançamentos de luxo em Miami-Dade em novembro",
+  "title_original": "November 2026 Miami-Dade Luxury Preconstruction Condo Updates",
+  "source": "Condo Black Book",
+  "url": "https://www.condoblackbook.com/blog/november-2026-miami-dade-luxury-preconstruction-condo-updates",
+  "category": "imoveis",
+  "brands": [
+   "Mandarin Oriental",
+   "Faena",
+   "St. Regis",
+   "Rosewood",
+   "Raffles",
+   "Aman",
+   "OKO Group",
+   "Terra Group",
+   "Fortune International Group"
+  ],
+  "resumo": "O resumo de novembro traz o início das vendas do 75 Broadway em Brickell (a partir de US$ 3 milhões) e do LILLI Miami Edgewater da OKO Group (a partir de US$ 1,65 milhão). As residências do Mandarin Oriental começaram as obras em outubro, o Faena Residences no Miami River conseguiu empréstimo de US$ 817 milhões e o St. Regis Sunny Isles refinanciou US$ 463 milhões. Rosewood, Raffles e Aman (ATMA) aparecem como projetos aprovados ou propostos.",
+  "para_hstudio": "A lista de residências de marca em Miami continua crescendo, com entregas entre 2027 e 2031. É o calendário de quando esses apartamentos vão precisar de móveis.",
+  "relevancia": "media",
+  "tags": [
+   "miami"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "title": "Orior lança a coleção Coill em Nova York, com credenza de tampo em mármore verde",
+  "title_original": "Coill Furniture Collection Blends Irish Craftsmanship With Bold, Organic Forms",
+  "source": "Homecrux",
+  "url": "https://www.homecrux.com/coill-furniture-collection-by-orior/436577/",
+  "category": "lancamento",
+  "brands": [
+   "Orior"
+  ],
+  "resumo": "A irlandesa Orior apresentou a coleção Coill em 23 de novembro, na loja do SoHo, em Nova York. Madeira maciça em formas orgânicas: credenza Burren com tampo em mármore esverdeado (US$ 20.790), cômoda Burren (US$ 14.390), mesa de jantar Bowa (US$ 18.240) e mesas de centro Kell (US$ 7.760) e Féla (US$ 10.860).",
+  "para_hstudio": "Referência atual de preço de varejo nos EUA para casegoods de madeira maciça com tampo de pedra. Madeira com mármore verde é uma combinação a observar.",
+  "relevancia": "media",
+  "tags": [
+   "aparador",
+   "mesa",
+   "material",
+   "cor"
+  ],
+  "image": "data/img/09a268800422.jpg"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "EUA propõem novas tarifas da Seção 301 sobre 14 economias, incluindo UE, Vietnã, China e Índia",
+  "title_original": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+  "source": "USTR",
+  "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+  "category": "mercado",
+  "brands": [],
+  "resumo": "O USTR propôs tarifas adicionais sobre produtos de 14 economias por excesso de capacidade estrutural. Os tetos propostos vão de 15% (UE, Japão, Coreia, Suíça, Taiwan) a 35% (Vietnã), com 20% para a China e 25% para a Índia. Ainda é proposta: comentários até 5/1/2027 e audiências a partir de 25/1/2027, sem data de vigência.",
+  "para_hstudio": "Mexe no preço de móveis e componentes que concorrem com os nossos no mercado americano. Se produtos que já pagam a Seção 232 ficam de fora, como diz um resumo da KPMG, ainda está a confirmar.",
+  "relevancia": "alta",
+  "tags": [
+   "tarifa"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Guia da Miami Art Week 2026: o que ver dentro e fora das feiras",
+  "title_original": "designboom's guide to miami art week 2026: what to see in and out of the fairs",
+  "source": "designboom",
+  "url": "https://www.designboom.com/?p=1216975",
+  "category": "feira",
+  "brands": [
+   "The Future Perfect",
+   "Natalia Triantafylli",
+   "Andrew Pierce Scott",
+   "Pedro y Juana",
+   "Craig Robins Collection",
+   "Emmett Moore"
+  ],
+  "resumo": "O guia da designboom destaca 'Under the Libra Sun', de Natalia Triantafylli, apresentado pela The Future Perfect na Villa Paula, com lustres de porcelana, mesas e banquetas em forma de capitel de coluna e as primeiras peças estofadas da designer. Também cita estruturas de aço enegrecido de Andrew Pierce Scott e móveis sob medida de Pedro y Juana no Bass Museum.",
+  "para_hstudio": "Mesa e banqueta com cara de capitel de coluna é uma linguagem arquitetônica clássica reinterpretada. Pode inspirar base de mesa lateral em pedra ou madeira torneada.",
+  "relevancia": "media",
+  "tags": [
+   "mesa",
+   "miami"
+  ],
+  "image": "data/img/a20307e02099.jpg"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Fendi Casa leva à Design Miami coleção inspirada nas pedras das ruas de Roma",
+  "title_original": "A furniture collection inspired by the streets of Rome",
+  "source": "Wallpaper*",
+  "url": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome",
+  "category": "lancamento",
+  "brands": [
+   "Fendi Casa",
+   "Gustav Craft"
+  ],
+  "resumo": "O designer sueco Gustav Craft, vencedor do primeiro Fendi Design Prize, criou a coleção 'Via' para a Fendi Casa a partir dos sampietrini, as pedras de basalto das ruas de Roma. A coleção tem assento em couro trançado, sofá com assento de couro de sela tecido à mão sobre estrutura de aço tubular, mesa de centro com tampo de vidro, espelho apoiado num bloco bruto de basalto e tapete com mapa aéreo da cidade. Ficou exposta na Design Miami de 1 a 6 de dezembro de 2026.",
+  "para_hstudio": "Aço tubular com couro trançado e pedra bruta como base, numa marca de moda que vende em Miami. Vale um estudo de poltrona ou banco em couro tecido sobre estrutura metálica fina.",
+  "relevancia": "alta",
+  "tags": [
+   "poltrona",
+   "material",
+   "miami"
+  ],
+  "image": "data/img/688c73d0fb68.jpg"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Aman confirma ATMA, nova marca que estreia em torre de Brickell",
+  "title_original": "Aman Confirms Its Secret Third Brand Is Atma, Opening in Miami in 2031",
+  "source": "Skift",
+  "url": "https://skift.com/2026/11/10/aman-confirms-its-secret-third-brand-is-atma-opening-in-miami-in-2031/",
+  "category": "imoveis",
+  "brands": [
+   "Aman",
+   "ATMA",
+   "OKO Group",
+   "Oak Row Equities"
+  ],
+  "resumo": "A Aman confirmou que sua terceira marca é a ATMA, com estreia numa torre de 1.049 pés no waterfront de Brickell, prevista para 2031. O projeto tem residências de marca de um quarto a coberturas de seis quartos, um spa e centro de bem-estar de 120.000 pés quadrados e Novak Djokovic como parceiro de programação de longevidade.",
+  "para_hstudio": "Bem-estar e longevidade viraram argumento de venda das residências de luxo. Dá ideia para linhas pensadas em conforto e ergonomia (assento, apoio lombar, materiais naturais).",
+  "relevancia": "media",
+  "tags": [
+   "miami"
+  ],
+  "image": "data/img/41dc8a15f255.jpg"
+ },
+ {
+  "date": "2026-11-02",
+  "title": "Raffles escolhe Coconut Grove para suas primeiras residências independentes",
+  "title_original": "Raffles Chooses Coconut Grove for Its First Standalone Branded Residences",
+  "source": "Resident",
+  "url": "https://resident.com/real-estate-news/2026/11/02/raffles-chooses-coconut-grove-for-its-first-standalone-branded-residences",
+  "category": "imoveis",
+  "brands": [
+   "Raffles",
+   "Accor",
+   "Mast Capital",
+   "BH Group",
+   "Brandon Haw Architecture"
+  ],
+  "resumo": "A Raffles anunciou em 29 de outubro de 2026 seu primeiro empreendimento só residencial, em 2545 South Bayshore Drive, em Coconut Grove. São 35 residências de dois a 4,5 quartos, a partir de US$ 4,5 milhões, com projeto da Brandon Haw Architecture.",
+  "para_hstudio": "Coconut Grove foi o único mercado favorável ao vendedor no 3º trimestre, com a mediana subindo 27,4% (Condo Black Book). 35 residências a partir de US$ 4,5 milhões é a faixa do nosso cliente.",
+  "relevancia": "media",
+  "tags": [
+   "miami"
+  ],
+  "image": "data/img/12d815b534d8.jpg"
+ },
+ {
+  "date": "2026-11-02",
+  "title": "Mercado de condomínios de luxo em Miami mantém alta no 3º trimestre",
+  "title_original": "Q3 2026 Overall Miami Luxury Condo Market Report: Sales Momentum Holds Amid Seasonal Shifts",
+  "source": "Condo Black Book",
+  "url": "https://www.condoblackbook.com/blog/q3-2026-overall-miami-luxury-condo-market-report-sales-momentum-holds-amid-seasonal-shifts",
+  "category": "imoveis",
+  "brands": [],
+  "resumo": "As vendas de condomínios acima de US$ 1 milhão em Miami somaram 318 no 3º trimestre de 2026, alta de 5% e terceiro trimestre seguido de crescimento. A faixa de US$ 2 a 5 milhões liderou, com alta de 18,3%, e Coconut Grove foi o único mercado favorável ao vendedor, com mediana subindo 27,4%. O estoque caiu para 14 meses de oferta.",
+  "para_hstudio": "A faixa de US$ 2 a 5 milhões é a que mais cresce e está perto do nosso cliente. Vale calibrar coleção e preço para esse apartamento, não só para o ultra luxo.",
+  "relevancia": "alta",
+  "tags": [
+   "miami"
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "title": "Roche Bobois lança coleção em torno da poltrona Ovalia",
+  "title_original": "Design: Roche Bobois Maroc présente sa nouvelle collection autour du fauteuil Ovalia d'Henrik Thor-Larsen",
+  "source": "Le360",
+  "url": "https://fr.le360.ma/lifestyle/design-roche-bobois-maroc-presente-sa-nouvelle-collection-autour-du-fauteuil-ovalia-dhenrik-thor_54ANSYHNEZDOXII5RJIGSMACJE/",
+  "category": "lancamento",
+  "brands": [
+   "Roche Bobois",
+   "Henrik Thor-Larsen"
+  ],
+  "resumo": "A Roche Bobois Marrocos apresentou em 15 de outubro de 2026, em Casablanca, a nova coleção centrada na Ovalia, releitura contemporânea da poltrona de Henrik Thor-Larsen. A peça foi mostrada em diferentes acabamentos e cores. O texto é conteúdo de marca.",
+  "para_hstudio": "Mais uma grande marca reeditando um ícone dos anos 60 e 70 com acabamento novo. Reforça olhar os modelos antigos de sucesso da Harmony antes de criar do zero.",
+  "relevancia": "media",
+  "tags": [
+   "poltrona"
+  ],
+  "image": "data/img/b8ae60d9edb3.jpg"
+ },
+ {
+  "date": "2026-10-23",
+  "title": "As melhores estreias do High Point Market de outono 2026",
+  "title_original": "The best debuts at High Point Fall Market 2026",
+  "source": "Business of Home",
+  "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
+  "category": "feira",
+  "brands": [
+   "Baker",
+   "Four Hands",
+   "Century Furniture",
+   "Windsor Smith",
+   "Bernhardt",
+   "Taylor King",
+   "Chelsea House",
+   "Bassett Furniture",
+   "Loloi",
+   "Surya",
+   "Jaipur Living",
+   "Moe's Home",
+   "Kathy Kuo Home"
+  ],
+  "resumo": "A Business of Home reúne os lançamentos do High Point de outono, com padrões fortes, texturas em camadas e desenhos de inspiração antiga. A Baker lançou a coleção de Claudia Afshar (cadeira Ines, mesa de centro Bloc, mesa de jantar Alma), a Four Hands fez uma coleção de 30 anos e a Century apresentou a coleção Anthelion de Windsor Smith. Há muitas colaborações entre designers e fabricantes.",
+  "para_hstudio": "Coleções assinadas por designers de interiores dominaram as estreias do High Point, o principal mercado de móveis dos EUA.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa",
+   "poltrona"
+  ],
+  "image": "data/img/f5042ed922ed.jpg"
+ },
+ {
+  "date": "2026-10-23",
+  "title": "High Point outono 2026: os destaques dos editores da LUXE",
+  "title_original": "High Point Market Fall 2026: Our Editors Share Their Highlights",
+  "source": "LUXE Interiors + Design",
+  "url": "https://luxesource.com/architecture-design/high-point-market-fall-2026-highlights/",
+  "category": "feira",
+  "brands": [
+   "Four Hands",
+   "Hinkley",
+   "American Leather",
+   "Surya",
+   "Visual Comfort & Co.",
+   "Century Furniture",
+   "Windsor Smith",
+   "Cosentino"
+  ],
+  "resumo": "Os editores da LUXE destacaram reedições de arquivo da Four Hands, a nova linha A.L. Studio da American Leather em mohair, bouclé e couro, e a coleção Anthelion de Windsor Smith para a Century, com 40 peças, caneluras e o aparador Grython I com painéis de mármore. As tendências recorrentes foram pedra natural (mármore, travertino, alabastro), latão envelhecido, formas escultóricas e tecidos como mohair e bouclé.",
+  "para_hstudio": "Painel de mármore em aparador e caneluras apareceram entre os destaques do High Point. Vale testar um casegood com frente em pedra ou madeira canelada.",
+  "relevancia": "alta",
+  "tags": [
+   "aparador",
+   "material"
+  ],
+  "image": "data/img/e34ea5e31af8.jpg"
+ },
+ {
+  "date": "2026-10-12",
+  "title": "15 silhuetas marcantes da temporada no High Point",
+  "title_original": "15 striking silhouettes making a splash this season",
+  "source": "Business of Home",
+  "url": "https://businessofhome.com/boh/article/15-striking-silhouettes-making-a-splash-this-season",
+  "category": "tendencia",
+  "brands": [
+   "Theodore Alexander",
+   "Universal Furniture",
+   "Rowe Furniture",
+   "Kravet",
+   "Precedent",
+   "Four Hands",
+   "Hickory Chair",
+   "Bernhardt",
+   "Adriana Hoyos",
+   "Currey & Company"
+  ],
+  "resumo": "A Business of Home aponta proporções generosas e silhuetas exageradas como o tema central do High Point de outono 2026. Entre as peças estão a mesa de centro monolítica Solmere da Theodore Alexander, em madeira bem figurada, o sectional sinuoso Karl da Kravet, a poltrona giratória escultórica Halleigh da Precedent e a reedição do sofá Gondola de 1966 da Rowe.",
+  "para_hstudio": "Volume grande, giratórias escultóricas e mesas monolíticas são a direção do mercado americano. Vale revisar se nossos sofás e poltronas têm escala suficiente para salas de condomínio de alto padrão.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa",
+   "poltrona",
+   "mesa"
+  ],
+  "image": "data/img/b5c28593d62b.jpg"
+ },
+ {
+  "date": "2026-10-07",
+  "title": "Mandarin Oriental começa obras de hotel e residências em Brickell Key",
+  "title_original": "Mandarin Oriental inicia obras de novo hotel e residências em Miami",
+  "source": "Brasilturis",
+  "url": "https://brasilturis.com.br/2026/10/07/mandarin-oriental-obras-hotel-residencias-miami/",
+  "category": "imoveis",
+  "brands": [
+   "Mandarin Oriental",
+   "Swire Properties",
+   "KPF"
+  ],
+  "resumo": "Mandarin Oriental e Swire Properties fizeram a cerimônia de início das obras do hotel e das residências em Brickell Key, com as duas torres projetadas pelo KPF. As vendas residenciais já passam de US$ 1,7 bilhão, incluindo negócios com valores recordes.",
+  "para_hstudio": "Mais de US$ 1,7 bilhão vendido em residências de marca significa centenas de unidades a mobiliar no fim da obra. É um alvo claro para a área de projetos e para parceria com designers desse empreendimento.",
+  "relevancia": "media",
+  "tags": [
+   "miami"
+  ],
+  "image": "data/img/113aeac6137d.jpg"
+ },
+ {
+  "date": "2026-10-07",
+  "title": "Flexform: cinco sistemas de assento, incluindo o novo Quincy",
+  "title_original": "Five products listed by Flexform on Dezeen Showroom",
+  "source": "Dezeen",
+  "url": "https://www.dezeen.com/2026/10/07/modular-seating-sofas-flexform-dezeen-showroom/",
+  "category": "lancamento",
+  "brands": [
+   "Flexform",
+   "Antonio Citterio",
+   "Monica Armani"
+  ],
+  "resumo": "A Flexform reuniu cinco produtos no Dezeen Showroom, entre eles o Quincy (2026), sistema de sofá curvilíneo de Antonio Citterio com encosto sinuoso e almofadas de pluma encaixadas num recorte esculpido. Aparecem também o Groundpiece, cujos braços viram mesa lateral e prateleira, e a coleção externa Margherì, de Monica Armani, com estruturas de inox em forma de pétala.",
+  "para_hstudio": "Braço de sofá que vira mesa de apoio é um recurso funcional simples de adaptar. O Quincy mostra a curva entrando até nas marcas mais lineares.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa"
+  ],
+  "image": "data/img/d0305e4be889.jpg"
+ },
+ {
+  "date": "2026-09-19",
+  "title": "Holly Hunt lança Onward, primeira coleção da nova direção criativa",
+  "title_original": "Holly Hunt's Onward Collection Marks An Ambitious New Evolution",
+  "source": "LUXE Interiors + Design",
+  "url": "https://luxesource.com/products/holly-hunt-onward-collection/",
+  "category": "lancamento",
+  "brands": [
+   "Holly Hunt"
+  ],
+  "resumo": "A Onward é a primeira coleção da Holly Hunt sob Jo Annah Kornak e Chris Eitel, com nove peças de formas arredondadas, estrutura em madeira natural e cores ousadas. O destaque é a slipper chair Selina, de linhas escultóricas. O texto é conteúdo de parceria.",
+  "para_hstudio": "A Holly Hunt é concorrente direta no mesmo cliente. Madeira natural aparente com forma arredondada e cor forte é o caminho que ela escolheu, e dá para comparar com nossas poltronas.",
+  "relevancia": "alta",
+  "tags": [
+   "poltrona",
+   "mesa"
+  ],
+  "image": "data/img/a34307779368.jpg"
+ },
+ {
+  "date": "2026-09-18",
+  "title": "As melhores estreias da Paris Design Week",
+  "title_original": "The best debuts at Paris Design Week",
+  "source": "Business of Home",
+  "url": "https://businessofhome.com/articles/https-businessofhome-com-articles-the-best-debuts-at-paris-design-week-september-2026",
+  "category": "feira",
+  "brands": [
+   "Pierre Frey",
+   "Dedar",
+   "Veronese",
+   "Giobagnara",
+   "Franck Genser",
+   "Masquespacio",
+   "Tikamoon",
+   "L'Objet"
+  ],
+  "resumo": "A Business of Home destaca os lançamentos da Paris Design Week e da Maison&Objet de setembro, com tema 'Pulse in Motion'. Entre eles, a mesa de jantar Milo e o sofá Bellport na Pierre Frey, a luminária Cascade de cones de alabastro e a poltrona Décision em madeira na cor berinjela de Franck Genser. Os temas foram formas escultóricas e surreais, referências art déco, rosas e berinjela, e materiais artesanais como cerâmica, pedra, couro e terrazzo.",
+  "para_hstudio": "Alabastro e pedra facetada aparecem em iluminação e objetos. Para a HStudio, o recado é pedra trabalhada em peças pequenas de apoio, não só em tampo.",
+  "relevancia": "media",
+  "tags": [
+   "material"
+  ],
+  "image": "data/img/d61860e92198.jpg"
+ },
+ {
+  "date": "2026-06-16",
+  "title": "As marcas italianas que se destacaram na Milan Design Week",
+  "title_original": "These Italian Furniture Brands Captivated Us at Milan Design Week",
+  "source": "Azure",
+  "url": "https://www.azuremagazine.com/article/italian-furniture-brands-milan-design-week-2026/",
+  "category": "feira",
+  "brands": [
+   "B&B Italia",
+   "Flexform",
+   "Arflex",
+   "Poliform",
+   "Minotti",
+   "Living Divani",
+   "Molteni&C"
+  ],
+  "resumo": "A Azure destaca a volta da B&B Italia à feira depois de 25 anos, com o sistema Untitled de Vincent Van Duysen em carvalho ou faia com almofadas grandes, e o sofá Quincy da Flexform, inspirado nas salas rebaixadas dos anos 70. Também cita a cama Lanai de Yabu Pushelberg para a Poliform, com sofá integrado atrás, o sofá modular Ruffle da GamFratesi para a Minotti e a poltrona Corsetto de Cristián Mohaded para a Molteni, com cinto de couro apertando o assento.",
+  "para_hstudio": "Cama com sofá integrado e poltrona com cinta de couro são tipologias novas nas marcas italianas que vendem em Miami. O tom geral é anos 70, modular e volumoso.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa",
+   "cama",
+   "poltrona"
+  ],
+  "image": "data/img/8b31dac3380e.jpg"
+ },
+ {
+  "date": "2026-04-29",
+  "title": "As novas tendências de interiores vistas no Salone del Mobile 2026",
+  "title_original": "The new interior design trends we spotted at Salone del Mobile 2026",
+  "source": "Wallpaper*",
+  "url": "https://wallpaper.com/design-interiors/interior-design-trends-2026-milan-design-week-salone-del-mobile",
+  "category": "tendencia",
+  "brands": [
+   "Tacchini",
+   "Minotti",
+   "Visionnaire",
+   "Molteni&C",
+   "Living Divani",
+   "B&B Italia",
+   "Flexform",
+   "Baxter",
+   "Rimadesio",
+   "Cassina",
+   "Lema",
+   "Frigerio"
+  ],
+  "resumo": "A Wallpaper aponta quatro tendências do Salone 2026: laca entrando no estofado (sofás Orion da Minotti, Julian da Molteni&C, Baton Rouge da Visionnaire), mesas escultóricas (Abaco da B&B Italia, Tara da Flexform, Blaine da Minotti), a evolução da cadeira tubular (Avalon da Flexform, reedição CH66 pela Cassina) e revestimentos de parede ricos e maximalistas.",
+  "para_hstudio": "Base ou estrutura laqueada em sofá e mesa escultórica são as duas tendências mais aplicáveis à nossa linha. Vale um teste de sofá com base laqueada colorida.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa",
+   "mesa",
+   "material"
+  ],
+  "image": "data/img/20c67e281b10.jpg"
+ },
+ {
+  "date": "2026-04-22",
+  "title": "Vencedores do EDIDA 2026, prêmio internacional da ELLE Decoration",
+  "title_original": "ELLE Decoration International Design Awards 2026",
+  "source": "ELLE Decoration UK",
+  "url": "https://www.elledecoration.co.uk/design/events/a71015554/elle-decoration-international-design-awards-2026/",
+  "category": "concurso",
+  "brands": [
+   "Tacchini",
+   "Ceccotti",
+   "Lladró",
+   "Bolzan",
+   "Dedar",
+   "Nordic Knots",
+   "Muuto",
+   "Agape",
+   "Pierre Frey",
+   "Puiforcat",
+   "Schiffini"
+  ],
+  "resumo": "O EDIDA 2026 foi anunciado durante a semana de design de Milão. Cristián Mohaded foi o designer do ano e Festen Architecture o designer de interiores do ano. Em assentos venceu o sofá Butter, de Faye Toogood para a Tacchini; em móveis, Teahouse de Christophe Pillet para a Ceccotti; e em cama, a cabeceira Rosary de India Mahdavi para a Bolzan.",
+  "para_hstudio": "O sofá Butter, macio e arredondado, foi premiado e virou família inteira na Tacchini. Mostra que forma suave e volumosa continua sendo o que as revistas premiam.",
+  "relevancia": "alta",
+  "tags": [
+   "sofa"
+  ],
+  "image": "data/img/a122ce64f66f.jpg"
+ },
+ {
+  "date": "2026-04-21",
+  "title": "B&B Italia faz 60 anos entre herança e novos mercados",
+  "title_original": "B&B Italia, industrial leverage between heritage and new markets",
+  "source": "Il Sole 24 Ore",
+  "url": "https://en.ilsole24ore.com/art/bb-italia-industrial-lever-heritage-and-new-markets-AI6GjbWC",
+  "category": "mercado",
+  "brands": [
+   "B&B Italia",
+   "Maxalto"
+  ],
+  "resumo": "A B&B Italia voltou ao Salone depois de 25 anos para marcar seus 60 anos, com novidades de Van Duysen, Anastassiades, Morrison, Citterio e Bouroullec e a reedição da poltrona Nena, de Richard Sapper. O faturamento de 2025 foi de 250 milhões de euros, contra 263,4 milhões em 2024, e cerca de 80% vem de fora da Itália. A América do Norte cresce principalmente por projetos de contract e B2B.",
+  "para_hstudio": "Até a B&B Italia caiu no alto padrão e está crescendo nos EUA via projetos. Confirma que projeto e contract residencial (condomínios de marca) são o canal a reforçar.",
+  "relevancia": "media",
+  "tags": [
+   "sofa"
+  ],
+  "image": "data/img/47ff959ea5c5.jpg"
+ },
+ {
+  "date": "2025-12-31",
+  "title": "Tarifa 232 sobre estofado com estrutura de madeira sobe para 30% em 1º de janeiro de 2027",
+  "title_original": "Amendments to Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States (Proclamation 11000)",
+  "source": "GovInfo (Casa Branca, Proclamação 11000)",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202501232/html/DCPD-202501232.htm",
+  "category": "mercado",
+  "brands": [],
+  "resumo": "A Proclamação 11000, de 31 de dezembro de 2025, manteve em 25% a tarifa da Seção 232 sobre estofados com estrutura de madeira e determina que, a partir de 1º de janeiro de 2027, a alíquota sobe para 30%. A medida saiu no Federal Register em 9 de janeiro de 2026.",
+  "para_hstudio": "Afeta diretamente sofás e poltronas com estrutura de madeira importados pelos EUA a partir de janeiro. Estofado com estrutura de metal não entra nessa camada.",
+  "relevancia": "alta",
+  "tags": [
+   "tarifa",
+   "sofa",
+   "poltrona"
+  ],
+  "image": "data/img/923615458042.jpg"
+ }
 ]

@@ -1,27 +1,23 @@
 {
-  "numero": 1,
-  "data": "2026-12-08",
-  "capa": "https://galeriemagazine.com/the-most-spectacular-design-moments-at-miami-art-week/",
+  "numero": 2,
+  "data": "2026-12-09",
+  "capa": "https://mossandfog.com/design-miami-2026-standouts/",
   "destaques": [
     {
-      "titulo": "Onde apostar agora: vidro grosso e pedra clara",
-      "texto": "Vidro fundido foi premiado na Design Miami e aparece cada vez mais nos projetos da cidade. Travertino com madeira clara domina os interiores novos. O lugar para os dois é mesa de centro, lateral e console."
+      "titulo": "Design Miami fechou: detalhe vale mais que forma nova",
+      "texto": "O que se repetiu nas peças mais comentadas foi acabamento: debrum contrastante no estofado, ônix e pedra translúcida em móvel de apoio, madeira de raiz na base. É o caminho mais barato para renovar sofá, poltrona e aparador que já temos."
     },
     {
-      "titulo": "Mesa escultórica, mas com ideia própria",
-      "texto": "Base monolítica em pedra ou madeira é a tendência mais forte em mesa de apoio, do Salone ao High Point. Como já temos Monolith, Atlas e Talus, a próxima precisa de uma forma que não repita a nossa linha nem copie a de ninguém."
+      "titulo": "Escala: as salas novas de Miami são enormes",
+      "texto": "A cobertura do Perigon tem sala de 60 pés. Prédio de marca com entrega em 2027 pede seccional grande, mesa de jantar longa e aparador fora do padrão. Vale olhar quais peças nossas não chegam nessa escala."
     },
     {
-      "titulo": "Sofá: volume sim, profundidade não",
-      "texto": "As italianas lançaram modulares baixos e muito fundos. Para o nosso cliente, o volume vem da forma e das almofadas, com assento confortável e apoio. A Minotti segue como a referência mais segura no nosso mercado."
+      "titulo": "Preço: casegood de pedra e madeira acima de US$ 14 mil no varejo",
+      "texto": "A Orior lançou em Nova York credenza com tampo de mármore a US$ 20.790 e cômoda a US$ 14.390. É uma régua útil para posicionar aparadores e cômodas com pedra."
     },
     {
-      "titulo": "Cor: acento aqua e menta sobre base clara",
-      "texto": "A Pantone 2027 (Aqua Splash) confirma o que a Flórida já pede: pastel, azul e verde menta. O marrom chocolate que a Europa aponta não é a leitura de Miami."
-    },
-    {
-      "titulo": "Custo: tarifa sobre estofado com estrutura de madeira",
-      "texto": "Fonte setorial fala em subir de 25% para 30% em 1º de janeiro de 2027 (Seção 232). Ainda não confirmado em fonte oficial."
+      "titulo": "Custo: 232 sobe para 30% em janeiro, agora com fonte oficial",
+      "texto": "A Proclamação 11000 confirma a alta de 25% para 30% sobre estofado com estrutura de madeira a partir de 1º de janeiro de 2027. A nova proposta da Seção 301 ainda é só proposta."
     }
   ]
 }
