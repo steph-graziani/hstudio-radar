@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261208v">
+<link rel="stylesheet" href="style.css?v=20261209c">
 </head>
 <body>
 <header class="top">
@@ -19,6 +19,7 @@
   <nav class="wrap tabs" id="tabs">
     <button data-tab="resumo" class="on">Resumo</button>
     <button data-tab="miami">Miami</button>
+    <button data-tab="catalogo">Catálogo</button>
     <button data-tab="noticias">Notícias</button>
     <button data-tab="tendencias">Tendências</button>
     <button data-tab="fluxo">Fluxo de criação</button>
@@ -62,6 +63,22 @@
       <div class="mi-block"><span class="kicker">Onde está o cliente</span><h2 class="h2">Bairros e casas</h2><div id="mi-bairros" class="mi-hoods"></div><div id="mi-vendas" class="mi-sales"></div></div>
       <div class="mi-block"><span class="kicker">Referência</span><h2 class="h2">Tapetes</h2><div id="mi-tapetes" class="bgrid"></div></div>
       <div class="mi-block"><span class="kicker">Móveis</span><h2 class="h2">Marcas que mais pesam em Miami</h2><div id="mi-marcas" class="mi-tags"></div></div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="tab">
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Nossa venda, cotações e projetos</span><h1 class="h1" id="ca-tit"></h1><p class="lead" id="ca-lead"></p></div>
+      <div id="ca-leitura" class="mi-read"></div>
+      <div class="mi-block"><span class="kicker">Onde está a venda</span><h2 class="h2">Categorias e quem lidera</h2><div id="ca-cats" class="ca-bars"></div><p class="ca-note" id="ca-cats-n"></p></div>
+      <div class="mi-block"><span class="kicker">Os modelos que carregam a marca</span><h2 class="h2">Núcleo, subindo e caindo</h2><div class="ca-3"><div><h4>Núcleo 2025-26</h4><div id="ca-nucleo" class="ca-list ol"></div></div><div><h4>Subindo</h4><div id="ca-sobe" class="ca-list"></div></div><div><h4>Caindo</h4><div id="ca-cai" class="ca-list"></div></div></div><p class="ca-note" id="ca-ec"></p></div>
+      <div class="mi-block"><span class="kicker">Coleções novas</span><h2 class="h2">O núcleo antigo ainda é quase tudo</h2><div id="ca-col" class="mi-read ca-r3"></div><h4 class="ca-h4">Sem venda em 2025-26</h4><div id="ca-sem" class="mi-tags"></div><p class="ca-note" id="ca-sem-n"></p></div>
+      <div class="mi-block"><span class="kicker">Como os vendedores compõem</span><h2 class="h2">O ambiente nasce do sofá</h2><div class="ca-2"><div><h4>Saem juntos na mesma venda</h4><div id="ca-pares" class="ca-list ol"></div><p class="ca-note" id="ca-pares-n"></p></div><div><h4>Mais citados nos boards de projeto</h4><table class="ca-t" id="ca-miro"></table><p class="ca-note" id="ca-miro-n"></p></div></div></div>
+      <div class="mi-block"><span class="kicker">O que falta</span><h2 class="h2">O que pedem fora do catálogo</h2><div id="ca-fora" class="mi-read ca-r3"></div><p class="ca-note" id="ca-fora-n"></p><h4 class="ca-h4">Nos boards de projeto</h4><div id="ca-faltas" class="mi-read"></div></div>
+      <div class="mi-block"><span class="kicker">Medida especial</span><h2 class="h2">Jantar é onde o cliente pede mais</h2><div id="ca-medida" class="mi-read ca-r3"></div></div>
+      <div class="mi-block"><span class="kicker">A paleta real do cliente</span><h2 class="h2">Acabamentos que vendem</h2><div id="ca-acab" class="ca-3"></div><p class="ca-note" id="ca-acab-n"></p></div>
+      <div class="mi-block"><span class="kicker">Cotação e venda</span><h2 class="h2">O que fecha bem e o que fecha pouco</h2><div class="ca-2"><div><h4>Fecham bem</h4><div id="ca-bem" class="mi-tags"></div></div><div><h4>Cotam muito, fecham pouco</h4><div id="ca-pouco" class="mi-tags"></div></div></div><p class="ca-note" id="ca-fech-n"></p></div>
+      <div class="mi-block"><span class="kicker">Para a criação</span><h2 class="h2">Oportunidades de produto</h2><div id="ca-op" class="mi-style ca-op"></div><p class="ca-note" id="ca-met"></p></div>
     </div>
   </section>
 
@@ -125,6 +142,6 @@
 </main>
 
 <footer class="foot"><div class="wrap"><span class="logo small">HStudio</span><span>Radar · uso interno do time de produto</span></div></footer>
-<script src="app.js?v=20261208v"></script>
+<script src="app.js?v=20261209c"></script>
 </body>
 </html>

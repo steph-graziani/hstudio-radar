@@ -95,6 +95,10 @@ def main(out, data_dir=None, only_check=False):
             m = FORA_DO_FOCO.search(v)
             if m:
                 erros.append(f"fora do foco em {nome}.{k}: '{m.group(0)}' -> {v[:90]}")
+    # aba Catalogo e leitura interna publica: nada de valor em dinheiro, cliente ou vendedor
+    cat = json.dumps(dados.get("catalogo") or {}, ensure_ascii=False)
+    for m in set(re.findall(r"US\$|R\$|\$\s?\d|\d\s?(?:mi|mil|k)\b", cat)):
+        erros.append(f"catalogo.json com valor em dinheiro: '{m}'")
     if "—" in texto:
         avisos.append("tem travessao (—) em algum texto")
 

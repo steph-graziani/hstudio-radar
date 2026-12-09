@@ -1,0 +1,105 @@
+{
+  "atualizado": "2026-12-09",
+  "capa": {
+    "titulo": "O que vende, o que falta",
+    "texto": "Leitura da nossa venda, das cotações e dos projetos dos vendedores para orientar a criação. Base: vendas de 2023 a novembro de 2026, 1.253 cotações (novembro de 2025 a dezembro de 2026) e 367 boards de projeto."
+  },
+  "leitura": [
+    {"titulo": "O núcleo carrega a marca", "texto": "Um grupo pequeno de modelos antigos puxa a venda: seccional San Miguel, tapetes Rio e Tahoe, cadeiras Bella e Soie, Faro, Saturnia, Picasso e o criado Paris. 108 de 373 modelos fazem 80% da receita de móveis e tapetes em 2025-26."},
+    {"titulo": "Coleções novas ainda não entraram na rotina", "texto": "Equilibrium, Presence e Innata somam cerca de 7% da venda de móveis e tapetes de 2026. Das peças novas, vende o que entra fácil no ambiente de sempre (cadeira de jantar, mesa de centro)."},
+    {"titulo": "O ambiente nasce do sofá", "texto": "O vendedor monta em volta do sofá: mesa de centro, lateral, pufe, poltrona e tapete. No quarto, o criado Paris acompanha quase toda cama."},
+    {"titulo": "O que vem de fora não é sofá", "texto": "15% do valor cotado não é do nosso catálogo: outdoor de terceiro, decoração, cortina, papel de parede e peças nossas que saíram do site. Móvel de outra marca quase não aparece."}
+  ],
+  "categorias": [
+    {"nome": "Sofás e seccionais", "pct": 17.9, "lideres": "San Miguel 36%, Faro 13%, Athena 9%"},
+    {"nome": "Poltronas", "pct": 14.8, "lideres": "Cairo, Calin, Greva, Giza, Blumen (8 a 11% cada)"},
+    {"nome": "Mesas de centro", "pct": 10.5, "lideres": "Saturnia 20%, Picasso 19%, Mush 8%"},
+    {"nome": "Cadeiras de jantar", "pct": 10.2, "lideres": "Bella 22%, Soie 18%, Mob 11%"},
+    {"nome": "Mesas de jantar", "pct": 8.0, "lideres": "Pebble, Vienna, Maria, Urban, Yott (9 a 11% cada)"},
+    {"nome": "Camas", "pct": 7.0, "lideres": "Malta 22%, Nobili 15%, Arttis 12%"},
+    {"nome": "Criados-mudos", "pct": 6.2, "lideres": "Paris 26%, Cayman 20%, Barcelona 17%"},
+    {"nome": "Banquetas", "pct": 4.2, "lideres": "Athena 39%, Millie 22%"},
+    {"nome": "Mesas laterais", "pct": 3.4, "lideres": "Petra 23%, Goose 10%, Venturi e Isla 9%"},
+    {"nome": "Pufes", "pct": 2.8, "lideres": "Genova e Alcala 26%, Ufo 17%"},
+    {"nome": "Consoles", "pct": 2.6, "lideres": "Beeh 19%, Edge 16%, Mykonos 14%"},
+    {"nome": "Cômodas", "pct": 2.0, "lideres": "Paris 62%, Turin 33%"}
+  ],
+  "categorias_nota": "Participação de cada categoria na venda de móveis de 2026 (até novembro) e o peso dos líderes dentro dela em 2025-26. Sofá redondo: Andros faz 74% da categoria, Tassel 22%.",
+  "nucleo": ["San Miguel", "Rio (tapete)", "Tahoe (tapete)", "Bella", "Faro", "Soie", "Saturnia", "Picasso", "Geneve (tapete)", "Paris criado", "Athena seccional", "Athena banqueta", "Cairo", "Malta", "Calin", "Greva", "Giza", "Cayman"],
+  "sobe": ["Bella", "Athena banqueta", "Calin", "Cayman", "Nobili", "Blumen", "Picasso", "Giza", "Refuge", "Monolith"],
+  "cai": ["Arttis cama e sofá", "Monterrey", "Chiara cadeira", "India aparador", "Greva", "Plains", "Bilbau", "Arena"],
+  "estoque_custom": "Metade da venda de móveis sai do estoque e metade é feita sob medida (2026: 48% e 52%). Os campeões vendem dos dois jeitos.",
+  "colecoes": [
+    {"nome": "Equilibrium", "texto": "Cerca de 5% da venda de 2026, puxada pela Monolith. Montevideo, Agréable, Patou, Arcadia, Klimt, Espoir, Atlas e Roman não venderam em 2025-26."},
+    {"nome": "Presence", "texto": "Cerca de 1,7%, quase tudo nas cadeiras Siena e Luna. Os sofás Klee, Modum, Otte e Prouvé e as poltronas Spur e Domia ainda não venderam."},
+    {"nome": "Innata", "texto": "Cerca de 0,6% até agora, coleção de 2026."}
+  ],
+  "sem_venda": ["Prouvé", "Otte", "Modum", "Klee", "Montevideo", "Agréable", "Patou", "Spur", "Domia", "Retta", "Klimt", "Arcadia", "Oslo", "Nilo", "Brise", "Zimmer", "Duo Bar", "Modena Bar", "Espoir", "Atlas", "Roman", "Austria", "Viria", "Messina"],
+  "sem_venda_nota": "Móveis do site sem nenhuma venda em 2025-26 (31 de 371). Não quer dizer tirar de linha: muitos são de 2025-26 e ainda não chegaram ao showroom.",
+  "pares": [
+    "Paris cômoda + Paris criado",
+    "San Miguel + Saturnia",
+    "San Miguel + tapete Rio",
+    "Picasso + Petra lateral",
+    "San Miguel + tapete Tahoe",
+    "Malta ou Arttis cama + Paris criado",
+    "Giza poltrona + Petra lateral",
+    "Genova pufe + Goose lateral",
+    "Faro + Picasso"
+  ],
+  "pares_nota": "Peças que mais saem juntas na mesma venda (2024-26), da mais frequente para a menos. Uma venda em duas tem um tipo de peça só.",
+  "miro": {
+    "texto": "Leitura do texto de 367 boards de projeto (2025 e 2026). Em 227 a composição está só em imagem, então os números são o mínimo.",
+    "citados": [
+      {"peca": "Mesa de centro", "modelos": "Saturnia 13, Picasso 10, Orbit 7, Minos 6"},
+      {"peca": "Lateral", "modelos": "Isla 10, Petra 8, Goose 6"},
+      {"peca": "Pufe", "modelos": "Genova 14, Ufo 10"},
+      {"peca": "Sofá e poltrona", "modelos": "San Miguel 11, Cairo 11, Calin 6"},
+      {"peca": "Quarto", "modelos": "Paris criado 13, Malta 8, Luiza 7, Nobili 6"},
+      {"peca": "Jantar e banqueta", "modelos": "Maria 8, Donna 7, Hug 8, Millie 6"},
+      {"peca": "Tapete", "modelos": "Rio 9, Geneve 8, Tahoe 7"}
+    ],
+    "faltas": [
+      {"titulo": "Rack e painel de TV", "texto": "O pedido custom que mais se repete (cerca de 14 boards): 134\" e 156\", flutuante, do teto ao chão, com portas. Hoje sai como marcenaria local."},
+      {"titulo": "Medida especial em peça nossa", "texto": "Mesa de centro menor para caber duas poltronas, cabeceira de 10 ft, console e aparador em outra medida, tapetes de 13x18 a 15x26."},
+      {"titulo": "Jantar grande", "texto": "Mesa de 10 ft para 10 cadeiras, redonda de 2 m, 106\" e 118\", sala de 12 lugares."},
+      {"titulo": "Arte, papel de parede, cortina, luz", "texto": "Em quase todo projeto grande, comprado de outras marcas."}
+    ]
+  },
+  "fora": [
+    {"tipo": "Outdoor de terceiro", "texto": "O maior bloco fora do catálogo, em 82 cotações. O que mais se cota é mesa lateral e cadeira de jantar. A venda de outdoor quase triplicou em 2026."},
+    {"tipo": "Decoração e arte", "texto": "Pacotes de acessórios, quadros, esculturas de parede, plantas. Quase tudo para staging."},
+    {"tipo": "Cortina, persiana e papel de parede", "texto": "Concentrado em poucos vendedores e no time de projetos."},
+    {"tipo": "Peças nossas fora do site, ainda cotadas", "texto": "Liverpool cama, Catalunia, Luxor aparador, Milla bar, Harry, Kiev lateral, India aparador e bar."},
+    {"tipo": "Tapetes nossos que não estão no site", "texto": "Tahoe (cotado em cerca de 100 projetos) e Icon. É correção de site."},
+    {"tipo": "Iluminação", "texto": "Pouco nas cotações (14), aparece mais nos boards de projeto grande."}
+  ],
+  "fora_nota": "442 das 1.253 cotações têm ao menos um item fora do catálogo; esses itens somam 15% do valor cotado.",
+  "medida": [
+    {"titulo": "Jantar lidera", "texto": "12% dos itens de mesa de jantar cotados são custom; a mediana dos custom é 90\" e a maior chegou a 177\". 21 mesas com 120\" ou mais, em 10 projetos."},
+    {"titulo": "O limite da pedra", "texto": "Tampo de pedra em peça inteira vai até 106\" (270 cm). Acima disso precisa de divisória, que hoje entra como remendo."},
+    {"titulo": "Depois do jantar", "texto": "Cama, seccional, sofá redondo, banqueta, aparador e console. Módulos de sofá custom entre 31\" e 110\"."}
+  ],
+  "acabamentos": {
+    "tecidos": ["Linen Sand", "Beige Textured Suede", "Thick Weave Sand", "Milano Texture Beige", "Weave 1707 Sand", "Deluxe Velvet Sand", "Icy Grey", "Braque Armani, Sand e Champagne", "Boucle Ivory"],
+    "bases": ["Stardust", "American Walnut", "Champagne", "Cosmic Bronze", "Italian Elm", "Natural Oak", "Dove Beige", "Sunset Gold"],
+    "tampos": ["Vidro pintado Stardust e Champagne", "Nuvola Gold", "Bronze Mirror", "New Rome", "Krypton"],
+    "nota": "Areia, bege e textura dominam. Cor aparece pouco (veludo terracota, clay). Peça nova deve sair no estoque nessa paleta."
+  },
+  "fechamento": {
+    "bem": ["Calin", "Athena banqueta", "Blumen", "Giza", "Cayman", "Monolith", "Refuge"],
+    "pouco": ["Ethereum", "Paris criado", "Gamboa", "Andros", "Otopeni", "Kona", "Zenith"],
+    "nota": "Comparação entre o que se cota e o que se vende de cada modelo. Antes de mexer no desenho dos que fecham pouco, olhar preço, prazo e presença no showroom."
+  },
+  "oportunidades": [
+    {"titulo": "Outdoor próprio", "texto": "Começar pelo que mais se cota de terceiro: mesa lateral e cadeira de jantar."},
+    {"titulo": "Jantar grande", "texto": "120\" e 132\" de linha nos modelos que mais vendem, com o tampo acima de 106\" resolvido no desenho."},
+    {"titulo": "Pares do núcleo", "texto": "Mesa de centro, lateral e pufe desenhados para San Miguel, Faro e Athena, já com lugar no ambiente que o vendedor monta."},
+    {"titulo": "Família de quarto", "texto": "Cama, criado e cômoda como conjunto. Cômoda hoje é Paris ou Turin."},
+    {"titulo": "Segundo sofá redondo", "texto": "Andros sozinho faz 74% da categoria e tem medida especial frequente."},
+    {"titulo": "Rack e painel de TV", "texto": "O custom que mais aparece nos projetos (134\" a 156\", flutuante, do teto ao chão)."},
+    {"titulo": "Relançar o que segue sendo cotado", "texto": "Liverpool, Catalunia, Luxor, Milla, Harry, Kiev."},
+    {"titulo": "Site e coleções", "texto": "Colocar Tahoe e Icon no site. Levar Equilibrium e Presence para showroom e staging antes de lançar mais peça nelas."}
+  ],
+  "metodo": "Venda pelo sistema financeiro (nome do produto vira modelo e categoria; percentuais sobre valor bruto de linha). Cotações em planilha, só a versão mais nova de cada projeto. Catálogo pelo site em 23/10/2026. Projetos pelo texto dos boards. Nomes que coincidem com peças antigas ficam a confirmar."
+}

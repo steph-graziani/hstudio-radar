@@ -1,5 +1,5 @@
 (function () {
-  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo", "miami"];
+  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo", "miami", "catalogo"];
   const CAT = { lancamento: "Lançamento", feira: "Feira", tendencia: "Tendência", mercado: "Mercado", imoveis: "Imóveis", concurso: "Concurso" };
   const TAG = { sofa: "Sofás", poltrona: "Poltronas", mesa: "Mesas", aparador: "Aparadores", cama: "Camas", material: "Materiais", cor: "Cor", miami: "Miami", tarifa: "Tarifas" };
   const D = {};
@@ -168,6 +168,31 @@
     $("#mi-vendas").innerHTML = V.texto ? `<p>${esc(V.texto)} ${link(V.url, "Zillow")}</p><div class="sales">${(V.exemplos || []).map((x) => `<div><b>${esc(x.valor)}</b><span>${esc(x.endereco)}, ${esc(x.bairro)}</span></div>`).join("")}</div>` : "";
     $("#mi-tapetes").innerHTML = (M.tapetes || []).map((t) => `<div class="brand-c"><h4>${esc(t.nome)}</h4><p>${esc(t.texto)}</p>${link(t.url, "Site")}</div>`).join("");
     $("#mi-marcas").innerHTML = (M.marcas || []).map((m) => `<a data-tab="marcas">${esc(m)}</a>`).join("");
+
+    // Catalogo (leitura interna sem valores)
+    const K = D.catalogo || {};
+    const tx = (id, v) => { const e = $(id); if (e) e.textContent = v || ""; };
+    tx("#ca-tit", (K.capa || {}).titulo); tx("#ca-lead", (K.capa || {}).texto);
+    const blocks = (arr) => (arr || []).map((l) => `<div><h4>${esc(l.titulo || l.nome || l.tipo)}</h4><p>${esc(l.texto)}</p></div>`).join("");
+    const lst = (arr) => (arr || []).map((x) => `<span>${esc(x)}</span>`).join("");
+    const tags = (arr) => (arr || []).map((x) => `<a>${esc(x)}</a>`).join("");
+    $("#ca-leitura").innerHTML = blocks(K.leitura);
+    const mx = Math.max(1, ...(K.categorias || []).map((c) => c.pct));
+    $("#ca-cats").innerHTML = (K.categorias || []).map((c) => `<div class="row"><span class="nm">${esc(c.nome)}</span><span class="bar"><i style="width:${(100 * c.pct / mx).toFixed(1)}%"></i></span><b>${esc(String(c.pct).replace(".", ","))}%</b><span class="ld">${esc(c.lideres)}</span></div>`).join("");
+    tx("#ca-cats-n", K.categorias_nota);
+    $("#ca-nucleo").innerHTML = lst(K.nucleo); $("#ca-sobe").innerHTML = lst(K.sobe); $("#ca-cai").innerHTML = lst(K.cai); tx("#ca-ec", K.estoque_custom);
+    $("#ca-col").innerHTML = blocks(K.colecoes); $("#ca-sem").innerHTML = tags(K.sem_venda); tx("#ca-sem-n", K.sem_venda_nota);
+    $("#ca-pares").innerHTML = lst(K.pares); tx("#ca-pares-n", K.pares_nota);
+    const MI = K.miro || {};
+    $("#ca-miro").innerHTML = (MI.citados || []).map((c) => `<tr><td>${esc(c.peca)}</td><td>${esc(c.modelos)}</td></tr>`).join(""); tx("#ca-miro-n", MI.texto);
+    $("#ca-fora").innerHTML = blocks(K.fora); tx("#ca-fora-n", K.fora_nota); $("#ca-faltas").innerHTML = blocks(MI.faltas);
+    $("#ca-medida").innerHTML = blocks(K.medida);
+    const A = K.acabamentos || {};
+    $("#ca-acab").innerHTML = [["Tecidos", A.tecidos], ["Madeira e laca", A.bases], ["Tampos", A.tampos]].map(([t, a]) => `<div><h4>${t}</h4><div class="ca-list">${lst(a)}</div></div>`).join(""); tx("#ca-acab-n", A.nota);
+    const F = K.fechamento || {};
+    $("#ca-bem").innerHTML = tags(F.bem); $("#ca-pouco").innerHTML = tags(F.pouco); tx("#ca-fech-n", F.nota);
+    $("#ca-op").innerHTML = (K.oportunidades || []).map((o, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(o.titulo)}</h4><p>${esc(o.texto)}</p></div>`).join("");
+    tx("#ca-met", K.metodo ? "Método: " + K.metodo : "");
 
     $("#brands").innerHTML = (D.concorrentes || []).map((b) => `<div class="brand-c"><h4>${esc(b.name)}</h4><p class="sub">${[b.country, b.segment].filter(Boolean).map(esc).join(" · ")}${b.miami_presence ? " · em Miami" : ""}</p><p>${esc(b.why)}</p>
       <a href="${safeUrl(b.url)}" target="_blank" rel="noopener">Site</a>${b.news_url ? `<a href="${safeUrl(b.news_url)}" target="_blank" rel="noopener">Novidades</a>` : ""}</div>`).join("");
