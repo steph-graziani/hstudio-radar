@@ -324,6 +324,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .me-in small { margin-top: 10px; font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--linen); }
 .me-lanc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 24px; }
 .me-l .img { aspect-ratio: 4 / 3; margin-bottom: 14px; }
+.me-l .img.silo { background: #fff; }
+.me-l .img.silo img { object-fit: contain; padding: 18px; box-sizing: border-box; }
 .me-l .img.ph, .me-es .img.ph, .me-dcard .img.ph { display: flex; align-items: center; justify-content: center; background: var(--bg); }
 .me-l .img.ph span, .me-es .img.ph span, .me-dcard .img.ph span { font-family: var(--title); font-size: 26px; color: var(--taupe); text-align: center; padding: 0 12px; }
 .me-l .sub, .me-dcard .sub, .me-p .sub { display: block; font-size: 10.5px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--taupe); margin: 0 0 6px; }
