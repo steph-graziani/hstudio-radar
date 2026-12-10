@@ -112,7 +112,7 @@ def main(out, data_dir=None, only_check=False):
     for nome, d in dados.items():
         for k, v in textos(d):
             # designers (Steph, 10/12: "grandes designers de varios lugares, como o jader almeida"): o pais de base pode aparecer
-            if nome == "mercado" and k == "base":
+            if nome == "mercado" and k in ("base", "marcas"):
                 continue
             m = FORA_DO_FOCO.search(v)
             if m:

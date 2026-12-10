@@ -312,3 +312,5 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .me-dcard p { font-size: 13.5px; color: var(--mute); margin: 0 0 8px; }
 .me-dcard p b { color: var(--ink); font-weight: 500; }
 @media (max-width: 1000px) { .me-dgrid { grid-template-columns: 1fr 1fr; } }
+#me-lanc { background: transparent; border: 0; gap: 16px; }
+#me-lanc .brand-c { border: 1px solid var(--linen); }
