@@ -55,6 +55,13 @@
     $("#hero").innerHTML = h ? `<div class="hero"><img src="${safeImg(h.image)}" alt=""><a class="cover" href="${safeUrl(h.url)}" target="_blank" rel="noopener"></a>
       <div class="hero-in wrap"><span class="kicker">Capa · Edição ${esc(ed.numero || "")} · ${esc(fmt(ed.data))}</span><h1>${esc(h.title)}</h1><p>${esc(h.para_hstudio || h.resumo)}</p><div class="src">${esc(h.source)} · ${esc(fmt(h.date))}</div></div></div>` : "";
 
+    const DC = ed.direcao;
+    if (DC && (DC.briefs || []).length) {
+      $("#direcao").hidden = false;
+      if (DC.titulo) $("#dc-tit").textContent = DC.titulo;
+      $("#dc-texto").textContent = DC.texto || "";
+      $("#dc-briefs").innerHTML = DC.briefs.map((b) => `<article class="dc-card">${safeImg(b.image) ? `<div class="img"><img loading="lazy" src="${safeImg(b.image)}" alt=""></div>` : ""}<div class="dc-body"><p class="dc-tag"><span class="dc-acao ${esc((b.acao || "").replace(/\s+/g, "-"))}">${esc(b.acao || "")}</span>${esc(b.tipologia || "")}</p><h3>${esc(b.titulo)}</h3><p class="dc-dir">${esc(b.direcao)}</p>${b.medidas ? `<p class="dc-m"><b>Medidas:</b> ${esc(b.medidas)}</p>` : ""}<p><b>Por quê:</b> ${esc(b.porque)}</p><p><b>Vende?</b> ${esc(b.vende)}</p>${(b.evidencias || []).length ? `<p class="dc-ev">${b.evidencias.map((e) => e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.t)}</a>` : esc(e.t)).join(" · ")}</p>` : ""}</div></article>`).join("");
+    }
     $("#destaques").innerHTML = (ed.destaques || []).map((d) => `<li><h4>${esc(d.titulo)}</h4><p>${esc(d.texto)}</p></li>`).join("");
     $("#r-news").innerHTML = top.filter((n) => n !== h && design(n)).slice(0, 6).map(newsCard).join("");
 
@@ -161,6 +168,10 @@
     $("#mi-estilo").innerHTML = (M.estilo || []).map((e, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.nome)}</h4><p>${esc(e.texto)}</p></div>`).join("");
     const card = (img, kick, title, sub, body, url) => `<div class="mi-card">${safeImg(img) ? `<div class="img"><img loading="lazy" src="${safeImg(img)}" alt=""></div>` : `<div class="img ph"><span>${esc(title)}</span></div>`}
       <span class="kicker">${esc(kick)}</span><h4>${esc(title)}</h4>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}${body}${link(url, "Site")}</div>`;
+    $("#mi-proj-t").textContent = M.projetos_texto || "";
+    $("#mi-pad").innerHTML = (M.projetos_padroes || []).map((x, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(x.titulo)}</h4><p>${esc(x.texto)}</p><small>${esc(x.projetos)}</small></div>`).join("");
+    $("#mi-proj").innerHTML = (M.projetos || []).map((x) => `<article class="mi-pj">${safeImg(x.image) ? `<div class="img"><img loading="lazy" src="${safeImg(x.image)}" alt=""></div>` : ""}<p class="sub">${[x.local, x.revista, x.data ? fmt(x.data) : ""].filter(Boolean).map(esc).join(" · ")}</p><h3>${esc(x.titulo)}</h3><p class="who">${esc(x.designer)}${x.arquiteto ? ` · arq. ${esc(x.arquiteto)}` : ""}</p><ul class="mv">${(x.moveis || []).map((m) => `<li>${esc(m)}</li>`).join("")}</ul><p class="mt"><b>Material:</b> ${esc(x.materiais)}</p><p class="mt"><b>Cor:</b> ${esc(x.paleta)}</p><div class="lv"><span>O que levar para a criação</span>${esc(x.leitura)}</div>${link(x.url, x.parceiro ? "Fonte (conteúdo de parceiro)" : "Fonte")}</article>`).join("");
+    $("#mi-esc").innerHTML = (M.escritorios_novos || []).map((x) => `<a class="mi-e" href="${esc(x.url)}" target="_blank" rel="noopener"><h4>${esc(x.nome)}</h4><small>${[x.pessoa, x.cidade].filter(Boolean).map(esc).join(" · ")}</small><p>${esc(x.texto)}</p></a>`).join("");
     $("#mi-pessoas").innerHTML = (M.pessoas || []).map((p) => card(p.image, p.tipo, p.nome, [p.pessoa, p.cidade].filter(Boolean).join(" · "), `<p>${esc(p.texto)}</p>`, p.url)).join("");
     $("#mi-predios").innerHTML = (M.predios || []).map((p) => card(p.image, p.local, p.nome, "", `<ul>${(p.ficha || []).map((f) => `<li>${esc(f)}</li>`).join("")}</ul>`, p.url)).join("");
     $("#mi-bairros").innerHTML = (M.bairros || []).map((b) => `<div><h4>${esc(b.regiao)}</h4><p class="names">${(b.nomes || []).map(esc).join(" · ")}</p><p>${esc(b.texto)}</p></div>`).join("");

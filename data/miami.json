@@ -1,243 +1,573 @@
 {
-  "atualizado": "2026-12-08",
-  "capa": {
-    "image": "data/img/miami_cma.jpg",
-    "credito": "CMA Design Studio, Coral Gables",
-    "url": "https://cma.design/",
-    "titulo": "Tudo começa pela arquitetura",
-    "texto": "Em Miami, os prédios de marca e as casas de arquiteto definem cor, forma e material. O interior vem atrás para combinar. É daqui que a criação parte."
+ "atualizado": "2026-12-08",
+ "capa": {
+  "image": "data/img/miami_cma.jpg",
+  "credito": "CMA Design Studio, Coral Gables",
+  "url": "https://cma.design/",
+  "titulo": "Tudo começa pela arquitetura",
+  "texto": "Em Miami, os prédios de marca e as casas de arquiteto definem cor, forma e material. O interior vem atrás para combinar. É daqui que a criação parte."
+ },
+ "leitura": [
+  {
+   "titulo": "Mercado que muda rápido",
+   "texto": "Quem está em alta hoje não estava há cinco anos. O interior design ficou pulverizado em estúdios menores e independentes, sem um nome que domine tudo."
   },
-  "leitura": [
-    {
-      "titulo": "Mercado que muda rápido",
-      "texto": "Quem está em alta hoje não estava há cinco anos. O interior design ficou pulverizado em estúdios menores e independentes, sem um nome que domine tudo."
-    },
-    {
-      "titulo": "O cliente vive no hotel de luxo",
-      "texto": "Ritz-Carlton, Rosewood, Four Seasons, St. Regis, Waldorf Astoria. Quem compra num prédio de marca quer viver em casa o lifestyle daquele hotel."
-    },
-    {
-      "titulo": "Mercado regional",
-      "texto": "Miami absorve pouca tendência europeia direto. Vale olhar o que está entrando nesses condomínios e nas casas novas."
-    },
-    {
-      "titulo": "Conforto acima de tudo",
-      "texto": "O cliente americano quer tudo confortável. Profundidade e maciez decidem a venda tanto quanto o desenho."
-    }
-  ],
-  "estilo": [
-    {
-      "nome": "Tropical modern",
-      "texto": "Casa integrada ao jardim, muita madeira, beirais largos e brises. O estilo que mais aparece nas casas novas de Miami."
-    },
-    {
-      "nome": "Travertino com madeira clara",
-      "texto": "Combinação muito presente nos interiores novos. Pedra clara e porosa com madeira de tom natural."
-    },
-    {
-      "nome": "Vidro grosso",
-      "texto": "Vidro espesso e fundido aparece cada vez mais em mesas e peças de destaque."
-    },
-    {
-      "nome": "Praia urbana",
-      "texto": "Tons pastel e azul. Verde menta em alta na Flórida."
-    },
-    {
-      "nome": "Geometria e simetria",
-      "texto": "Formas geométricas e composição simétrica agradam sempre, inclusive em tapete. Menos maximalismo, nada étnico."
-    }
-  ],
-  "pessoas": [
-    {
-      "nome": "CMA Design Studio",
-      "pessoa": "Cesar Molina",
-      "tipo": "Arquitetura e interiores",
-      "cidade": "Coral Gables",
-      "texto": "Arquitetura, planejamento e interiores. A referência do tropical modern nas casas de alto padrão de Miami.",
-      "url": "https://cma.design/",
-      "image": "data/img/miami_cma.jpg"
-    },
-    {
-      "nome": "Tamara Feldman Design Studio",
-      "pessoa": "Tamara Feldman",
-      "tipo": "Interiores",
-      "cidade": "Miami",
-      "texto": "Uma das designers mais em alta hoje. Linguagem com influência do México e das linhas limpas do Japão.",
-      "url": "https://www.tamarafeldman.com/",
-      "image": "data/img/miami_tamarafeldman.jpg"
-    },
-    {
-      "nome": "Britto Charette",
-      "pessoa": "",
-      "tipo": "Interiores",
-      "cidade": "Miami",
-      "texto": "Escritório de interiores residenciais de luxo, muito forte em Miami.",
-      "url": "https://www.brittocharette.com/",
-      "image": ""
-    },
-    {
-      "nome": "Design Solutions",
-      "pessoa": "Luciana Fragali",
-      "tipo": "Interiores",
-      "cidade": "Miami",
-      "texto": "Estúdio de interiores de Miami.",
-      "url": "https://ds-miami.com/",
-      "image": ""
-    },
-    {
-      "nome": "Arquitectonica",
-      "pessoa": "",
-      "tipo": "Arquitetura",
-      "cidade": "Miami",
-      "texto": "Escritório nascido em Miami, com projetos no mundo todo. Arquitetura do St. Regis Residences Sunny Isles.",
-      "url": "https://arquitectonica.com/",
-      "image": ""
-    },
-    {
-      "nome": "BAMO",
-      "pessoa": "",
-      "tipo": "Interiores",
-      "cidade": "",
-      "texto": "Interiores do Waldorf Astoria Residences Pompano Beach.",
-      "url": "https://bamo.com/",
-      "image": "data/img/miami_bamo.jpg"
-    },
-    {
-      "nome": "Anastassiadis",
-      "pessoa": "",
-      "tipo": "Interiores",
-      "cidade": "",
-      "texto": "Interiores do St. Regis Residences Sunny Isles.",
-      "url": "",
-      "image": ""
-    },
-    {
-      "nome": "Nichols Architects",
-      "pessoa": "",
-      "tipo": "Arquitetura",
-      "cidade": "",
-      "texto": "Arquitetura do Waldorf Astoria Residences Pompano Beach.",
-      "url": "",
-      "image": ""
-    }
-  ],
-  "predios": [
-    {
-      "nome": "Rosewood Residences Hillsboro Beach",
-      "local": "Hillsboro Beach",
-      "ficha": [
-        "Frente para o mar, na Hillsboro Mile"
-      ],
-      "url": "https://residenceshillsborobeach.com/",
-      "image": "data/img/miami_rosewood_hillsboro.jpg"
-    },
-    {
-      "nome": "St. Regis Residences Sunny Isles Beach",
-      "local": "Sunny Isles Beach",
-      "ficha": [
-        "Arquitetura: Arquitectonica",
-        "Interiores: Anastassiadis",
-        "Residências a partir de US$ 5,1 mi"
-      ],
-      "url": "https://srresidencessunnyislesbeach.com/",
-      "image": ""
-    },
-    {
-      "nome": "Waldorf Astoria Residences Pompano Beach",
-      "local": "Pompano Beach",
-      "ficha": [
-        "Related Group e Merrimac Ventures",
-        "Arquitetura: Nichols Architects",
-        "Interiores: BAMO"
-      ],
-      "url": "https://waldorfpompanoresidence.com/",
-      "image": ""
-    },
-    {
-      "nome": "The Ritz-Carlton Yacht Collection",
-      "local": "Iates",
-      "ficha": [
-        "O mesmo cliente dos prédios de marca, no mar"
-      ],
-      "url": "https://www.ritzcarltonyachtcollection.com/",
-      "image": ""
-    },
-    {
-      "nome": "Four Seasons Palm Beach",
-      "local": "Palm Beach",
-      "ficha": [
-        "Hotel de luxo de referência do cliente"
-      ],
-      "url": "https://www.fourseasons.com/palmbeach/",
-      "image": ""
-    }
-  ],
-  "bairros": [
-    {
-      "regiao": "Sul",
-      "nomes": [
-        "Coral Gables",
-        "Cocoplum",
-        "Coconut Grove",
-        "Pinecrest"
-      ],
-      "texto": "Casas grandes, muito verde, onde o tropical modern mais aparece."
-    },
-    {
-      "regiao": "Ilhas e praias",
-      "nomes": [
-        "Ilhas de Miami Beach",
-        "La Gorce",
-        "Indian Creek",
-        "Bay Harbor",
-        "Bal Harbour",
-        "Sunny Isles",
-        "Golden Beach"
-      ],
-      "texto": "Tudo perto da água é o mais caro. Casas de frente para a baía ou o mar e os prédios de marca."
-    }
-  ],
-  "vendas": {
-    "texto": "Para ver arquitetura e preço: no Zillow, filtrar vendidos nos últimos 18 meses acima de US$ 5 a 10 mi nesses bairros.",
-    "url": "https://www.zillow.com/",
-    "exemplos": [
-      {
-        "endereco": "291 Costanera Rd",
-        "bairro": "Coral Gables",
-        "valor": "US$ 17,4 mi"
-      },
-      {
-        "endereco": "255 Ocean Blvd",
-        "bairro": "Golden Beach",
-        "valor": "US$ 69,5 mi"
-      }
-    ]
+  {
+   "titulo": "O cliente vive no hotel de luxo",
+   "texto": "Ritz-Carlton, Rosewood, Four Seasons, St. Regis, Waldorf Astoria. Quem compra num prédio de marca quer viver em casa o lifestyle daquele hotel."
   },
-  "tapetes": [
-    {
-      "nome": "The Rug Company",
-      "texto": "Tapetes feitos à mão, com coleções assinadas por designers. A referência de luxo em tapete. No site, Shag Mohair a partir de US$ 2.400 e Sheared Mohair a partir de US$ 4.800 (dezembro de 2026).",
-      "url": "https://www.therugcompany.com/"
-    },
-    {
-      "nome": "STARK",
-      "texto": "A maior do mercado americano. Padrões icônicos, colaborações com designers e sob medida. Fundada em 1938.",
-      "url": "https://starkcarpet.com/"
-    },
-    {
-      "nome": "Atelier Février",
-      "texto": "Referência de desenho de tapete contemporâneo.",
-      "url": "https://www.atelierfevrier.com/"
-    },
-    {
-      "nome": "ERDEN",
-      "texto": "Referência de desenho de tapete contemporâneo.",
-      "url": "https://www.erden.studio/"
-    }
-  ],
-  "marcas": [
-    "Minotti",
-    "Artefacto",
-    "Holly Hunt"
+  {
+   "titulo": "Mercado regional",
+   "texto": "Miami absorve pouca tendência europeia direto. Vale olhar o que está entrando nesses condomínios e nas casas novas."
+  },
+  {
+   "titulo": "Conforto acima de tudo",
+   "texto": "O cliente americano quer tudo confortável. Profundidade e maciez decidem a venda tanto quanto o desenho."
+  }
+ ],
+ "estilo": [
+  {
+   "nome": "Tropical modern",
+   "texto": "Casa integrada ao jardim, muita madeira, beirais largos e brises. O estilo que mais aparece nas casas novas de Miami."
+  },
+  {
+   "nome": "Travertino com madeira clara",
+   "texto": "Combinação muito presente nos interiores novos. Pedra clara e porosa com madeira de tom natural."
+  },
+  {
+   "nome": "Vidro grosso",
+   "texto": "Vidro espesso e fundido aparece cada vez mais em mesas e peças de destaque."
+  },
+  {
+   "nome": "Praia urbana",
+   "texto": "Tons pastel e azul. Verde menta em alta na Flórida."
+  },
+  {
+   "nome": "Geometria e simetria",
+   "texto": "Formas geométricas e composição simétrica agradam sempre, inclusive em tapete. Menos maximalismo, nada étnico."
+  }
+ ],
+ "pessoas": [
+  {
+   "nome": "CMA Design Studio",
+   "pessoa": "Cesar Molina",
+   "tipo": "Arquitetura e interiores",
+   "cidade": "Coral Gables",
+   "texto": "Arquitetura, planejamento e interiores. A referência do tropical modern nas casas de alto padrão de Miami.",
+   "url": "https://cma.design/",
+   "image": "data/img/miami_cma.jpg"
+  },
+  {
+   "nome": "Tamara Feldman Design Studio",
+   "pessoa": "Tamara Feldman",
+   "tipo": "Interiores",
+   "cidade": "Miami",
+   "texto": "Uma das designers mais em alta hoje. Linguagem com influência do México e das linhas limpas do Japão.",
+   "url": "https://www.tamarafeldman.com/",
+   "image": "data/img/miami_tamarafeldman.jpg"
+  },
+  {
+   "nome": "Britto Charette",
+   "pessoa": "",
+   "tipo": "Interiores",
+   "cidade": "Miami",
+   "texto": "Escritório de interiores residenciais de luxo, muito forte em Miami.",
+   "url": "https://www.brittocharette.com/",
+   "image": ""
+  },
+  {
+   "nome": "Design Solutions",
+   "pessoa": "Luciana Fragali",
+   "tipo": "Interiores",
+   "cidade": "Miami",
+   "texto": "Estúdio de interiores de Miami.",
+   "url": "https://ds-miami.com/",
+   "image": ""
+  },
+  {
+   "nome": "Arquitectonica",
+   "pessoa": "",
+   "tipo": "Arquitetura",
+   "cidade": "Miami",
+   "texto": "Escritório nascido em Miami, com projetos no mundo todo. Arquitetura do St. Regis Residences Sunny Isles.",
+   "url": "https://arquitectonica.com/",
+   "image": ""
+  },
+  {
+   "nome": "BAMO",
+   "pessoa": "",
+   "tipo": "Interiores",
+   "cidade": "",
+   "texto": "Interiores do Waldorf Astoria Residences Pompano Beach.",
+   "url": "https://bamo.com/",
+   "image": "data/img/miami_bamo.jpg"
+  },
+  {
+   "nome": "Anastassiadis",
+   "pessoa": "",
+   "tipo": "Interiores",
+   "cidade": "",
+   "texto": "Interiores do St. Regis Residences Sunny Isles.",
+   "url": "",
+   "image": ""
+  },
+  {
+   "nome": "Nichols Architects",
+   "pessoa": "",
+   "tipo": "Arquitetura",
+   "cidade": "",
+   "texto": "Arquitetura do Waldorf Astoria Residences Pompano Beach.",
+   "url": "",
+   "image": ""
+  }
+ ],
+ "predios": [
+  {
+   "nome": "Rosewood Residences Hillsboro Beach",
+   "local": "Hillsboro Beach",
+   "ficha": [
+    "Frente para o mar, na Hillsboro Mile"
+   ],
+   "url": "https://residenceshillsborobeach.com/",
+   "image": "data/img/miami_rosewood_hillsboro.jpg"
+  },
+  {
+   "nome": "St. Regis Residences Sunny Isles Beach",
+   "local": "Sunny Isles Beach",
+   "ficha": [
+    "Arquitetura: Arquitectonica",
+    "Interiores: Anastassiadis",
+    "Residências a partir de US$ 5,1 mi"
+   ],
+   "url": "https://srresidencessunnyislesbeach.com/",
+   "image": ""
+  },
+  {
+   "nome": "Waldorf Astoria Residences Pompano Beach",
+   "local": "Pompano Beach",
+   "ficha": [
+    "Related Group e Merrimac Ventures",
+    "Arquitetura: Nichols Architects",
+    "Interiores: BAMO"
+   ],
+   "url": "https://waldorfpompanoresidence.com/",
+   "image": ""
+  },
+  {
+   "nome": "The Ritz-Carlton Yacht Collection",
+   "local": "Iates",
+   "ficha": [
+    "O mesmo cliente dos prédios de marca, no mar"
+   ],
+   "url": "https://www.ritzcarltonyachtcollection.com/",
+   "image": ""
+  },
+  {
+   "nome": "Four Seasons Palm Beach",
+   "local": "Palm Beach",
+   "ficha": [
+    "Hotel de luxo de referência do cliente"
+   ],
+   "url": "https://www.fourseasons.com/palmbeach/",
+   "image": ""
+  }
+ ],
+ "bairros": [
+  {
+   "regiao": "Sul",
+   "nomes": [
+    "Coral Gables",
+    "Cocoplum",
+    "Coconut Grove",
+    "Pinecrest"
+   ],
+   "texto": "Casas grandes, muito verde, onde o tropical modern mais aparece."
+  },
+  {
+   "regiao": "Ilhas e praias",
+   "nomes": [
+    "Ilhas de Miami Beach",
+    "La Gorce",
+    "Indian Creek",
+    "Bay Harbor",
+    "Bal Harbour",
+    "Sunny Isles",
+    "Golden Beach"
+   ],
+   "texto": "Tudo perto da água é o mais caro. Casas de frente para a baía ou o mar e os prédios de marca."
+  }
+ ],
+ "vendas": {
+  "texto": "Para ver arquitetura e preço: no Zillow, filtrar vendidos nos últimos 18 meses acima de US$ 5 a 10 mi nesses bairros.",
+  "url": "https://www.zillow.com/",
+  "exemplos": [
+   {
+    "endereco": "291 Costanera Rd",
+    "bairro": "Coral Gables",
+    "valor": "US$ 17,4 mi"
+   },
+   {
+    "endereco": "255 Ocean Blvd",
+    "bairro": "Golden Beach",
+    "valor": "US$ 69,5 mi"
+   }
   ]
+ },
+ "tapetes": [
+  {
+   "nome": "The Rug Company",
+   "texto": "Tapetes feitos à mão, com coleções assinadas por designers. A referência de luxo em tapete. No site, Shag Mohair a partir de US$ 2.400 e Sheared Mohair a partir de US$ 4.800 (dezembro de 2026).",
+   "url": "https://www.therugcompany.com/"
+  },
+  {
+   "nome": "STARK",
+   "texto": "A maior do mercado americano. Padrões icônicos, colaborações com designers e sob medida. Fundada em 1938.",
+   "url": "https://starkcarpet.com/"
+  },
+  {
+   "nome": "Atelier Février",
+   "texto": "Referência de desenho de tapete contemporâneo.",
+   "url": "https://www.atelierfevrier.com/"
+  },
+  {
+   "nome": "ERDEN",
+   "texto": "Referência de desenho de tapete contemporâneo.",
+   "url": "https://www.erden.studio/"
+  }
+ ],
+ "marcas": [
+  "Minotti",
+  "Artefacto",
+  "Holly Hunt"
+ ],
+ "projetos": [
+  {
+   "titulo": "Pied-à-terre com a noite dos anos 90",
+   "local": "Miami Beach, vista para a Biscayne Bay",
+   "data": "2026-11-21",
+   "revista": "Dezeen",
+   "url": "https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation",
+   "designer": "Evan Edward",
+   "tipo": "Apartamento",
+   "moveis": [
+    "Banquetas Calligaris mostarda",
+    "Banco embutido em veludo Rubelli oliva com mesa redonda de inox",
+    "Par de cadeiras dobráveis dos anos 70 em aço cromado e couro",
+    "Luminária Tito Agnoli para Oluce"
+   ],
+   "materiais": "Pedra de veio marcado, piso de seixo polido, zellige metálico, portas laqueadas",
+   "paleta": "Terracota, laranja queimado, bordô e ocre com mostarda e metálicos",
+   "leitura": "O contrário do branco praiano. Banco embutido em veludo e mesa redonda viram o centro social do apartamento.",
+   "image_page": "https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation",
+   "image": "data/img/me_8de7efc637ae.jpg"
+  },
+  {
+   "titulo": "Casa tropical moderna em Sunset Islands",
+   "local": "Sunset Islands, Miami Beach",
+   "data": "2026-07-03",
+   "revista": "Luxe Interiors + Design",
+   "parceiro": true,
+   "url": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/",
+   "designer": "Charlotte Dunagan (Dunagan Design)",
+   "arquiteto": "Ralph Choeff (Choeff Levy Fischman)",
+   "tipo": "Casa",
+   "moveis": [
+    "Cadeiras Jens da B&B Italia com mesa de carvalho",
+    "Lustre Vendôme da Ozone",
+    "Sofá bege e mesas de centro redondas"
+   ],
+   "materiais": "Venetian plaster, piso de calcário, carvalho branco, bronze escovado, mármore de veio rosa, verde e dourado",
+   "paleta": "Rosados suaves, verde, dourado e neutros",
+   "leitura": "Sofá baixo bege com mesas de centro redondas em camadas. Luxo silencioso com uma pedra de veio marcante.",
+   "image_page": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/",
+   "image": "data/img/me_3a8e01bac2a6.jpg"
+  },
+  {
+   "titulo": "Condo minimalista de colecionadores",
+   "local": "Miami",
+   "data": "2026-03-17",
+   "revista": "Luxe Interiors + Design",
+   "url": "https://luxesource.com/home-tours/minimalist-modern-miami-condo-nicole-white/",
+   "designer": "Nicole White Designs Interiors",
+   "arquiteto": "Norman Blandon (N25 Architecture Co.)",
+   "tipo": "Apartamento em torre",
+   "moveis": [
+    "Sofá Eos da Artefacto",
+    "Poltronas giratórias Modena Classic da Interlude Home",
+    "Conjunto de mesas de centro Amerigo",
+    "Mesa de jantar Giovanni da Made Goods",
+    "Cadeiras de jantar em veludo rosa"
+   ],
+   "materiais": "Porcelanato grande formato, mármore Calacatta Viola, metais dourados",
+   "paleta": "Branco com rosa, ameixa, vinho e carmim",
+   "leitura": "Estofado branco curvo e poltrona giratória virados para a vista. A cor vem do tapete e da pedra.",
+   "image_page": "https://luxesource.com/home-tours/minimalist-modern-miami-condo-nicole-white/",
+   "image": "data/img/me_bdb342d4d5e0.jpg"
+  },
+  {
+   "titulo": "Casa acolhedora em Coral Gables",
+   "local": "Coral Gables",
+   "data": "2026-01-11",
+   "revista": "Luxe Interiors + Design",
+   "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/",
+   "designer": "Constanza Collarte (Collarte Interiors)",
+   "tipo": "Casa",
+   "moveis": [
+    "Cama Seine e cadeiras Toyen da Dmitriy & Co",
+    "Mesa de centro Cupola da RH",
+    "Sofás em tecido marfim",
+    "Par de mesas de centro em travertino",
+    "Daybed em linho verde"
+   ],
+   "materiais": "Tadelakt, travertino, bambu, linho, mármore cinza",
+   "paleta": "Neutros suaves com verdes do jardim",
+   "leitura": "Sofá marfim com par de mesas de travertino e peça antiga misturada. O calor vem do gesso e do tapete persa.",
+   "image_page": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/",
+   "image": "data/img/me_824127e4b052.jpg"
+  },
+  {
+   "titulo": "Apartamento alto em greige e creme",
+   "local": "Estates at Acqua Lina, Sunny Isles",
+   "data": "2025-12-03",
+   "revista": "Ocean Home",
+   "url": "https://www.oceanhomemag.com/architecture/floating-above-the-atlantic-a-sky-high-sunny-isles-sanctuary/",
+   "designer": "Vanessa Rome",
+   "tipo": "Apartamento em torre",
+   "moveis": [
+    "Mesa de jantar desenhada por Mark Jupiter",
+    "Bar com prateleiras de latão e vidro",
+    "Cama sob medida",
+    "Maioria dos móveis feita sob medida"
+   ],
+   "materiais": "Pedra, linho, mohair, Venetian plaster, latão, vidro, alabastro",
+   "paleta": "Greige e creme",
+   "leitura": "Em torre de frente para o mar, o móvel neutro não compete com a vista. A mesa de jantar escultural é a peça principal.",
+   "image_page": "https://www.oceanhomemag.com/architecture/floating-above-the-atlantic-a-sky-high-sunny-isles-sanctuary/",
+   "image": "data/img/me_9599cb3f4a70.jpg"
+  },
+  {
+   "titulo": "Faena Residences em cor",
+   "local": "Faena Residences, Miami Beach",
+   "data": "2025-11-12",
+   "revista": "Luxe Interiors + Design",
+   "parceiro": true,
+   "url": "https://luxesource.com/home-tours/modern-bold-vibrant-miami-condo-fatima-silva/",
+   "designer": "Fatima Silva (FDG Design Group)",
+   "tipo": "Apartamento em torre, casa de férias",
+   "moveis": [
+    "Cama de veludo com tecidos Missoni",
+    "Banquetas Artefacto",
+    "Mesa de centro de madeira petrificada",
+    "Aparador de vidro Lago"
+   ],
+   "materiais": "Veludo, couro, madeira petrificada, vidro, piso de terrazzo",
+   "paleta": "Turquesa, roxos, rosas, coral e amarelo sobre base branca",
+   "leitura": "Seccional branco curvo e base neutra. A cor forte fica no têxtil e no acessório.",
+   "image_page": "https://luxesource.com/home-tours/modern-bold-vibrant-miami-condo-fatima-silva/",
+   "image": "data/img/me_bdc4f0c9e229.jpg"
+  },
+  {
+   "titulo": "Cobertura inteira sobre a Biscayne Bay",
+   "local": "Downtown Miami, 56º andar",
+   "data": "2025-10-29",
+   "revista": "Luxe Interiors + Design",
+   "url": "https://luxesource.com/home-tours/modern-miami-penthouse-alizee-brion/",
+   "designer": "Alizee Brion (Light On White Design Studio)",
+   "tipo": "Cobertura, cerca de 10.000 sq ft",
+   "moveis": [
+    "Poltronas Polus 002 da Pierre Augustin Rose",
+    "Pendentes Lariat da Apparatus",
+    "Console Canyon da Casey Johnson Studio",
+    "Console Draga & Aurel"
+   ],
+   "materiais": "Travertino vein-cut no piso, parede ondulada em carvalho branco, gesso, mármore verde, ágata azul",
+   "paleta": "Brancos, areia, carvão, verdes suaves e azuis",
+   "leitura": "Estofado branco arredondado, travertino e madeira clara curva. A cor fica no azul do mar.",
+   "image_page": "https://luxesource.com/home-tours/modern-miami-penthouse-alizee-brion/",
+   "image": "data/img/me_eac48360cb38.jpg"
+  },
+  {
+   "titulo": "Casa anos 50 refeita em Miami Beach",
+   "local": "Miami Beach, beira d'água",
+   "data": "2025-09-23",
+   "revista": "Luxe Interiors + Design",
+   "parceiro": true,
+   "url": "https://luxesource.com/home-tours/modern-bold-miami-beach-home-taylor-abess/",
+   "designer": "Taylor Abess (Parlor Interiors)",
+   "tipo": "Casa",
+   "moveis": [
+    "Sofás Pierre Augustin Rose",
+    "Pufes grandes Kelly Wearstler",
+    "Banco Robert Kuo",
+    "Poltrona Atra em veludo Élitis"
+   ],
+   "materiais": "Marchetaria de mármore no piso, carvalho claro, limewash, marcenaria preta com mármore",
+   "paleta": "Base neutra com veludo laranja queimado, magenta e verde",
+   "leitura": "Casca neutra e calma. Uma ou duas peças em veludo saturado fazem a cor da sala.",
+   "image_page": "https://luxesource.com/home-tours/modern-bold-miami-beach-home-taylor-abess/",
+   "image": "data/img/me_c1a5973d8305.jpg"
+  },
+  {
+   "titulo": "Casa serena de seis suítes",
+   "local": "Miami",
+   "data": "2025-09-23",
+   "revista": "Interior Design",
+   "url": "https://interiordesign.net/projects/marcela-cure-serene-miami-home/",
+   "designer": "Marcela Cure",
+   "tipo": "Casa, cerca de 6.000 sq ft",
+   "moveis": [
+    "Sofás B&B Italia",
+    "Cadeiras Warton de Charles Zana",
+    "Cadeiras Eugenio da Luteca",
+    "Console de ônix",
+    "Aparador sob medida em couro e madeira"
+   ],
+   "materiais": "Madeira, couro, latão, pedra, ônix",
+   "paleta": "Nudes e pastéis com metálicos",
+   "leitura": "Sofá italiano baixo e claro, marcenaria em couro e madeira. Paleta que serve para casa de família grande.",
+   "image_page": "https://interiordesign.net/projects/marcela-cure-serene-miami-home/",
+   "image": "data/img/me_90d51d9fdaa4.jpg"
+  },
+  {
+   "titulo": "Pied-à-terre Art Deco em South of Fifth",
+   "local": "South of Fifth, Miami Beach",
+   "data": "2025-09-12",
+   "revista": "Wallpaper",
+   "url": "https://www.wallpaper.com/design-interiors/interior-design/miami-apartment-olga-malyev",
+   "designer": "Olga Malyev (Malyev Schafer)",
+   "tipo": "Apartamento",
+   "moveis": [
+    "Cadeira e mesa Tulip de Saarinen",
+    "Cama estofada em mohair camelo",
+    "Cômoda sob medida inspirada em Charlotte Perriand",
+    "Lustre Sciolari dos anos 70"
+   ],
+   "materiais": "Laca brilhante, pedra de veio marcado, madeira exótica, mohair",
+   "paleta": "Azul-meia-noite, bordô, brancos e beges",
+   "leitura": "Art Deco de Miami relido com laca e mohair, vintage italiano ao lado de marcenaria sob medida.",
+   "image_page": "https://www.wallpaper.com/design-interiors/interior-design/miami-apartment-olga-malyev",
+   "image": "data/img/me_689fa9adb65b.jpg"
+  },
+  {
+   "titulo": "Casa tropical urbana de família",
+   "local": "Miami",
+   "data": "2025-07-24",
+   "revista": "Luxe Interiors + Design",
+   "url": "https://luxesource.com/home-tours/modern-tropical-urban-miami-robert-rionda/",
+   "designer": "Robert Rionda (Robert Rionda Interiors)",
+   "arquiteto": "Cesar A. Molina (CMA Design Studio)",
+   "tipo": "Casa com piscina",
+   "moveis": [
+    "Assentos Hickory Chair",
+    "Cama Kim da Judith Norman",
+    "Banco Baker em linho",
+    "Poltrona e pufe Arhaus",
+    "Mesas de jantar midcentury em nogueira"
+   ],
+   "materiais": "Nogueira, coral stone, rattan, corda, linho, quartzito",
+   "paleta": "Marinho, laranja, azuis suaves, branco e nogueira",
+   "leitura": "Nogueira escura com linho claro e fibra natural. O tropical vem da textura, não do estampado.",
+   "image_page": "https://luxesource.com/home-tours/modern-tropical-urban-miami-robert-rionda/",
+   "image": "data/img/me_6130e5860de3.jpg"
+  },
+  {
+   "titulo": "Casa de lago em North Palm Beach",
+   "local": "North Palm Beach",
+   "data": "2025-06-02",
+   "revista": "Luxe Interiors + Design",
+   "parceiro": true,
+   "url": "https://luxesource.com/home-tours/elegant-indoor-outdoor-living-palm-beach-suzanne-kasler/",
+   "designer": "Suzanne Kasler",
+   "arquiteto": "Domenick J. Treschitta (Historical Concepts)",
+   "tipo": "Segunda casa",
+   "moveis": [
+    "Sofás Dmitriy & Co",
+    "Poltrona Madeleine (Hickory Chair)",
+    "Mesa Swim da Brown Jordan",
+    "Cama e cômoda Nancy Corzine",
+    "Bancos vintage em couro conhaque"
+   ],
+   "materiais": "Scagliola, couro conhaque, latão, ferro forjado",
+   "paleta": "Branco, caramelo, taupe e aqua claro",
+   "leitura": "Neutro clássico com couro conhaque e latão. A versão tradicional, para o cliente de Palm Beach.",
+   "image_page": "https://luxesource.com/home-tours/elegant-indoor-outdoor-living-palm-beach-suzanne-kasler/",
+   "image": "data/img/me_aa7d05b0f508.jpg"
+  }
+ ],
+ "projetos_texto": "Casas e apartamentos do sul da Flórida publicados em revista em 2025 e 2026, com o que cada um usou de móvel. Matérias marcadas como conteúdo de parceiro foram pagas pelo escritório.",
+ "projetos_padroes": [
+  {
+   "titulo": "Estofado claro, baixo e curvo",
+   "texto": "O sofá principal é marfim, bege ou branco, muitas vezes curvo, com poltrona giratória virada para a vista.",
+   "projetos": "Acqua Lina, Faena, Biscayne Bay, Coral Gables, Sunset Islands, casa de seis suítes"
+  },
+  {
+   "titulo": "Casca neutra, uma cor em veludo",
+   "texto": "A cor forte entra numa ou duas peças de veludo (poltrona, banco, cadeira de jantar). O resto fica neutro.",
+   "projetos": "Casa anos 50, condo de colecionadores, Faena, pied-à-terre anos 90"
+  },
+  {
+   "titulo": "Pedra de veio forte e travertino",
+   "texto": "Travertino no piso e na mesa de centro, mármore de veio colorido em bancada e parede.",
+   "projetos": "Biscayne Bay, Coral Gables, condo de colecionadores, Sunset Islands, South of Fifth"
+  },
+  {
+   "titulo": "Mesas de centro em par ou em conjunto",
+   "texto": "No lugar de uma mesa só, par de mesas, conjunto ou redondas sobrepostas.",
+   "projetos": "Coral Gables, Sunset Islands, condo de colecionadores"
+  },
+  {
+   "titulo": "Gesso e madeira quente",
+   "texto": "Venetian plaster, limewash ou tadelakt nas paredes, com carvalho claro ou nogueira.",
+   "projetos": "Sunset Islands, Acqua Lina, casa anos 50, Coral Gables, Biscayne Bay, casa tropical urbana"
+  }
+ ],
+ "escritorios_novos": [
+  {
+   "nome": "Robert Rionda Interiors",
+   "cidade": "Miami",
+   "texto": "Tropical com sofisticação urbana: nogueira, linho e fibra natural.",
+   "url": "https://luxesource.com/gold-list/robert-rionda-interiors/"
+  },
+  {
+   "nome": "Parlor Interiors",
+   "pessoa": "Taylor Abess",
+   "cidade": "Miami",
+   "texto": "Casca neutra em limewash com peças de colecionador em veludo saturado.",
+   "url": "https://luxesource.com/gold-list/parlor-interiors/"
+  },
+  {
+   "nome": "Light On White Design Studio",
+   "pessoa": "Alizee Brion",
+   "cidade": "Miami",
+   "texto": "Neutros com azuis do mar, estofado arredondado, coberturas em torre.",
+   "url": "https://luxesource.com/gold-list/light-on-white-design-studio/"
+  },
+  {
+   "nome": "Evan Edward",
+   "cidade": "Miami Beach e Nova York",
+   "texto": "Minimalismo de alto impacto: arquitetura contida com material e peça de colecionador marcantes.",
+   "url": "https://luxesource.com/gold-list/evan-edward/"
+  },
+  {
+   "nome": "Collarte Interiors",
+   "pessoa": "Constanza Collarte",
+   "cidade": "Miami",
+   "texto": "Tadelakt, travertino e tapete vintage em tons suaves.",
+   "url": "https://luxesource.com/gold-list/collarte-interiors/"
+  },
+  {
+   "nome": "FDG Design Group",
+   "pessoa": "Fatima Silva",
+   "cidade": "Miami",
+   "texto": "Condo de cor forte sobre base branca.",
+   "url": "https://luxesource.com/gold-list/fdg-design-group/"
+  },
+  {
+   "nome": "Nicole White Designs Interiors",
+   "cidade": "Sunrise (Broward)",
+   "texto": "Mistura de maximalismo e minimalismo em condo de Miami.",
+   "url": "https://luxesource.com/gold-list/nicole-white-designs-interiors/"
+  }
+ ]
 }

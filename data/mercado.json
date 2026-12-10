@@ -1,994 +1,994 @@
 {
-  "atualizado": "2026-12-10",
-  "capa": {
-    "titulo": "O que vende",
-    "texto": "O lado comercial da criação: como são as casas do nosso cliente, o que ele compra, de onde vem a referência e o que as marcas de linha estão lançando. Para cruzar com a nossa própria venda, ver a aba Catálogo.",
-    "image_page": "https://luxesource.com/article/modern-miami-home-hilary-matt",
-    "credito": "Casa em Miami Beach, arquitetura Kobi Karp. Luxe, 12/05/2026",
-    "url": "https://luxesource.com/article/modern-miami-home-hilary-matt",
-    "image": "data/img/me_54a8502311f5.jpg"
+ "atualizado": "2026-12-10",
+ "capa": {
+  "titulo": "O que vende",
+  "texto": "O lado comercial da criação: como são as casas do nosso cliente, o que ele compra, de onde vem a referência e o que as marcas de linha estão lançando. Para cruzar com a nossa própria venda, ver a aba Catálogo.",
+  "image_page": "https://luxesource.com/article/modern-miami-home-hilary-matt",
+  "credito": "Casa em Miami Beach, arquitetura Kobi Karp. Luxe, 12/05/2026",
+  "url": "https://luxesource.com/article/modern-miami-home-hilary-matt",
+  "image": "data/img/me_54a8502311f5.jpg"
+ },
+ "leitura": [
+  {
+   "titulo": "O cliente mora, não visita",
+   "texto": "Mais gente está se mudando de vez para Miami em vez de comprar segunda casa, e quem constrói fala em casa principal completa. Móvel de moradia tem que ser confortável de verdade, não só bonito na vitrine."
   },
-  "leitura": [
+  {
+   "titulo": "A casa grande puxa o topo",
+   "texto": "Acima de US$ 1 milhão, a venda de casa subiu e a de condo caiu no fim de 2025. Miami Beach e Coral Gables lideram acima de US$ 10 milhões, e Palm Beach County é a região de luxo que mais cresce em 2026."
+  },
+  {
+   "titulo": "Neutro quente, pedra fosca, curva com disciplina",
+   "texto": "As casas publicadas repetem a mesma lista: base creme, areia e taupe, madeira média, travertino e calcário foscos, sofá curvo ou de braço arredondado, jantar grande retangular. A cor entra no tecido."
+  },
+  {
+   "titulo": "O terraço virou sala",
+   "texto": "Lanai com cozinha, terraço coberto ao longo da casa e marcas abrindo lojas com mais área de jardim do que de salão. Em Miami, outdoor é móvel principal, com a mesma linguagem do interno."
+  }
+ ],
+ "casas": [
+  {
+   "nome": "Condo de prédio de marca",
+   "texto": "Miami é o segundo maior mercado de residências de marca do mundo, com 48 prédios prontos e 55 planejados. Pé-direito de 10 a 12 pés, unidade entregue com acabamento de hotel. Rosewood Hillsboro: paleta suave, madeira natural, calcário, terraços curvos. Waldorf Pompano: tons claros de sol, bouclé e matelassê.",
+   "pede": [
+    "Escala certa para planta aberta: peça grande demais pesa, pequena demais some",
+    "Acabamento no nível do que o prédio entrega",
+    "Linha de terraço no mesmo padrão do interno"
+   ],
+   "fontes": [
     {
-      "titulo": "O cliente mora, não visita",
-      "texto": "Mais gente está se mudando de vez para Miami em vez de comprar segunda casa, e quem constrói fala em casa principal completa. Móvel de moradia tem que ser confortável de verdade, não só bonito na vitrine."
+     "titulo": "Bisnow, 10/05/2026",
+     "url": "https://www.bisnow.com/south-florida/news/multifamily/south-florida-condo-amenities-have-doubled-in-size-since-2020-134506"
     },
     {
-      "titulo": "A casa grande puxa o topo",
-      "texto": "Acima de US$ 1 milhão, a venda de casa subiu e a de condo caiu no fim de 2025. Miami Beach e Coral Gables lideram acima de US$ 10 milhões, e Palm Beach County é a região de luxo que mais cresce em 2026."
+     "titulo": "Resident, Rosewood Hillsboro, 20/01/2026",
+     "url": "https://resident.com/amp/story/real-estate/2026/01/20/inside-rosewood-residences-hillsboro-beach-and-its-five-star-waterfront-living-experience"
     },
     {
-      "titulo": "Neutro quente, pedra fosca, curva com disciplina",
-      "texto": "As casas publicadas repetem a mesma lista: base creme, areia e taupe, madeira média, travertino e calcário foscos, sofá curvo ou de braço arredondado, jantar grande retangular. A cor entra no tecido."
+     "titulo": "Luxe, Waldorf Pompano, 18/05/2024",
+     "url": "https://luxesource.com/article/waldorf-astoria-residences-pompano-beach-coming-2026"
     },
     {
-      "titulo": "O terraço virou sala",
-      "texto": "Lanai com cozinha, terraço coberto ao longo da casa e marcas abrindo lojas com mais área de jardim do que de salão. Em Miami, outdoor é móvel principal, com a mesma linguagem do interno."
+     "titulo": "Million Luxury, 17/01/2026",
+     "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
     }
-  ],
-  "casas": [
+   ],
+   "image_page": "https://resident.com/amp/story/real-estate/2026/01/20/inside-rosewood-residences-hillsboro-beach-and-its-five-star-waterfront-living-experience",
+   "legenda": "Rosewood Residences Hillsboro Beach",
+   "image": "data/img/me_4b6b956b5b1b.jpg"
+  },
+  {
+   "nome": "Casa tropical modern nova",
+   "texto": "Coral Gables, ilhas de Miami Beach, Sunset Islands. Planta aberta, vidro do piso ao teto, terraço coberto ao longo das salas, piscina quase da largura da casa, cozinha externa. Casas novas elevadas por causa do mar, com a vista para a água mandando no layout.",
+   "pede": [
+    "Sofá e poltrona de perfil baixo, que não tapam a vista",
+    "Peça bonita por trás: a sala é vista de dentro e do jardim",
+    "Jantar retangular grande, de 10 a 14 lugares",
+    "Interno e externo da mesma família"
+   ],
+   "fontes": [
     {
-      "nome": "Condo de prédio de marca",
-      "texto": "Miami é o segundo maior mercado de residências de marca do mundo, com 48 prédios prontos e 55 planejados. Pé-direito de 10 a 12 pés, unidade entregue com acabamento de hotel. Rosewood Hillsboro: paleta suave, madeira natural, calcário, terraços curvos. Waldorf Pompano: tons claros de sol, bouclé e matelassê.",
-      "pede": [
-        "Escala certa para planta aberta: peça grande demais pesa, pequena demais some",
-        "Acabamento no nível do que o prédio entrega",
-        "Linha de terraço no mesmo padrão do interno"
-      ],
-      "fontes": [
-        {
-          "titulo": "Bisnow, 10/05/2026",
-          "url": "https://www.bisnow.com/south-florida/news/multifamily/south-florida-condo-amenities-have-doubled-in-size-since-2020-134506"
-        },
-        {
-          "titulo": "Resident, Rosewood Hillsboro, 20/01/2026",
-          "url": "https://resident.com/amp/story/real-estate/2026/01/20/inside-rosewood-residences-hillsboro-beach-and-its-five-star-waterfront-living-experience"
-        },
-        {
-          "titulo": "Luxe, Waldorf Pompano, 18/05/2024",
-          "url": "https://luxesource.com/article/waldorf-astoria-residences-pompano-beach-coming-2026"
-        },
-        {
-          "titulo": "Million Luxury, 17/01/2026",
-          "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
-        }
-      ],
-      "image_page": "https://resident.com/amp/story/real-estate/2026/01/20/inside-rosewood-residences-hillsboro-beach-and-its-five-star-waterfront-living-experience",
-      "legenda": "Rosewood Residences Hillsboro Beach",
-      "image": "data/img/me_4b6b956b5b1b.jpg"
+     "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
+     "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
     },
     {
-      "nome": "Casa tropical modern nova",
-      "texto": "Coral Gables, ilhas de Miami Beach, Sunset Islands. Planta aberta, vidro do piso ao teto, terraço coberto ao longo das salas, piscina quase da largura da casa, cozinha externa. Casas novas elevadas por causa do mar, com a vista para a água mandando no layout.",
-      "pede": [
-        "Sofá e poltrona de perfil baixo, que não tapam a vista",
-        "Peça bonita por trás: a sala é vista de dentro e do jardim",
-        "Jantar retangular grande, de 10 a 14 lugares",
-        "Interno e externo da mesma família"
-      ],
-      "fontes": [
-        {
-          "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
-          "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
-        },
-        {
-          "titulo": "Luxe, Sunset Islands, 03/07/2026",
-          "url": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/"
-        },
-        {
-          "titulo": "House & Garden, SAOTA, 05/08/2026",
-          "url": "https://www.houseandgarden.co.za/interiors/house-tours/miamis-elevated-canal-house-redefines-luxury-waterfront-living-through-climate-responsive-design-5fead635-f61a-497c-9ad3-967576d3b102"
-        },
-        {
-          "titulo": "Miami Realtors, 16/01/2026",
-          "url": "https://www.miamirealtors.com/2026/01/16/south-florida-real-estate-posts-second-most-10m-up-home-sales-in-history/"
-        }
-      ],
-      "image_page": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/",
-      "legenda": "Sunset Islands, Miami Beach",
-      "image": "data/img/me_3a8e01bac2a6.jpg"
+     "titulo": "Luxe, Sunset Islands, 03/07/2026",
+     "url": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/"
     },
     {
-      "nome": "Casa comprada pronta e reformada",
-      "texto": "Cliente que chega de outro estado compra casa pronta e refaz o interior. Em Coral Gables, uma família vinda de Chicago achou a casa fria demais e pediu para aquecer; em Pinecrest, uma casa de 2013 teve a planta refeita. Reforma troca o móvel inteiro.",
-      "pede": [
-        "Madeira e textura que aquecem",
-        "Conjunto completo de sala, jantar e quarto",
-        "Peças que funcionam em planta já existente"
-      ],
-      "fontes": [
-        {
-          "titulo": "Luxe, Coral Gables, 11/01/2026",
-          "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
-        },
-        {
-          "titulo": "Design Milk, Pinecrest, 09/02/2026",
-          "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
-        }
-      ],
-      "image_page": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/",
-      "legenda": "Coral Gables",
-      "image": "data/img/me_824127e4b052.jpg"
+     "titulo": "House & Garden, SAOTA, 05/08/2026",
+     "url": "https://www.houseandgarden.co.za/interiors/house-tours/miamis-elevated-canal-house-redefines-luxury-waterfront-living-through-climate-responsive-design-5fead635-f61a-497c-9ad3-967576d3b102"
     },
     {
-      "nome": "Unidade entregue mobiliada",
-      "texto": "Incorporadoras vendem pacote de mobília: o Rider Residences, em Wynwood, entrega coberturas e lanais mobiliados por uma grande marca americana; nos prédios de grife a mobília costuma ser um upgrade pago. Quem compra quer o ambiente pronto, inteiro.",
-      "pede": [
-        "Ambiente completo e coerente, não peça solta",
-        "Prazo e estoque confiáveis",
-        "Versões que caibam na planta padrão do prédio"
-      ],
-      "fontes": [
-        {
-          "titulo": "Resident, Rider Residences, 29/10/2025",
-          "url": "https://resident.com/real-estate/2025/10/29/the-rider-residences-reveals-rh-furnished-penthouses-and-lanais-in-miami"
-        },
-        {
-          "titulo": "CondoBlackBook, prédios de grife",
-          "url": "https://www.condoblackbook.com/blog/fashion-branded-condos-in-miami"
-        }
-      ],
-      "image_page": "https://resident.com/real-estate/2025/10/29/the-rider-residences-reveals-rh-furnished-penthouses-and-lanais-in-miami",
-      "legenda": "Rider Residences, Wynwood",
-      "image": "data/img/me_4c5345eca71f.jpg"
+     "titulo": "Miami Realtors, 16/01/2026",
+     "url": "https://www.miamirealtors.com/2026/01/16/south-florida-real-estate-posts-second-most-10m-up-home-sales-in-history/"
     }
-  ],
-  "compra": [
+   ],
+   "image_page": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/",
+   "legenda": "Sunset Islands, Miami Beach",
+   "image": "data/img/me_3a8e01bac2a6.jpg"
+  },
+  {
+   "nome": "Casa comprada pronta e reformada",
+   "texto": "Cliente que chega de outro estado compra casa pronta e refaz o interior. Em Coral Gables, uma família vinda de Chicago achou a casa fria demais e pediu para aquecer; em Pinecrest, uma casa de 2013 teve a planta refeita. Reforma troca o móvel inteiro.",
+   "pede": [
+    "Madeira e textura que aquecem",
+    "Conjunto completo de sala, jantar e quarto",
+    "Peças que funcionam em planta já existente"
+   ],
+   "fontes": [
     {
-      "titulo": "A sala decide",
-      "texto": "Na preparação de imóvel para venda, a sala é montada em 91% dos casos, a suíte principal em 83% e o jantar em 69%; a sala é apontada como o ambiente mais importante.",
-      "para_criacao": "Sofá, mesa de centro, cama e jantar primeiro. É onde a peça nova tem mais chance.",
-      "fontes": [
-        {
-          "titulo": "NAR, Profile of Home Staging, mai/2025",
-          "url": "https://nar.realtor/research-and-statistics/research-reports/profile-of-home-staging"
-        }
-      ]
+     "titulo": "Luxe, Coral Gables, 11/01/2026",
+     "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
     },
     {
-      "titulo": "Jantar grande e retangular",
-      "texto": "As casas publicadas em Miami trazem mesa de cerca de 10 pés, para até 14 lugares, em madeira maciça ou travertino, com tampo fino. Na mesa de jantar, a base virou o ponto de diferença nas feiras de 2026.",
-      "para_criacao": "Ter de linha os tamanhos grandes e desenhar a base com cuidado. O tampo pode ser simples.",
-      "fontes": [
-        {
-          "titulo": "Luxe, Miami Beach, 04/11/2026",
-          "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
-        },
-        {
-          "titulo": "Luxe, Coral Gables, 11/01/2026",
-          "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
-        },
-        {
-          "titulo": "Houzz, High Point outono 2026",
-          "url": "https://www.houzz.com/magazine/7-furniture-and-decor-trends-from-the-fall-2026-high-point-market-stsetivw-vs~185982649"
-        }
-      ]
-    },
-    {
-      "titulo": "Sofá baixo, curvo ou de braço arredondado",
-      "texto": "Sofá com costura em canais e curvo, sofá curvo em verde, sofás baixos que conversam entre si. Num apartamento em Sunny Isles publicado pela Luxe (conteúdo de parceria, abril de 2025), a sala e o jantar são da Harmony: sofás, mesas de centro e laterais, tapete, mesa de jantar e aparador. A cliente pediu luz.",
-      "para_criacao": "Sala completa e coerente, com o sofá voltado para a conversa e para a vista, já vende para esse cliente.",
-      "fontes": [
-        {
-          "titulo": "Luxe, Sunny Isles, 02/04/2025",
-          "url": "https://luxesource.com/home-tours/modern-earth-tones-south-florida-apartment-jorge-fuentes/"
-        },
-        {
-          "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
-          "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
-        }
-      ],
-      "image_page": "https://luxesource.com/home-tours/modern-earth-tones-south-florida-apartment-jorge-fuentes/",
-      "legenda": "Sunny Isles: sala e jantar Harmony; na foto, a mesa de jantar (Luxe, 2025)",
-      "image": "data/img/me_1772a0be0ce9.jpg"
-    },
-    {
-      "titulo": "Mesa de centro de pedra",
-      "texto": "Mesa de centro de pedra orgânica, de travertino, de granito levigado: aparece nas casas de Miami e nos lançamentos de High Point das marcas de linha.",
-      "para_criacao": "Pedra natural fosca é o código do luxo comercial hoje. Forma simples, material forte.",
-      "fontes": [
-        {
-          "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
-          "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
-        },
-        {
-          "titulo": "Business of Home, estreias High Point primavera 2026",
-          "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026"
-        },
-        {
-          "titulo": "Business of Home, estreias High Point outono 2026",
-          "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026"
-        }
-      ]
-    },
-    {
-      "titulo": "Seccional de braço fino com muito tecido",
-      "texto": "A Arhaus chama de best-seller o seccional Kipton de braço fino e, em 2026, colocou 80 tecidos novos no programa de estofado sob medida.",
-      "para_criacao": "Volume vem de desenho limpo com muita escolha de tecido e medida, não de forma complicada.",
-      "fontes": [
-        {
-          "titulo": "Arhaus, coleção outono 2026, 27/08/2026",
-          "url": "https://ir.arhaus.com/news-releases/news-release-details/arhaus-celebrates-40-years-timeless-design-fall-2026-collection"
-        }
-      ]
-    },
-    {
-      "titulo": "Conforto e tecido de desempenho",
-      "texto": "O relatório de tendências da ASID para 2026 cita conforto, tecido de desempenho e estrutura durável no residencial. Não há número público de participação nas vendas.",
-      "para_criacao": "Tecido de desempenho e assento confortável são básicos, não diferencial.",
-      "fontes": [
-        {
-          "titulo": "Interior Design, relatório ASID 2026, jan/2026",
-          "url": "https://interiordesign.net/designwire/top-design-trends-asid-2026-report/"
-        }
-      ]
-    },
-    {
-      "titulo": "Prazo confiável",
-      "texto": "Pesquisa com designers mostra que eles deixam de especificar marcas com prazo e estoque pouco confiáveis, mesmo quando gostam do produto.",
-      "para_criacao": "Peça nova tem que nascer pensando no estoque e num prazo que dá para cumprir.",
-      "fontes": [
-        {
-          "titulo": "L.E.K. Consulting, jul/2026",
-          "url": "https://www.lek.com/sites/default/files/2026-07/the-new-gatekeepers-of-premium-home-furnishings-ei.pdf"
-        }
-      ]
-    },
-    {
-      "titulo": "Cliente mais seletivo",
-      "texto": "O gasto mediano planejado em reforma para 2026 caiu de US$ 20 mil para US$ 15 mil, enquanto o gasto na sala subiu.",
-      "para_criacao": "Menos peças, melhores. A peça precisa justificar o preço no material e no acabamento.",
-      "fontes": [
-        {
-          "titulo": "Houzz & Home Study 2026",
-          "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_and_Home_Study_RenovationTrends.pdf"
-        }
-      ]
-    },
-    {
-      "titulo": "Outdoor é móvel principal",
-      "texto": "No sul da Flórida, móvel de terraço é tratado como móvel principal, não acessório. Em 2026, Harbour, Kettal e outras marcas abriram ou ampliaram lojas de outdoor em Miami, uma delas com mais área de jardim do que de loja.",
-      "para_criacao": "Mesa lateral e cadeira de jantar externas são a porta de entrada, com a linguagem do interno.",
-      "fontes": [
-        {
-          "titulo": "Million Luxury, 17/01/2026",
-          "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
-        },
-        {
-          "titulo": "Harbour, showroom Miami, 2026",
-          "url": "https://shopharbour.com/pages/miami-showroom"
-        },
-        {
-          "titulo": "StreetInsider, Kettal em Miami, mai/2026",
-          "url": "https://www.streetinsider.com/PRNewswire/CLIMA+Home+Launches+Kettal+in+Miami+Design+District/26519462.html"
-        }
-      ],
-      "image_page": "https://shopharbour.com/pages/miami-showroom",
-      "sem_imagem": "foto com pessoa em primeiro plano"
-    },
-    {
-      "titulo": "Tamanho de apartamento",
-      "texto": "Quem se muda para condo descobre que os móveis da casa anterior não cabem na planta aberta. Em High Point de outubro apareceu sofá de 82 polegadas pensado para apartamento.",
-      "para_criacao": "Cada sofá novo precisa de uma largura de condo, além da de casa.",
-      "fontes": [
-        {
-          "titulo": "Million Luxury, 17/01/2026",
-          "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
-        },
-        {
-          "titulo": "Home News Now, High Point outubro 2026",
-          "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/"
-        }
-      ]
+     "titulo": "Design Milk, Pinecrest, 09/02/2026",
+     "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
     }
-  ],
-  "inspiracoes": [
+   ],
+   "image_page": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/",
+   "legenda": "Coral Gables",
+   "image": "data/img/me_824127e4b052.jpg"
+  },
+  {
+   "nome": "Unidade entregue mobiliada",
+   "texto": "Incorporadoras vendem pacote de mobília: o Rider Residences, em Wynwood, entrega coberturas e lanais mobiliados por uma grande marca americana; nos prédios de grife a mobília costuma ser um upgrade pago. Quem compra quer o ambiente pronto, inteiro.",
+   "pede": [
+    "Ambiente completo e coerente, não peça solta",
+    "Prazo e estoque confiáveis",
+    "Versões que caibam na planta padrão do prédio"
+   ],
+   "fontes": [
     {
-      "titulo": "Hotel calmo",
-      "texto": "Lançamentos residenciais falam em casa que parece hotel de luxo. Uma cliente de Bal Harbour pediu serenidade e mar, sem arte que chame atenção.",
-      "fontes": [
-        {
-          "titulo": "Traded, Kempinski Design District, abr/2026",
-          "url": "https://traded.co/blog/dagrosa-capital-development-partners-reveals-interiors-for-kempinski-residences-miami-design-district/"
-        },
-        {
-          "titulo": "Luxe, Bal Harbour, 07/03/2025",
-          "url": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/"
-        }
-      ],
-      "image_page": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/",
-      "legenda": "Bal Harbour (Luxe, 2025)",
-      "image": "data/img/me_396221cacce3.jpg"
+     "titulo": "Resident, Rider Residences, 29/10/2025",
+     "url": "https://resident.com/real-estate/2025/10/29/the-rider-residences-reveals-rh-furnished-penthouses-and-lanais-in-miami"
     },
     {
-      "titulo": "Tropical sem cara de praia",
-      "texto": "Clientes pedem tropical mais fresco, sem tema de praia, e casa de família em vez de casa de veraneio.",
-      "fontes": [
-        {
-          "titulo": "Luxe, casa Rionda, 24/07/2025",
-          "url": "https://luxesource.com/article/modern-tropical-urban-miami-robert-rionda"
-        },
-        {
-          "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
-          "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
-        }
-      ],
-      "image_page": "https://luxesource.com/article/modern-tropical-urban-miami-robert-rionda",
-      "image": "data/img/me_893ad8bd853a.jpg"
-    },
-    {
-      "titulo": "Rio de Janeiro",
-      "texto": "Uma casa tropical modern em Miami Beach publicada em novembro foi descrita como uma casa que parece o Rio: sofá curvo verde, nogueira, calcário martelado, mesa maciça para 14.",
-      "fontes": [
-        {
-          "titulo": "Luxe, Miami Beach, 04/11/2026",
-          "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
-        }
-      ],
-      "image_page": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/",
-      "legenda": "Miami Beach (Luxe, 2026)",
-      "image": "data/img/me_5174c476dd34.jpg"
-    },
-    {
-      "titulo": "Tulum",
-      "texto": "Areia, madeira quente, concreto e fibras naturais aparecem como referência em casas de Miami.",
-      "fontes": [
-        {
-          "titulo": "DKOR Interiors, Bay Point",
-          "url": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/"
-        }
-      ],
-      "image_page": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/",
-      "image": "data/img/me_556271222a7d.jpg"
+     "titulo": "CondoBlackBook, prédios de grife",
+     "url": "https://www.condoblackbook.com/blog/fashion-branded-condos-in-miami"
     }
-  ],
-  "lancamentos": [
+   ],
+   "image_page": "https://resident.com/real-estate/2025/10/29/the-rider-residences-reveals-rh-furnished-penthouses-and-lanais-in-miami",
+   "legenda": "Rider Residences, Wynwood",
+   "image": "data/img/me_4c5345eca71f.jpg"
+  }
+ ],
+ "compra": [
+  {
+   "titulo": "A sala decide",
+   "texto": "Na preparação de imóvel para venda, a sala é montada em 91% dos casos, a suíte principal em 83% e o jantar em 69%; a sala é apontada como o ambiente mais importante.",
+   "para_criacao": "Sofá, mesa de centro, cama e jantar primeiro. É onde a peça nova tem mais chance.",
+   "fontes": [
     {
-      "marca": "Arhaus",
-      "peca": "Seccional Kipton Slim Arm",
-      "tipologia": "Seccional",
-      "data": "2026-08-27",
-      "texto": "O best-seller declarado da marca volta com pés de madeira de 6 polegadas. Junto, bar cabinet em carvalho branco canelado com Carrara.",
-      "leitura": "Braço fino, desenho limpo e muita opção de tecido giram volume.",
-      "url": "https://ir.arhaus.com/news-releases/news-release-details/arhaus-celebrates-40-years-timeless-design-fall-2026-collection",
-      "image_src": "https://www.arhaus.com/cdn/shop/files/10KIP2PRSCBN_CY250522_247c8a3b-1099-42ea-95da-b4acbf282ade.jpg",
-      "image_page": "https://www.arhaus.com/products/kipton-two-piece-sectional",
-      "image": "data/img/me_89baead8407b.jpg"
-    },
-    {
-      "marca": "Bernhardt",
-      "peca": "Seccional curvo com giro e seccional de assento único",
-      "tipologia": "Seccional",
-      "data": "2026-10-23",
-      "texto": "Coleção de outono com seccional curvo que gira 360 graus, seccional de assento único em tecido de desempenho e couro com motion elétrico.",
-      "leitura": "Curva, giro e conforto entrando no luxo de linha.",
-      "url": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
-      "image_src": "https://businessofhome.com/system/photos/76243/images/medium/BOH_Bernhardt_Furniture_KAtrD0_T8g.jpg?1795449499",
-      "image_page": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
-      "image": "data/img/me_c1c62a86b1ea.jpg"
-    },
-    {
-      "marca": "Bernhardt",
-      "peca": "Seccional Valenti e mesa de centro Lucia",
-      "tipologia": "Seccional e mesa de centro",
-      "data": "2026-05-01",
-      "texto": "Seccional novo e mesa de centro Lucia com tampo de freixo e pernas em acabamento terrazzo; buffet Cestino em madeira e metal com frente facetada.",
-      "leitura": "Textura de pedra entrando no segmento de linha, aqui na base da mesa.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-      "image": "data/img/me_8c082b5d846b.jpg"
-    },
-    {
-      "marca": "Highland House",
-      "peca": "Seccional Renzo",
-      "tipologia": "Seccional",
-      "data": "2026-05-01",
-      "texto": "Formas suavemente arredondadas, pés estofados e almofadas de canto soltas.",
-      "leitura": "Curva macia sem exagero, fácil de pôr em qualquer sala.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-      "image_src": "https://www.highlandhousefurniture.com/ProductCatalog/prod-images/2845-120raf-c_rs_sm2026_hires.jpg",
-      "image_page": "https://www.highlandhousefurniture.com/Consumer/ShowItemDetail.aspx?SKU=2845-120RAF-C",
-      "image": "data/img/me_e285925d9787.jpg"
-    },
-    {
-      "marca": "Hickory Chair",
-      "peca": "Poltrona giratória Aurelia e mesa de centro Oliver",
-      "tipologia": "Poltrona e mesa de centro",
-      "data": "2026-05-01",
-      "texto": "Poltrona giratória e mesa de centro de granito levigado com base de freixo.",
-      "leitura": "Poltrona giratória e pedra fosca aparecem em todas as faixas de marca.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-      "image_src": "https://hickorychair.com/prod-images/hc3515-27_silo_sm2026_hires.jpg",
-      "image_page": "https://hickorychair.com/Products/ProductDetails/HC3515-27",
-      "image": "data/img/me_b4a30f64fb80.jpg",
-      "foto": "silo"
-    },
-    {
-      "marca": "McGuire",
-      "peca": "Mesa de jantar outdoor de travertino e aço",
-      "tipologia": "Jantar outdoor",
-      "data": "2026-05-01",
-      "texto": "Mesa de jantar externa com tampo de travertino e estrutura de aço.",
-      "leitura": "Material de dentro levado para o terraço.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-      "sem_imagem": "sem foto confirmada da peça"
-    },
-    {
-      "marca": "Century Furniture",
-      "peca": "Mesa de centro Solandra (coleção Windsor Smith)",
-      "tipologia": "Mesa de centro",
-      "data": "2026-10-23",
-      "texto": "Mesa de centro de travertino e bar cabinet canelado com mármore Arabescato, numa coleção de 24 peças.",
-      "leitura": "Travertino e canelado como vocabulário do luxo comercial.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-      "image_src": "https://www.centuryfurniture.com/prod-images/i3a-607-v1_silo_0726_hires.jpg",
-      "image_page": "https://www.centuryfurniture.com/product-detail.aspx?sku=I3A-607-V1&section=",
-      "image": "data/img/me_eadacbde0a59.jpg",
-      "foto": "silo"
-    },
-    {
-      "marca": "Baker",
-      "peca": "Mesa de jantar Alma e mesa de centro Bloc (coleção Claudia Afshar)",
-      "tipologia": "Jantar e mesa de centro",
-      "data": "2026-10-23",
-      "texto": "Jantar em nogueira com marchetaria em parquet; mesa de centro com base de madeira burl e tampo de vidro bronze.",
-      "leitura": "Veio de madeira marcante e vidro bronze no topo do comercial.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-      "image_src": "https://s7d2.scene7.com/is/image/bakerinteriorsgroup/BAA6132_Front_3Qrt?qlt=85,1&op_sharpen=1&wid=2000",
-      "image_page": "https://www.bakerfurniture.com/dining/tables/tables/alma-dining-table-baa6132",
-      "image": "data/img/me_7f5c7b79c87d.jpg",
-      "foto": "silo"
-    },
-    {
-      "marca": "Four Hands",
-      "peca": "Sofá Augustine",
-      "tipologia": "Sofá",
-      "data": "2026-10-23",
-      "texto": "Sofá em tecido de desempenho com cara de tapeçaria, numa coleção de 124 peças.",
-      "leitura": "Desempenho deixou de ter cara de tecido técnico.",
-      "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-      "image_src": "https://dd3ka9h4chfr8.cloudfront.net/image/725136000567/image_gpbtdir6m52rhd30k9ensml802/-S1200x1200-FJPG/105769-009_ROM_1.jpg",
-      "image_page": "https://fourhands.com/product/105769-009",
-      "image": "data/img/me_4f58d3ec42d9.jpg"
-    },
-    {
-      "marca": "Eichholtz",
-      "peca": "Sofá Avenley",
-      "tipologia": "Sofá",
-      "data": "2026-10-23",
-      "texto": "Sofá de 82 polegadas em chenille.",
-      "leitura": "Tamanho de apartamento ao lado dos sofás grandes.",
-      "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/",
-      "image_src": "https://cdn.eichholtz.com/media/catalog/product/1/2/120623_0_1.jpg",
-      "image_page": "https://www.eichholtz.com/en/sofa-avenley-120623.html",
-      "image": "data/img/me_f5ffef2115e8.jpg",
-      "foto": "silo"
-    },
-    {
-      "marca": "RH",
-      "peca": "Sofá Vendôme (RH Estates) e família Stratus",
-      "tipologia": "Sofá",
-      "data": "",
-      "texto": "Marca nova com 165 coleções, sofá inspirado num sofá parisiense dos anos 1920 e família de sofás reclináveis.",
-      "leitura": "Clássico refeito e reclinável de luxo chegando ao grande varejo.",
-      "url": "https://www.sleepermagazine.com/stories/products/rh-unveils-rh-estates/",
-      "image": "data/img/me_f9aaa59f8aad.jpg"
-    },
-    {
-      "marca": "Minotti",
-      "peca": "Sistemas Orion, Ruffle e Softcase",
-      "tipologia": "Seccional",
-      "data": "",
-      "texto": "Três sistemas de assento com módulos em ângulo, curvas costuradas e cascas de couro, mais a cama Ruffle e a mesa Blaine.",
-      "leitura": "O modular de referência ficou mais curvo e macio.",
-      "url": "https://www.minotti.com/jp/2026-collection-salone",
-      "image_src": "https://www.minotti.com/media/immagini/55361_n_MINOTTI_SCENES_OF_LIVING_SOFTCASE_01.jpg",
-      "image_page": "https://www.minotti.com/en/softcase",
-      "image": "data/img/me_2995a3d22c55.jpg"
-    },
-    {
-      "marca": "Holly Hunt",
-      "peca": "Coleção Onward",
-      "tipologia": "Sofá, lateral, console",
-      "data": "",
-      "texto": "Sofá Isley com base esculpida em madeira maciça, mesa lateral em bronze e console com pernas de cerâmica verde.",
-      "leitura": "Base de madeira esculpida como assinatura de sofá.",
-      "url": "https://galeriemagazine.com/holly-hunts-onward-collection-signals-an-ambitious-new-era/",
-      "image": "data/img/me_e206eac6ad19.jpg"
+     "titulo": "NAR, Profile of Home Staging, mai/2025",
+     "url": "https://nar.realtor/research-and-statistics/research-reports/profile-of-home-staging"
     }
-  ],
-  "estilos": [
+   ]
+  },
+  {
+   "titulo": "Jantar grande e retangular",
+   "texto": "As casas publicadas em Miami trazem mesa de cerca de 10 pés, para até 14 lugares, em madeira maciça ou travertino, com tampo fino. Na mesa de jantar, a base virou o ponto de diferença nas feiras de 2026.",
+   "para_criacao": "Ter de linha os tamanhos grandes e desenhar a base com cuidado. O tampo pode ser simples.",
+   "fontes": [
     {
-      "nome": "Neutro quente e terroso",
-      "texto": "Taupe, areia, camelo, terracota e oliva sobre base creme; saiu o branco brilhante de galeria e o cinza frio. Em Miami, a cor fica no tecido trocável.",
-      "fontes": [
-        {
-          "titulo": "Miami Living, outono 2026",
-          "url": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing"
-        },
-        {
-          "titulo": "Luxe, South Florida, 19/05/2025",
-          "url": "https://luxesource.com/trends/design-where-you-live-south-florida/"
-        }
-      ],
-      "image_page": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing",
-      "image": "data/img/me_29a4d381bd69.jpg"
+     "titulo": "Luxe, Miami Beach, 04/11/2026",
+     "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
     },
     {
-      "nome": "Curva com disciplina",
-      "texto": "Sofá de canto arredondado, braço inclinado, mesa de centro orgânica. A arquitetura é reta e o móvel faz a curva. Numa pesquisa com designers, 43% apontaram móveis curvos como tendência de 2026.",
-      "fontes": [
-        {
-          "titulo": "Luxe, South Florida, 19/05/2025",
-          "url": "https://luxesource.com/trends/design-where-you-live-south-florida/"
-        },
-        {
-          "titulo": "1stDibs via Business Wire, 17/11/2025",
-          "url": "https://www.businesswire.com/news/home/20251117050937/en"
-        }
-      ],
-      "image_page": "https://luxesource.com/trends/design-where-you-live-south-florida/",
-      "image": "data/img/me_8de9186447c8.jpg"
+     "titulo": "Luxe, Coral Gables, 11/01/2026",
+     "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
     },
     {
-      "nome": "Clássico refeito",
-      "texto": "Nas duas edições de High Point 2026 voltaram a saia, o braço enrolado, o canelado e a peça histórica relançada. Em Miami, arquitetos preveem mais influência tradicional.",
-      "fontes": [
-        {
-          "titulo": "Business of Home, High Point primavera 2026",
-          "url": "https://businessofhome.com/articles/what-happened-at-high-point-market-spring-2026"
-        },
-        {
-          "titulo": "The Real Deal via Brickell Sold, 06/11/2025",
-          "url": "https://www.brickellsold.com/blog/?p=1572"
-        }
-      ],
-      "image_page": "https://businessofhome.com/articles/what-happened-at-high-point-market-spring-2026",
-      "image": "data/img/me_5dcf294625c7.jpg"
-    },
-    {
-      "nome": "Pedra natural fosca",
-      "texto": "Travertino, calcário e ônix em tampo, base, mesa de centro e lareira, sem o brilho de 2020. Aparece em quase toda casa publicada em Miami de 2025 e 2026.",
-      "fontes": [
-        {
-          "titulo": "Luxe, Coral Gables, 11/01/2026",
-          "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
-        },
-        {
-          "titulo": "Luxe, Miami Beach, 04/11/2026",
-          "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
-        },
-        {
-          "titulo": "Design Milk, Pinecrest, 09/02/2026",
-          "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
-        }
-      ],
-      "image_page": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/",
-      "image": "data/img/me_fc70f00bbc63.jpg"
-    },
-    {
-      "nome": "Madeira: Miami e EUA divergem",
-      "texto": "A pesquisa nacional com designers aponta a madeira escura ganhando da clara para 2027. Em Miami, as casas publicadas usam carvalho mel, carvalho claro e nogueira, e a madeira escura pesada ficou de fora. Leitura nossa: nogueira e madeira média fazem a ponte.",
-      "fontes": [
-        {
-          "titulo": "Apartment Therapy, State of Home Design 2027",
-          "url": "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685"
-        },
-        {
-          "titulo": "Miami Living, outono 2026",
-          "url": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing"
-        }
-      ],
-      "image_page": "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685"
+     "titulo": "Houzz, High Point outono 2026",
+     "url": "https://www.houzz.com/magazine/7-furniture-and-decor-trends-from-the-fall-2026-high-point-market-stsetivw-vs~185982649"
     }
-  ],
-  "precos": [
+   ]
+  },
+  {
+   "titulo": "Sofá baixo, curvo ou de braço arredondado",
+   "texto": "Sofá com costura em canais e curvo, sofá curvo em verde, sofás baixos que conversam entre si. Num apartamento em Sunny Isles publicado pela Luxe (conteúdo de parceria, abril de 2025), a sala e o jantar são da Harmony: sofás, mesas de centro e laterais, tapete, mesa de jantar e aparador. A cliente pediu luz.",
+   "para_criacao": "Sala completa e coerente, com o sofá voltado para a conversa e para a vista, já vende para esse cliente.",
+   "fontes": [
     {
-      "marca": "RH",
-      "peca": "Sofá modular Cloud, 3 peças",
-      "preco": "US$ 5.255 (membro) / US$ 8.845 (cheio)",
-      "url": "https://rh.com/us/en/catalog/category/collections.jsp/cat24710015"
+     "titulo": "Luxe, Sunny Isles, 02/04/2025",
+     "url": "https://luxesource.com/home-tours/modern-earth-tones-south-florida-apartment-jorge-fuentes/"
     },
     {
-      "marca": "Arhaus",
-      "peca": "Sofá Ashby",
-      "preco": "US$ 2.700",
-      "url": "https://www.arhaus.com/"
-    },
-    {
-      "marca": "Arhaus",
-      "peca": "Sofá de couro Berwick",
-      "preco": "US$ 8.000",
-      "url": "https://www.arhaus.com/"
-    },
-    {
-      "marca": "Arhaus",
-      "peca": "Mesa de jantar redonda Kensington 60\"",
-      "preco": "US$ 3.900",
-      "url": "https://www.arhaus.com/"
-    },
-    {
-      "marca": "Natuzzi Italia",
-      "peca": "Sofá Mirai 2 lugares (revenda)",
-      "preco": "US$ 4.388",
-      "url": "https://shop.mohd.it/en/mirai-2-seater-sofa.html"
-    },
-    {
-      "marca": "Ligne Roset",
-      "peca": "Sofá Togo (revenda)",
-      "preco": "US$ 10.795 a US$ 13.495",
-      "url": "https://www.dwr.com/living-sofas-sectionals/togo-sofa/100375435.html"
+     "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
+     "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
     }
-  ],
-  "precos_nota": "Preço publicado no site da marca ou de revenda, sem data na página: serve como faixa, não como cotação. Minotti, Poliform, B&B Italia, Holly Hunt e Baker não publicam preço.",
-  "equilibrio": [
+   ],
+   "image_page": "https://luxesource.com/home-tours/modern-earth-tones-south-florida-apartment-jorge-fuentes/",
+   "legenda": "Sunny Isles: sala e jantar Harmony; na foto, a mesa de jantar (Luxe, 2025)",
+   "image": "data/img/me_1772a0be0ce9.jpg"
+  },
+  {
+   "titulo": "Mesa de centro de pedra",
+   "texto": "Mesa de centro de pedra orgânica, de travertino, de granito levigado: aparece nas casas de Miami e nos lançamentos de High Point das marcas de linha.",
+   "para_criacao": "Pedra natural fosca é o código do luxo comercial hoje. Forma simples, material forte.",
+   "fontes": [
     {
-      "titulo": "Uma peça de linha em toda rodada",
-      "texto": "Toda ideação tem pelo menos uma direção que o vendedor põe em qualquer projeto amanhã. A autoral precisa de um motivo comercial e nunca é a única aposta."
+     "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
+     "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
     },
     {
-      "titulo": "A peça nova nasce de um par",
-      "texto": "O ambiente é montado em volta do sofá. Mesa de centro, lateral, pufe e poltrona novos já nascem com o sofá que vende ao lado."
+     "titulo": "Business of Home, estreias High Point primavera 2026",
+     "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026"
     },
     {
-      "titulo": "Estrutura neutra, cor no tecido",
-      "texto": "A peça tem que funcionar em areia, bege e textura, que é o que sai do estoque. A cor de destaque entra como versão."
-    },
-    {
-      "titulo": "Escala de condo e de casa",
-      "texto": "Sofá e jantar com uma medida para apartamento e outra para casa grande, sobre a mesma base de desenho."
-    },
-    {
-      "titulo": "Material forte, forma clara",
-      "texto": "Pedra fosca, madeira com veio, vidro grosso: o material carrega o luxo. Na mesa, a base desenhada é a assinatura."
-    },
-    {
-      "titulo": "Dentro e fora da mesma família",
-      "texto": "Terraço é sala. O que vende dentro ganha versão de fora com a mesma linguagem."
+     "titulo": "Business of Home, estreias High Point outono 2026",
+     "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026"
     }
-  ],
-  "designers": [
+   ]
+  },
+  {
+   "titulo": "Seccional de braço fino com muito tecido",
+   "texto": "A Arhaus chama de best-seller o seccional Kipton de braço fino e, em 2026, colocou 80 tecidos novos no programa de estofado sob medida.",
+   "para_criacao": "Volume vem de desenho limpo com muita escolha de tecido e medida, não de forma complicada.",
+   "fontes": [
     {
-      "nome": "Jader Almeida",
-      "base": "Brasil (Santa Catarina)",
-      "marcas": "Jaderalmeida",
-      "recentes": "Node Line (mesas laterais e de centro de três círculos de madeira unidos por pés centrais), cadeira Trace em madeira maciça com estofado, poltrona Berg. Abriu a primeira loja própria nos EUA em Tribeca, em novembro de 2025.",
-      "assinatura": "Detalhe sutil, forma enxuta, madeira maciça (carvalho e nogueira americanos na linha para os EUA).",
-      "miami": "Teve shop-in-shop de cerca de 280 m² dentro de uma loja em Aventura em 2015; a cadeira Malha é vendida em Miami.",
-      "aprender": "Madeira maciça com desenho enxuto entra no mercado americano como objeto calmo e atemporal.",
-      "url": "https://www.dezeen.com/2026/05/12/jaderalmeida-new-furniture-nycxdesign-2026/",
-      "image_src": "https://static-2026.dezeen.com/uploads/2026/05/Jaderalmeida-new-york_dezeen_2364_col_0.jpg",
-      "fontes": [
-        {
-          "titulo": "Dezeen, 12/05/2026",
-          "url": "https://www.dezeen.com/2026/05/12/jaderalmeida-new-furniture-nycxdesign-2026/"
-        },
-        {
-          "titulo": "Wallpaper, 07/12/2015",
-          "url": "https://wallpaper.com/design/coastal-call-brazilian-designer-jader-almeida-brings-his-furniture-to-miami"
-        }
-      ],
-      "image": "data/img/me_462b70b01100.jpg"
-    },
-    {
-      "nome": "Vincent Van Duysen",
-      "base": "Bélgica",
-      "marcas": "Molteni&C (diretor criativo)",
-      "recentes": "Sofá modular Julian (2026), com vivo contrastante nas bordas e camadas de almofadas no encosto, e a mesa de centro Eter como par.",
-      "assinatura": "Volume calmo; o detalhe está na costura e no vivo, não na forma.",
-      "miami": "Projetou o flagship Molteni&C|Dada no Design District, que ele descreve como mais tropical, com jardim.",
-      "aprender": "No sofá, o luxo é acabamento de alfaiataria: vivo, camadas e proporção generosa.",
-      "url": "https://www.dezeen.com/2026/04/06/julian-modular-sofa-system-vincent-van-duysen-dezeen-showroom/",
-      "fontes": [
-        {
-          "titulo": "Dezeen, 06/04/2026",
-          "url": "https://www.dezeen.com/2026/04/06/julian-modular-sofa-system-vincent-van-duysen-dezeen-showroom/"
-        },
-        {
-          "titulo": "Interior Daily, 01/05/2026",
-          "url": "https://interiordaily.com/article/9834062/molteni-c-s-2026-collection-explores-quiet-sophistication-and-architectural-comfort/"
-        },
-        {
-          "titulo": "Molteni&C, flagship Miami",
-          "url": "https://www.molteni.it/us/local/miami-flagship-store"
-        }
-      ],
-      "image": "data/img/me_1a114d254c10.jpg"
-    },
-    {
-      "nome": "Piero Lissoni",
-      "base": "Itália",
-      "marcas": "Living Divani, B&B Italia, Knoll, Boffi",
-      "recentes": "Sistema Echoo (2025), em que uma casca envolve o sofá inteiro e as almofadas; Super Frog, para os 30 anos da poltrona Frog.",
-      "assinatura": "Purista, horizontal, sistema que se monta conforme a planta.",
-      "miami": "Interiores do Ritz-Carlton Residences Miami Beach, estúdio da B&B Italia no Design District e flagship da Luminaire em Coral Gables.",
-      "aprender": "Quem desenha o prédio também vende o móvel: linguagem limpa que serve de base para o condo de luxo.",
-      "url": "https://www.salonemilano.it/en/prodotti/living-divani/echoo",
-      "image_src": "https://www.salonemilano.it/sites/default/files/styles/libero/public/2024-04/Living_Divani_Echoo__4_.jpg.webp?itok=bk-tm2CL",
-      "fontes": [
-        {
-          "titulo": "Living Divani, coleção 2025 (PDF)",
-          "url": "https://livingdivani.it/public/CMS/Files/11044/Living-Divani_New-Collection-2025.pdf"
-        },
-        {
-          "titulo": "designboom, Ritz-Carlton Miami Beach, 23/04/2015",
-          "url": "https://www.designboom.com/architecture/piero-lissoni-ritz-carlton-residences-miami-beach-04-23-2015/"
-        }
-      ],
-      "image": "data/img/me_378e54819a72.jpg"
-    },
-    {
-      "nome": "Antonio Citterio",
-      "base": "Itália (Milão)",
-      "marcas": "B&B Italia, Maxalto, Flexform",
-      "recentes": "Sistema Cocùn (2025), com assento a 41 cm e borda de alumínio que deixa o estofado com cara de suspenso; módulo curvo novo no Tufty-Time.",
-      "assinatura": "Base leve e técnica embaixo de estofado macio: o sofá parece flutuar.",
-      "miami": "Torre Arte em Surfside e Residences at 1428 Brickell, em obra; loja B&B Italia no Design District.",
-      "aprender": "Base aparente e leve sob estofado generoso dá leveza sem perder conforto.",
-      "url": "https://product-identity.bebitalia.com/en/cocun-divani/",
-      "fontes": [
-        {
-          "titulo": "B&B Italia, Cocùn, 2025",
-          "url": "https://product-identity.bebitalia.com/en/cocun-divani/"
-        },
-        {
-          "titulo": "Dezeen, 1428 Brickell, 24/03/2025",
-          "url": "https://www.dezeen.com/2025/03/24/residences-1428-skyscraper-acpv-architects-under-construction-miami/amp/"
-        }
-      ],
-      "image": "data/img/me_be2a9cf021ca.jpg"
-    },
-    {
-      "nome": "Patricia Urquiola",
-      "base": "Espanha (Milão)",
-      "marcas": "Cassina",
-      "recentes": "Dudet Bold (2025), versão maior do Dudet para salas grandes; cama Mon-Nid, estofado contínuo envolvendo o colchão; sistema modular Ardys (2026).",
-      "assinatura": "Estofado envolvente, costura aparente, escala generosa.",
-      "miami": "Loja própria da Cassina no Design District, com evento da coleção em dezembro de 2025.",
-      "aprender": "Ampliar um ícone que já vende, numa versão maior para salas grandes, é escala certa para casa de alto padrão.",
-      "url": "https://patriciaurquiola.com/product/mon-nid-bed",
-      "fontes": [
-        {
-          "titulo": "MOHD, Cassina 2025",
-          "url": "https://inspire.mohd.it/en/cassina-2025-design-journey-masters-light-materials/"
-        },
-        {
-          "titulo": "Patricia Urquiola, Mon-Nid",
-          "url": "https://patriciaurquiola.com/product/mon-nid-bed"
-        },
-        {
-          "titulo": "Cassina, perspectiva 2026",
-          "url": "https://www.cassina.com/be/en/news/cassina-journal/the-cassina-perspective-2026.html"
-        }
-      ],
-      "sem_imagem": "logo"
-    },
-    {
-      "nome": "Christophe Delcourt",
-      "base": "França",
-      "marcas": "Molteni&C, Delcourt Collection",
-      "recentes": "Sofá Emile (2025), módulos que formam círculo, semicírculo ou vis-à-vis; sofá Edmond, mesa de centro Jeanne e poltronas Armand e Leonard (2026).",
-      "assinatura": "Madeira e matéria-prima em primeiro plano, feitas com marceneiros, ceramistas e fundidores.",
-      "miami": "Vendido no flagship Molteni do Design District.",
-      "aprender": "Sofá pensado para ser visto de todos os lados, que funciona no meio da sala e não só na parede.",
-      "url": "https://molteni.it/en/designer/christophe-delcourt",
-      "fontes": [
-        {
-          "titulo": "Molteni&C, Christophe Delcourt",
-          "url": "https://molteni.it/en/designer/christophe-delcourt"
-        },
-        {
-          "titulo": "Sugar & Cream, Emile, 2025",
-          "url": "https://sugarandcream.co/?p=115679"
-        },
-        {
-          "titulo": "Interior Daily, 01/05/2026",
-          "url": "https://interiordaily.com/article/9834062/molteni-c-s-2026-collection-explores-quiet-sophistication-and-architectural-comfort/"
-        }
-      ]
-    },
-    {
-      "nome": "Pierre Yovanovitch",
-      "base": "França (Paris e Nova York)",
-      "marcas": "Pierre Yovanovitch Mobilier",
-      "recentes": "Coleção Été 25: sofá redondo Alexis com costas em ráfia trançada, cadeira Papillon, cadeira e banqueta Eze em carvalho com palha.",
-      "assinatura": "Fibra natural com madeira clara, artesanato francês e suíço, forma arredondada.",
-      "miami": "Não achamos projeto nem loja em Miami.",
-      "aprender": "Ráfia, palha e carvalho resolvem o luxo do litoral, muito perto do clima de Miami.",
-      "url": "https://wallpaper.com/design-interiors/furniture/pierre-yovanovitch-ete-2025",
-      "image_src": "https://cdn.mos.cms.futurecdn.net/Aymud4zY4PFxgfETWtjo3B.png",
-      "fontes": [
-        {
-          "titulo": "Wallpaper, 10/05/2025",
-          "url": "https://wallpaper.com/design-interiors/furniture/pierre-yovanovitch-ete-2025"
-        }
-      ],
-      "image": "data/img/me_84abd85f2ec5.jpg"
-    },
-    {
-      "nome": "India Mahdavi",
-      "base": "França (Paris)",
-      "marcas": "Ralph Pucci (coleção Polychromia)",
-      "recentes": "Polychromia, em compósito fosco de gesso e resina: banco, console, mesas e cadeiras; pedestais cilíndricos de blocos empilhados.",
-      "assinatura": "Cor forte, geometria simples, acabamento fosco.",
-      "miami": "Mostrada na Miami Art Week 2026, na galeria da Pucci em Wynwood.",
-      "aprender": "Cor e geometria simples fazem uma peça de destaque; para nós, como versão, sobre a base neutra.",
-      "url": "https://galeriemagazine.com/india-mahdavi-gives-ralph-puccis-signature-plasterglass-a-colorful-spark/",
-      "fontes": [
-        {
-          "titulo": "Galerie, 07/12/2026",
-          "url": "https://galeriemagazine.com/india-mahdavi-gives-ralph-puccis-signature-plasterglass-a-colorful-spark/"
-        }
-      ],
-      "image": "data/img/me_4dca7219339f.jpg"
-    },
-    {
-      "nome": "Marcio Kogan / Studio MK27",
-      "base": "Brasil (São Paulo)",
-      "marcas": "Minotti",
-      "recentes": "Família Elas (2026): bergère, poltrona e pufe com casca de vime natural ou couro, base giratória de bronze ou pés de madeira, inserto de mármore ou travertino no braço. Storage Passarella e mesa Bézier.",
-      "assinatura": "Fibra natural, pedra e madeira na mesma peça, linha arquitetônica.",
-      "miami": "Canal House, residência em Miami; vendido no flagship Minotti do Design District.",
-      "aprender": "Vime e pedra natural em peça de interior conversam com terraço e jardim.",
-      "url": "https://www.minotti.com/en/elas",
-      "image_src": "https://www.minotti.com/media/immagini/52592_z_ELAS_01.jpg",
-      "fontes": [
-        {
-          "titulo": "Minotti, Elas",
-          "url": "https://www.minotti.com/en/elas"
-        },
-        {
-          "titulo": "Sugar & Cream, 03/08/2026",
-          "url": "https://sugarandcream.co/?p=127472"
-        },
-        {
-          "titulo": "MK27, notícias",
-          "url": "https://mk27.com/news/"
-        }
-      ],
-      "image": "data/img/me_7d72da1b7c24.jpg"
-    },
-    {
-      "nome": "Sergio Rodrigues (arquivo)",
-      "base": "Brasil (Rio de Janeiro)",
-      "marcas": "Sergio Rodrigues Atelier, LinBrasil (reedições)",
-      "recentes": "Poltrona Carmel, de 1966, reeditada em 2025; o sofá Tonico e a poltrona Mole apareceram na Design Miami em 2023 e 2024.",
-      "assinatura": "Madeira maciça generosa, couro e estofado solto, conforto de sentar fundo.",
-      "miami": "Peças expostas na Design Miami (2023 e 2024).",
-      "aprender": "O colecionador de Miami reconhece esse modernismo; madeira maciça com couro solto segue atual.",
-      "url": "https://designmiami.com/products/sofa-tonico-by-sergio-rodrigues",
-      "image_src": "https://images.elle.com.br/2024/11/poltrona-sergio-rodrigues-5-1240x1680.jpg",
-      "fontes": [
-        {
-          "titulo": "Elle Decoration, 28/11/2024",
-          "url": "https://elle.com.br/elle-decoration/poltrona-de-sergio-rodrigues"
-        },
-        {
-          "titulo": "Design Miami, Tonico",
-          "url": "https://designmiami.com/products/sofa-tonico-by-sergio-rodrigues"
-        },
-        {
-          "titulo": "Architectural Record, Design Miami 2024",
-          "url": "https://www.architecturalrecord.com/articles/17257-old-meets-new-in-sometimes-curious-ways-at-the-2024-edition-of-design-miami"
-        }
-      ],
-      "image": "data/img/me_2d84acc2cd28.jpg"
-    },
-    {
-      "nome": "GamFratesi",
-      "base": "Dinamarca (Copenhague)",
-      "marcas": "Minotti, Molteni&C",
-      "recentes": "Sofá e cama Ruffle (Minotti, 2026): costuras verticais paralelas no encosto e no assento, cantos a 45 graus, pé de metal polido de 8 cm, laterais curvas em madeira.",
-      "assinatura": "Um gesto só, repetido: a costura vira o desenho.",
-      "miami": "Vendido nos flagships Minotti e Molteni do Design District.",
-      "aprender": "A costura como desenho dá identidade ao sofá inteiro sem enfeite.",
-      "url": "https://www.minotti.com/en/ruffle",
-      "image_src": "https://www.minotti.com/media/immagini/52571_z_RUFFLE_01.jpg",
-      "fontes": [
-        {
-          "titulo": "Minotti, Ruffle",
-          "url": "https://www.minotti.com/en/ruffle"
-        },
-        {
-          "titulo": "Molteni&C, GamFratesi",
-          "url": "https://molteni.it/en/designer/gamfratesi"
-        }
-      ],
-      "image": "data/img/me_0db24f53feba.jpg"
-    },
-    {
-      "nome": "Hannes Peer",
-      "base": "Itália (Milão)",
-      "marcas": "Minotti",
-      "recentes": "Sofá Softcase (2026), casca que contorna o encosto com costura central e base de alumínio escovado; mesa Nico de mármore verde com base escultórica e poltrona Emmi (2025).",
-      "assinatura": "Casca e base escultórica, material nobre à mostra.",
-      "miami": "Vendido no flagship Minotti do Design District.",
-      "aprender": "Mesa de pedra com base escultórica é a peça de destaque que justifica preço alto.",
-      "url": "https://www.minotti.com/en/softcase",
-      "image_src": "https://www.minotti.com/media/immagini/52551_z_SOFTCASE_01.jpg",
-      "fontes": [
-        {
-          "titulo": "Minotti, Softcase",
-          "url": "https://www.minotti.com/en/softcase"
-        },
-        {
-          "titulo": "Elle Decoration UK, 14/02/2025",
-          "url": "https://www.elledecoration.co.uk/design/a63799812/minotti-designers-2025/"
-        }
-      ],
-      "image": "data/img/me_cfa30ed00af9.jpg"
-    },
-    {
-      "nome": "Giampiero Tagliaferri",
-      "base": "Itália (Milão e Los Angeles)",
-      "marcas": "Minotti",
-      "recentes": "Sistema Orion (2026): módulos retangulares, quadrados e trapezoidais em eixos retos ou oblíquos, base recuada de 11 cm que faz o sofá flutuar, tampos de mármore ou travertino.",
-      "assinatura": "Módulo com corte oblíquo, base recuada, pedra integrada.",
-      "miami": "Vendido no flagship Minotti do Design District.",
-      "aprender": "Módulos com corte oblíquo resolvem planta aberta e sala virada para a água.",
-      "url": "https://www.minotti.com/en/orion",
-      "image_src": "https://www.minotti.com/media/immagini/52528_z_ORION_01.jpg",
-      "fontes": [
-        {
-          "titulo": "Minotti, Orion",
-          "url": "https://www.minotti.com/en/orion"
-        },
-        {
-          "titulo": "Elle Decoration UK, 14/02/2025",
-          "url": "https://www.elledecoration.co.uk/design/a63799812/minotti-designers-2025/"
-        }
-      ],
-      "image": "data/img/me_0c6109fc48da.jpg"
+     "titulo": "Arhaus, coleção outono 2026, 27/08/2026",
+     "url": "https://ir.arhaus.com/news-releases/news-release-details/arhaus-celebrates-40-years-timeless-design-fall-2026-collection"
     }
-  ],
-  "designers_texto": "Quem desenha para as marcas que vendem ao nosso cliente, o que lançou agora e o que dá para levar para a criação. Juntos, mostram cinco coisas: sofá virou sistema modular, base leve que faz o estofado flutuar, detalhe na costura e na borda, material natural nobre (fibra, pedra, madeira maciça) e presença física em Miami.",
-  "numeros": [
+   ]
+  },
+  {
+   "titulo": "Conforto e tecido de desempenho",
+   "texto": "O relatório de tendências da ASID para 2026 cita conforto, tecido de desempenho e estrutura durável no residencial. Não há número público de participação nas vendas.",
+   "para_criacao": "Tecido de desempenho e assento confortável são básicos, não diferencial.",
+   "fontes": [
     {
-      "valor": "91%",
-      "texto": "dos imóveis preparados para venda têm a sala montada; 83% a suíte, 69% o jantar",
-      "fonte": {
-        "titulo": "NAR, mai/2025",
-        "url": "https://nar.realtor/research-and-statistics/research-reports/profile-of-home-staging"
-      }
-    },
-    {
-      "valor": "+22%",
-      "texto": "vendas acima de US$ 1 milhão no sul da Flórida no 1º semestre de 2026; Palm Beach County +27,5%",
-      "fonte": {
-        "titulo": "Miami Realtors, 23/07/2026",
-        "url": "https://www.miamirealtors.com/2026/07/23/south-florida-luxury-home-market-reaches-new-milestones/"
-      }
-    },
-    {
-      "valor": "10 pés",
-      "texto": "o jantar das casas publicadas em Miami, para até 14 lugares",
-      "fonte": {
-        "titulo": "Luxe, 2026",
-        "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
-      }
-    },
-    {
-      "valor": "43%",
-      "texto": "dos designers apontam móveis curvos como tendência de 2026",
-      "fonte": {
-        "titulo": "1stDibs, 17/11/2025",
-        "url": "https://www.businesswire.com/news/home/20251117050937/en"
-      }
-    },
-    {
-      "valor": "US$ 15 mil",
-      "texto": "gasto mediano planejado em reforma para 2026, era US$ 20 mil: cliente mais seletivo",
-      "fonte": {
-        "titulo": "Houzz 2026",
-        "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_and_Home_Study_RenovationTrends.pdf"
-      }
-    },
-    {
-      "valor": "82\"",
-      "texto": "sofá de apartamento lançado em High Point de outubro, ao lado dos sofás grandes",
-      "fonte": {
-        "titulo": "Home News Now, 23/10/2026",
-        "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/"
-      }
+     "titulo": "Interior Design, relatório ASID 2026, jan/2026",
+     "url": "https://interiordesign.net/designwire/top-design-trends-asid-2026-report/"
     }
-  ]
+   ]
+  },
+  {
+   "titulo": "Prazo confiável",
+   "texto": "Pesquisa com designers mostra que eles deixam de especificar marcas com prazo e estoque pouco confiáveis, mesmo quando gostam do produto.",
+   "para_criacao": "Peça nova tem que nascer pensando no estoque e num prazo que dá para cumprir.",
+   "fontes": [
+    {
+     "titulo": "L.E.K. Consulting, jul/2026",
+     "url": "https://www.lek.com/sites/default/files/2026-07/the-new-gatekeepers-of-premium-home-furnishings-ei.pdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Cliente mais seletivo",
+   "texto": "O gasto mediano planejado em reforma para 2026 caiu de US$ 20 mil para US$ 15 mil, enquanto o gasto na sala subiu.",
+   "para_criacao": "Menos peças, melhores. A peça precisa justificar o preço no material e no acabamento.",
+   "fontes": [
+    {
+     "titulo": "Houzz & Home Study 2026",
+     "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_and_Home_Study_RenovationTrends.pdf"
+    }
+   ]
+  },
+  {
+   "titulo": "Outdoor é móvel principal",
+   "texto": "No sul da Flórida, móvel de terraço é tratado como móvel principal, não acessório. Em 2026, Harbour, Kettal e outras marcas abriram ou ampliaram lojas de outdoor em Miami, uma delas com mais área de jardim do que de loja.",
+   "para_criacao": "Mesa lateral e cadeira de jantar externas são a porta de entrada, com a linguagem do interno.",
+   "fontes": [
+    {
+     "titulo": "Million Luxury, 17/01/2026",
+     "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
+    },
+    {
+     "titulo": "Harbour, showroom Miami, 2026",
+     "url": "https://shopharbour.com/pages/miami-showroom"
+    },
+    {
+     "titulo": "StreetInsider, Kettal em Miami, mai/2026",
+     "url": "https://www.streetinsider.com/PRNewswire/CLIMA+Home+Launches+Kettal+in+Miami+Design+District/26519462.html"
+    }
+   ],
+   "image_page": "https://shopharbour.com/pages/miami-showroom",
+   "sem_imagem": "foto com pessoa em primeiro plano"
+  },
+  {
+   "titulo": "Tamanho de apartamento",
+   "texto": "Quem se muda para condo descobre que os móveis da casa anterior não cabem na planta aberta. Em High Point de outubro apareceu sofá de 82 polegadas pensado para apartamento.",
+   "para_criacao": "Cada sofá novo precisa de uma largura de condo, além da de casa.",
+   "fontes": [
+    {
+     "titulo": "Million Luxury, 17/01/2026",
+     "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
+    },
+    {
+     "titulo": "Home News Now, High Point outubro 2026",
+     "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/"
+    }
+   ]
+  }
+ ],
+ "inspiracoes": [
+  {
+   "titulo": "Hotel calmo",
+   "texto": "Lançamentos residenciais falam em casa que parece hotel de luxo. Uma cliente de Bal Harbour pediu serenidade e mar, sem arte que chame atenção.",
+   "fontes": [
+    {
+     "titulo": "Traded, Kempinski Design District, abr/2026",
+     "url": "https://traded.co/blog/dagrosa-capital-development-partners-reveals-interiors-for-kempinski-residences-miami-design-district/"
+    },
+    {
+     "titulo": "Luxe, Bal Harbour, 07/03/2025",
+     "url": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/"
+    }
+   ],
+   "image_page": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/",
+   "legenda": "Bal Harbour (Luxe, 2025)",
+   "image": "data/img/me_396221cacce3.jpg"
+  },
+  {
+   "titulo": "Tropical sem cara de praia",
+   "texto": "Clientes pedem tropical mais fresco, sem tema de praia, e casa de família em vez de casa de veraneio.",
+   "fontes": [
+    {
+     "titulo": "Luxe, casa Rionda, 24/07/2025",
+     "url": "https://luxesource.com/article/modern-tropical-urban-miami-robert-rionda"
+    },
+    {
+     "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
+     "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
+    }
+   ],
+   "image_page": "https://luxesource.com/article/modern-tropical-urban-miami-robert-rionda",
+   "image": "data/img/me_893ad8bd853a.jpg"
+  },
+  {
+   "titulo": "Rio de Janeiro",
+   "texto": "Uma casa tropical modern em Miami Beach publicada em novembro foi descrita como uma casa que parece o Rio: sofá curvo verde, nogueira, calcário martelado, mesa maciça para 14.",
+   "fontes": [
+    {
+     "titulo": "Luxe, Miami Beach, 04/11/2026",
+     "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
+    }
+   ],
+   "image_page": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/",
+   "legenda": "Miami Beach (Luxe, 2026)",
+   "image": "data/img/me_5174c476dd34.jpg"
+  },
+  {
+   "titulo": "Tulum",
+   "texto": "Areia, madeira quente, concreto e fibras naturais aparecem como referência em casas de Miami.",
+   "fontes": [
+    {
+     "titulo": "DKOR Interiors, Bay Point",
+     "url": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/"
+    }
+   ],
+   "image_page": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/",
+   "image": "data/img/me_556271222a7d.jpg"
+  }
+ ],
+ "lancamentos": [
+  {
+   "marca": "Arhaus",
+   "peca": "Seccional Kipton Slim Arm",
+   "tipologia": "Seccional",
+   "data": "2026-08-27",
+   "texto": "O best-seller declarado da marca volta com pés de madeira de 6 polegadas. Junto, bar cabinet em carvalho branco canelado com Carrara.",
+   "leitura": "Braço fino, desenho limpo e muita opção de tecido giram volume.",
+   "url": "https://ir.arhaus.com/news-releases/news-release-details/arhaus-celebrates-40-years-timeless-design-fall-2026-collection",
+   "image_src": "https://www.arhaus.com/cdn/shop/files/10KIP2PRSCBN_CY250522_247c8a3b-1099-42ea-95da-b4acbf282ade.jpg",
+   "image_page": "https://www.arhaus.com/products/kipton-two-piece-sectional",
+   "image": "data/img/me_89baead8407b.jpg"
+  },
+  {
+   "marca": "Bernhardt",
+   "peca": "Seccional curvo com giro e seccional de assento único",
+   "tipologia": "Seccional",
+   "data": "2026-10-23",
+   "texto": "Coleção de outono com seccional curvo que gira 360 graus, seccional de assento único em tecido de desempenho e couro com motion elétrico.",
+   "leitura": "Curva, giro e conforto entrando no luxo de linha.",
+   "url": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
+   "image_src": "https://businessofhome.com/system/photos/76243/images/medium/BOH_Bernhardt_Furniture_KAtrD0_T8g.jpg?1795449499",
+   "image_page": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
+   "image": "data/img/me_c1c62a86b1ea.jpg"
+  },
+  {
+   "marca": "Bernhardt",
+   "peca": "Seccional Valenti e mesa de centro Lucia",
+   "tipologia": "Seccional e mesa de centro",
+   "data": "2026-05-01",
+   "texto": "Seccional novo e mesa de centro Lucia com tampo de freixo e pernas em acabamento terrazzo; buffet Cestino em madeira e metal com frente facetada.",
+   "leitura": "Textura de pedra entrando no segmento de linha, aqui na base da mesa.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
+   "image": "data/img/me_8c082b5d846b.jpg"
+  },
+  {
+   "marca": "Highland House",
+   "peca": "Seccional Renzo",
+   "tipologia": "Seccional",
+   "data": "2026-05-01",
+   "texto": "Formas suavemente arredondadas, pés estofados e almofadas de canto soltas.",
+   "leitura": "Curva macia sem exagero, fácil de pôr em qualquer sala.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
+   "image_src": "https://www.highlandhousefurniture.com/ProductCatalog/prod-images/2845-120raf-c_rs_sm2026_hires.jpg",
+   "image_page": "https://www.highlandhousefurniture.com/Consumer/ShowItemDetail.aspx?SKU=2845-120RAF-C",
+   "image": "data/img/me_e285925d9787.jpg"
+  },
+  {
+   "marca": "Hickory Chair",
+   "peca": "Poltrona giratória Aurelia e mesa de centro Oliver",
+   "tipologia": "Poltrona e mesa de centro",
+   "data": "2026-05-01",
+   "texto": "Poltrona giratória e mesa de centro de granito levigado com base de freixo.",
+   "leitura": "Poltrona giratória e pedra fosca aparecem em todas as faixas de marca.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
+   "image_src": "https://hickorychair.com/prod-images/hc3515-27_silo_sm2026_hires.jpg",
+   "image_page": "https://hickorychair.com/Products/ProductDetails/HC3515-27",
+   "image": "data/img/me_b4a30f64fb80.jpg",
+   "foto": "silo"
+  },
+  {
+   "marca": "McGuire",
+   "peca": "Mesa de jantar outdoor de travertino e aço",
+   "tipologia": "Jantar outdoor",
+   "data": "2026-05-01",
+   "texto": "Mesa de jantar externa com tampo de travertino e estrutura de aço.",
+   "leitura": "Material de dentro levado para o terraço.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
+   "sem_imagem": "sem foto confirmada da peça"
+  },
+  {
+   "marca": "Century Furniture",
+   "peca": "Mesa de centro Solandra (coleção Windsor Smith)",
+   "tipologia": "Mesa de centro",
+   "data": "2026-10-23",
+   "texto": "Mesa de centro de travertino e bar cabinet canelado com mármore Arabescato, numa coleção de 24 peças.",
+   "leitura": "Travertino e canelado como vocabulário do luxo comercial.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
+   "image_src": "https://www.centuryfurniture.com/prod-images/i3a-607-v1_silo_0726_hires.jpg",
+   "image_page": "https://www.centuryfurniture.com/product-detail.aspx?sku=I3A-607-V1&section=",
+   "image": "data/img/me_eadacbde0a59.jpg",
+   "foto": "silo"
+  },
+  {
+   "marca": "Baker",
+   "peca": "Mesa de jantar Alma e mesa de centro Bloc (coleção Claudia Afshar)",
+   "tipologia": "Jantar e mesa de centro",
+   "data": "2026-10-23",
+   "texto": "Jantar em nogueira com marchetaria em parquet; mesa de centro com base de madeira burl e tampo de vidro bronze.",
+   "leitura": "Veio de madeira marcante e vidro bronze no topo do comercial.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
+   "image_src": "https://s7d2.scene7.com/is/image/bakerinteriorsgroup/BAA6132_Front_3Qrt?qlt=85,1&op_sharpen=1&wid=2000",
+   "image_page": "https://www.bakerfurniture.com/dining/tables/tables/alma-dining-table-baa6132",
+   "image": "data/img/me_7f5c7b79c87d.jpg",
+   "foto": "silo"
+  },
+  {
+   "marca": "Four Hands",
+   "peca": "Sofá Augustine",
+   "tipologia": "Sofá",
+   "data": "2026-10-23",
+   "texto": "Sofá em tecido de desempenho com cara de tapeçaria, numa coleção de 124 peças.",
+   "leitura": "Desempenho deixou de ter cara de tecido técnico.",
+   "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
+   "image_src": "https://dd3ka9h4chfr8.cloudfront.net/image/725136000567/image_gpbtdir6m52rhd30k9ensml802/-S1200x1200-FJPG/105769-009_ROM_1.jpg",
+   "image_page": "https://fourhands.com/product/105769-009",
+   "image": "data/img/me_4f58d3ec42d9.jpg"
+  },
+  {
+   "marca": "Eichholtz",
+   "peca": "Sofá Avenley",
+   "tipologia": "Sofá",
+   "data": "2026-10-23",
+   "texto": "Sofá de 82 polegadas em chenille.",
+   "leitura": "Tamanho de apartamento ao lado dos sofás grandes.",
+   "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/",
+   "image_src": "https://cdn.eichholtz.com/media/catalog/product/1/2/120623_0_1.jpg",
+   "image_page": "https://www.eichholtz.com/en/sofa-avenley-120623.html",
+   "image": "data/img/me_f5ffef2115e8.jpg",
+   "foto": "silo"
+  },
+  {
+   "marca": "RH",
+   "peca": "Sofá Vendôme (RH Estates) e família Stratus",
+   "tipologia": "Sofá",
+   "data": "",
+   "texto": "Marca nova com 165 coleções, sofá inspirado num sofá parisiense dos anos 1920 e família de sofás reclináveis.",
+   "leitura": "Clássico refeito e reclinável de luxo chegando ao grande varejo.",
+   "url": "https://www.sleepermagazine.com/stories/products/rh-unveils-rh-estates/",
+   "image": "data/img/me_f9aaa59f8aad.jpg"
+  },
+  {
+   "marca": "Minotti",
+   "peca": "Sistemas Orion, Ruffle e Softcase",
+   "tipologia": "Seccional",
+   "data": "",
+   "texto": "Três sistemas de assento com módulos em ângulo, curvas costuradas e cascas de couro, mais a cama Ruffle e a mesa Blaine.",
+   "leitura": "O modular de referência ficou mais curvo e macio.",
+   "url": "https://www.minotti.com/jp/2026-collection-salone",
+   "image_src": "https://www.minotti.com/media/immagini/55361_n_MINOTTI_SCENES_OF_LIVING_SOFTCASE_01.jpg",
+   "image_page": "https://www.minotti.com/en/softcase",
+   "image": "data/img/me_2995a3d22c55.jpg"
+  },
+  {
+   "marca": "Holly Hunt",
+   "peca": "Coleção Onward",
+   "tipologia": "Sofá, lateral, console",
+   "data": "",
+   "texto": "Sofá Isley com base esculpida em madeira maciça, mesa lateral em bronze e console com pernas de cerâmica verde.",
+   "leitura": "Base de madeira esculpida como assinatura de sofá.",
+   "url": "https://galeriemagazine.com/holly-hunts-onward-collection-signals-an-ambitious-new-era/",
+   "image": "data/img/me_e206eac6ad19.jpg"
+  }
+ ],
+ "estilos": [
+  {
+   "nome": "Neutro quente e terroso",
+   "texto": "Taupe, areia, camelo, terracota e oliva sobre base creme; saiu o branco brilhante de galeria e o cinza frio. Em Miami, a cor fica no tecido trocável.",
+   "fontes": [
+    {
+     "titulo": "Miami Living, outono 2026",
+     "url": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing"
+    },
+    {
+     "titulo": "Luxe, South Florida, 19/05/2025",
+     "url": "https://luxesource.com/trends/design-where-you-live-south-florida/"
+    }
+   ],
+   "image_page": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing",
+   "image": "data/img/me_29a4d381bd69.jpg"
+  },
+  {
+   "nome": "Curva com disciplina",
+   "texto": "Sofá de canto arredondado, braço inclinado, mesa de centro orgânica. A arquitetura é reta e o móvel faz a curva. Numa pesquisa com designers, 43% apontaram móveis curvos como tendência de 2026.",
+   "fontes": [
+    {
+     "titulo": "Luxe, South Florida, 19/05/2025",
+     "url": "https://luxesource.com/trends/design-where-you-live-south-florida/"
+    },
+    {
+     "titulo": "1stDibs via Business Wire, 17/11/2025",
+     "url": "https://www.businesswire.com/news/home/20251117050937/en"
+    }
+   ],
+   "image_page": "https://luxesource.com/trends/design-where-you-live-south-florida/",
+   "image": "data/img/me_8de9186447c8.jpg"
+  },
+  {
+   "nome": "Clássico refeito",
+   "texto": "Nas duas edições de High Point 2026 voltaram a saia, o braço enrolado, o canelado e a peça histórica relançada. Em Miami, arquitetos preveem mais influência tradicional.",
+   "fontes": [
+    {
+     "titulo": "Business of Home, High Point primavera 2026",
+     "url": "https://businessofhome.com/articles/what-happened-at-high-point-market-spring-2026"
+    },
+    {
+     "titulo": "The Real Deal via Brickell Sold, 06/11/2025",
+     "url": "https://www.brickellsold.com/blog/?p=1572"
+    }
+   ],
+   "image_page": "https://businessofhome.com/articles/what-happened-at-high-point-market-spring-2026",
+   "image": "data/img/me_5dcf294625c7.jpg"
+  },
+  {
+   "nome": "Pedra natural fosca",
+   "texto": "Travertino, calcário e ônix em tampo, base, mesa de centro e lareira, sem o brilho de 2020. Aparece em quase toda casa publicada em Miami de 2025 e 2026.",
+   "fontes": [
+    {
+     "titulo": "Luxe, Coral Gables, 11/01/2026",
+     "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
+    },
+    {
+     "titulo": "Luxe, Miami Beach, 04/11/2026",
+     "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
+    },
+    {
+     "titulo": "Design Milk, Pinecrest, 09/02/2026",
+     "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
+    }
+   ],
+   "image_page": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/",
+   "image": "data/img/me_fc70f00bbc63.jpg"
+  },
+  {
+   "nome": "Madeira: Miami e EUA divergem",
+   "texto": "A pesquisa nacional com designers aponta a madeira escura ganhando da clara para 2027. Em Miami, as casas publicadas usam carvalho mel, carvalho claro e nogueira, e a madeira escura pesada ficou de fora. Leitura nossa: nogueira e madeira média fazem a ponte.",
+   "fontes": [
+    {
+     "titulo": "Apartment Therapy, State of Home Design 2027",
+     "url": "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685"
+    },
+    {
+     "titulo": "Miami Living, outono 2026",
+     "url": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing"
+    }
+   ],
+   "image_page": "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685"
+  }
+ ],
+ "precos": [
+  {
+   "marca": "RH",
+   "peca": "Sofá modular Cloud, 3 peças",
+   "preco": "US$ 5.255 (membro) / US$ 8.845 (cheio)",
+   "url": "https://rh.com/us/en/catalog/category/collections.jsp/cat24710015"
+  },
+  {
+   "marca": "Arhaus",
+   "peca": "Sofá Ashby",
+   "preco": "US$ 2.700",
+   "url": "https://www.arhaus.com/"
+  },
+  {
+   "marca": "Arhaus",
+   "peca": "Sofá de couro Berwick",
+   "preco": "US$ 8.000",
+   "url": "https://www.arhaus.com/"
+  },
+  {
+   "marca": "Arhaus",
+   "peca": "Mesa de jantar redonda Kensington 60\"",
+   "preco": "US$ 3.900",
+   "url": "https://www.arhaus.com/"
+  },
+  {
+   "marca": "Natuzzi Italia",
+   "peca": "Sofá Mirai 2 lugares (revenda)",
+   "preco": "US$ 4.388",
+   "url": "https://shop.mohd.it/en/mirai-2-seater-sofa.html"
+  },
+  {
+   "marca": "Ligne Roset",
+   "peca": "Sofá Togo (revenda)",
+   "preco": "US$ 10.795 a US$ 13.495",
+   "url": "https://www.dwr.com/living-sofas-sectionals/togo-sofa/100375435.html"
+  }
+ ],
+ "precos_nota": "Preço publicado no site da marca ou de revenda, sem data na página: serve como faixa, não como cotação. Minotti, Poliform, B&B Italia, Holly Hunt e Baker não publicam preço.",
+ "equilibrio": [
+  {
+   "titulo": "Uma peça de linha em toda rodada",
+   "texto": "Toda ideação tem pelo menos uma direção que o vendedor põe em qualquer projeto amanhã. A autoral precisa de um motivo comercial e nunca é a única aposta."
+  },
+  {
+   "titulo": "A peça nova nasce de um par",
+   "texto": "O ambiente é montado em volta do sofá. Mesa de centro, lateral, pufe e poltrona novos já nascem com o sofá que vende ao lado."
+  },
+  {
+   "titulo": "Estrutura neutra, cor no tecido",
+   "texto": "A peça tem que funcionar em areia, bege e textura, que é o que sai do estoque. A cor de destaque entra como versão."
+  },
+  {
+   "titulo": "Escala de condo e de casa",
+   "texto": "Sofá e jantar com uma medida para apartamento e outra para casa grande, sobre a mesma base de desenho."
+  },
+  {
+   "titulo": "Material forte, forma clara",
+   "texto": "Pedra fosca, madeira com veio, vidro grosso: o material carrega o luxo. Na mesa, a base desenhada é a assinatura."
+  },
+  {
+   "titulo": "Dentro e fora da mesma família",
+   "texto": "Terraço é sala. O que vende dentro ganha versão de fora com a mesma linguagem."
+  }
+ ],
+ "designers": [
+  {
+   "nome": "Jader Almeida",
+   "base": "Brasil (Santa Catarina)",
+   "marcas": "Jaderalmeida",
+   "recentes": "Node Line (mesas laterais e de centro de três círculos de madeira unidos por pés centrais), cadeira Trace em madeira maciça com estofado, poltrona Berg. Abriu a primeira loja própria nos EUA em Tribeca, em novembro de 2025.",
+   "assinatura": "Detalhe sutil, forma enxuta, madeira maciça (carvalho e nogueira americanos na linha para os EUA).",
+   "miami": "Teve shop-in-shop de cerca de 280 m² dentro de uma loja em Aventura em 2015; a cadeira Malha é vendida em Miami.",
+   "aprender": "Madeira maciça com desenho enxuto entra no mercado americano como objeto calmo e atemporal.",
+   "url": "https://www.dezeen.com/2026/05/12/jaderalmeida-new-furniture-nycxdesign-2026/",
+   "image_src": "https://static-2026.dezeen.com/uploads/2026/05/Jaderalmeida-new-york_dezeen_2364_col_0.jpg",
+   "fontes": [
+    {
+     "titulo": "Dezeen, 12/05/2026",
+     "url": "https://www.dezeen.com/2026/05/12/jaderalmeida-new-furniture-nycxdesign-2026/"
+    },
+    {
+     "titulo": "Wallpaper, 07/12/2015",
+     "url": "https://wallpaper.com/design/coastal-call-brazilian-designer-jader-almeida-brings-his-furniture-to-miami"
+    }
+   ],
+   "image": "data/img/me_462b70b01100.jpg"
+  },
+  {
+   "nome": "Vincent Van Duysen",
+   "base": "Bélgica",
+   "marcas": "Molteni&C (diretor criativo)",
+   "recentes": "Sofá modular Julian (2026), com vivo contrastante nas bordas e camadas de almofadas no encosto, e a mesa de centro Eter como par.",
+   "assinatura": "Volume calmo; o detalhe está na costura e no vivo, não na forma.",
+   "miami": "Projetou o flagship Molteni&C|Dada no Design District, que ele descreve como mais tropical, com jardim.",
+   "aprender": "No sofá, o luxo é acabamento de alfaiataria: vivo, camadas e proporção generosa.",
+   "url": "https://www.dezeen.com/2026/04/06/julian-modular-sofa-system-vincent-van-duysen-dezeen-showroom/",
+   "fontes": [
+    {
+     "titulo": "Dezeen, 06/04/2026",
+     "url": "https://www.dezeen.com/2026/04/06/julian-modular-sofa-system-vincent-van-duysen-dezeen-showroom/"
+    },
+    {
+     "titulo": "Interior Daily, 01/05/2026",
+     "url": "https://interiordaily.com/article/9834062/molteni-c-s-2026-collection-explores-quiet-sophistication-and-architectural-comfort/"
+    },
+    {
+     "titulo": "Molteni&C, flagship Miami",
+     "url": "https://www.molteni.it/us/local/miami-flagship-store"
+    }
+   ],
+   "image": "data/img/me_1a114d254c10.jpg"
+  },
+  {
+   "nome": "Piero Lissoni",
+   "base": "Itália",
+   "marcas": "Living Divani, B&B Italia, Knoll, Boffi",
+   "recentes": "Sistema Echoo (2025), em que uma casca envolve o sofá inteiro e as almofadas; Super Frog, para os 30 anos da poltrona Frog.",
+   "assinatura": "Purista, horizontal, sistema que se monta conforme a planta.",
+   "miami": "Interiores do Ritz-Carlton Residences Miami Beach, estúdio da B&B Italia no Design District e flagship da Luminaire em Coral Gables.",
+   "aprender": "Quem desenha o prédio também vende o móvel: linguagem limpa que serve de base para o condo de luxo.",
+   "url": "https://www.salonemilano.it/en/prodotti/living-divani/echoo",
+   "image_src": "https://www.salonemilano.it/sites/default/files/styles/libero/public/2024-04/Living_Divani_Echoo__4_.jpg.webp?itok=bk-tm2CL",
+   "fontes": [
+    {
+     "titulo": "Living Divani, coleção 2025 (PDF)",
+     "url": "https://livingdivani.it/public/CMS/Files/11044/Living-Divani_New-Collection-2025.pdf"
+    },
+    {
+     "titulo": "designboom, Ritz-Carlton Miami Beach, 23/04/2015",
+     "url": "https://www.designboom.com/architecture/piero-lissoni-ritz-carlton-residences-miami-beach-04-23-2015/"
+    }
+   ],
+   "image": "data/img/me_378e54819a72.jpg"
+  },
+  {
+   "nome": "Antonio Citterio",
+   "base": "Itália (Milão)",
+   "marcas": "B&B Italia, Maxalto, Flexform",
+   "recentes": "Sistema Cocùn (2025), com assento a 41 cm e borda de alumínio que deixa o estofado com cara de suspenso; módulo curvo novo no Tufty-Time.",
+   "assinatura": "Base leve e técnica embaixo de estofado macio: o sofá parece flutuar.",
+   "miami": "Torre Arte em Surfside e Residences at 1428 Brickell, em obra; loja B&B Italia no Design District.",
+   "aprender": "Base aparente e leve sob estofado generoso dá leveza sem perder conforto.",
+   "url": "https://product-identity.bebitalia.com/en/cocun-divani/",
+   "fontes": [
+    {
+     "titulo": "B&B Italia, Cocùn, 2025",
+     "url": "https://product-identity.bebitalia.com/en/cocun-divani/"
+    },
+    {
+     "titulo": "Dezeen, 1428 Brickell, 24/03/2025",
+     "url": "https://www.dezeen.com/2025/03/24/residences-1428-skyscraper-acpv-architects-under-construction-miami/amp/"
+    }
+   ],
+   "image": "data/img/me_be2a9cf021ca.jpg"
+  },
+  {
+   "nome": "Patricia Urquiola",
+   "base": "Espanha (Milão)",
+   "marcas": "Cassina",
+   "recentes": "Dudet Bold (2025), versão maior do Dudet para salas grandes; cama Mon-Nid, estofado contínuo envolvendo o colchão; sistema modular Ardys (2026).",
+   "assinatura": "Estofado envolvente, costura aparente, escala generosa.",
+   "miami": "Loja própria da Cassina no Design District, com evento da coleção em dezembro de 2025.",
+   "aprender": "Ampliar um ícone que já vende, numa versão maior para salas grandes, é escala certa para casa de alto padrão.",
+   "url": "https://patriciaurquiola.com/product/mon-nid-bed",
+   "fontes": [
+    {
+     "titulo": "MOHD, Cassina 2025",
+     "url": "https://inspire.mohd.it/en/cassina-2025-design-journey-masters-light-materials/"
+    },
+    {
+     "titulo": "Patricia Urquiola, Mon-Nid",
+     "url": "https://patriciaurquiola.com/product/mon-nid-bed"
+    },
+    {
+     "titulo": "Cassina, perspectiva 2026",
+     "url": "https://www.cassina.com/be/en/news/cassina-journal/the-cassina-perspective-2026.html"
+    }
+   ],
+   "sem_imagem": "logo"
+  },
+  {
+   "nome": "Christophe Delcourt",
+   "base": "França",
+   "marcas": "Molteni&C, Delcourt Collection",
+   "recentes": "Sofá Emile (2025), módulos que formam círculo, semicírculo ou vis-à-vis; sofá Edmond, mesa de centro Jeanne e poltronas Armand e Leonard (2026).",
+   "assinatura": "Madeira e matéria-prima em primeiro plano, feitas com marceneiros, ceramistas e fundidores.",
+   "miami": "Vendido no flagship Molteni do Design District.",
+   "aprender": "Sofá pensado para ser visto de todos os lados, que funciona no meio da sala e não só na parede.",
+   "url": "https://molteni.it/en/designer/christophe-delcourt",
+   "fontes": [
+    {
+     "titulo": "Molteni&C, Christophe Delcourt",
+     "url": "https://molteni.it/en/designer/christophe-delcourt"
+    },
+    {
+     "titulo": "Sugar & Cream, Emile, 2025",
+     "url": "https://sugarandcream.co/?p=115679"
+    },
+    {
+     "titulo": "Interior Daily, 01/05/2026",
+     "url": "https://interiordaily.com/article/9834062/molteni-c-s-2026-collection-explores-quiet-sophistication-and-architectural-comfort/"
+    }
+   ]
+  },
+  {
+   "nome": "Pierre Yovanovitch",
+   "base": "França (Paris e Nova York)",
+   "marcas": "Pierre Yovanovitch Mobilier",
+   "recentes": "Coleção Été 25: sofá redondo Alexis com costas em ráfia trançada, cadeira Papillon, cadeira e banqueta Eze em carvalho com palha.",
+   "assinatura": "Fibra natural com madeira clara, artesanato francês e suíço, forma arredondada.",
+   "miami": "Não achamos projeto nem loja em Miami.",
+   "aprender": "Ráfia, palha e carvalho resolvem o luxo do litoral, muito perto do clima de Miami.",
+   "url": "https://wallpaper.com/design-interiors/furniture/pierre-yovanovitch-ete-2025",
+   "image_src": "https://cdn.mos.cms.futurecdn.net/Aymud4zY4PFxgfETWtjo3B.png",
+   "fontes": [
+    {
+     "titulo": "Wallpaper, 10/05/2025",
+     "url": "https://wallpaper.com/design-interiors/furniture/pierre-yovanovitch-ete-2025"
+    }
+   ],
+   "image": "data/img/me_84abd85f2ec5.jpg"
+  },
+  {
+   "nome": "India Mahdavi",
+   "base": "França (Paris)",
+   "marcas": "Ralph Pucci (coleção Polychromia)",
+   "recentes": "Polychromia, em compósito fosco de gesso e resina: banco, console, mesas e cadeiras; pedestais cilíndricos de blocos empilhados.",
+   "assinatura": "Cor forte, geometria simples, acabamento fosco.",
+   "miami": "Mostrada na Miami Art Week 2026, na galeria da Pucci em Wynwood.",
+   "aprender": "Cor e geometria simples fazem uma peça de destaque; para nós, como versão, sobre a base neutra.",
+   "url": "https://galeriemagazine.com/india-mahdavi-gives-ralph-puccis-signature-plasterglass-a-colorful-spark/",
+   "fontes": [
+    {
+     "titulo": "Galerie, 07/12/2026",
+     "url": "https://galeriemagazine.com/india-mahdavi-gives-ralph-puccis-signature-plasterglass-a-colorful-spark/"
+    }
+   ],
+   "image": "data/img/me_4dca7219339f.jpg"
+  },
+  {
+   "nome": "Marcio Kogan / Studio MK27",
+   "base": "Brasil (São Paulo)",
+   "marcas": "Minotti",
+   "recentes": "Família Elas (2026): bergère, poltrona e pufe com casca de vime natural ou couro, base giratória de bronze ou pés de madeira, inserto de mármore ou travertino no braço. Storage Passarella e mesa Bézier.",
+   "assinatura": "Fibra natural, pedra e madeira na mesma peça, linha arquitetônica.",
+   "miami": "Canal House, residência em Miami; vendido no flagship Minotti do Design District.",
+   "aprender": "Vime e pedra natural em peça de interior conversam com terraço e jardim.",
+   "url": "https://www.minotti.com/en/elas",
+   "image_src": "https://www.minotti.com/media/immagini/52592_z_ELAS_01.jpg",
+   "fontes": [
+    {
+     "titulo": "Minotti, Elas",
+     "url": "https://www.minotti.com/en/elas"
+    },
+    {
+     "titulo": "Sugar & Cream, 03/08/2026",
+     "url": "https://sugarandcream.co/?p=127472"
+    },
+    {
+     "titulo": "MK27, notícias",
+     "url": "https://mk27.com/news/"
+    }
+   ],
+   "image": "data/img/me_7d72da1b7c24.jpg"
+  },
+  {
+   "nome": "Sergio Rodrigues (arquivo)",
+   "base": "Brasil (Rio de Janeiro)",
+   "marcas": "Sergio Rodrigues Atelier, LinBrasil (reedições)",
+   "recentes": "Poltrona Carmel, de 1966, reeditada em 2025; o sofá Tonico e a poltrona Mole apareceram na Design Miami em 2023 e 2024.",
+   "assinatura": "Madeira maciça generosa, couro e estofado solto, conforto de sentar fundo.",
+   "miami": "Peças expostas na Design Miami (2023 e 2024).",
+   "aprender": "O colecionador de Miami reconhece esse modernismo; madeira maciça com couro solto segue atual.",
+   "url": "https://designmiami.com/products/sofa-tonico-by-sergio-rodrigues",
+   "image_src": "https://images.elle.com.br/2024/11/poltrona-sergio-rodrigues-5-1240x1680.jpg",
+   "fontes": [
+    {
+     "titulo": "Elle Decoration, 28/11/2024",
+     "url": "https://elle.com.br/elle-decoration/poltrona-de-sergio-rodrigues"
+    },
+    {
+     "titulo": "Design Miami, Tonico",
+     "url": "https://designmiami.com/products/sofa-tonico-by-sergio-rodrigues"
+    },
+    {
+     "titulo": "Architectural Record, Design Miami 2024",
+     "url": "https://www.architecturalrecord.com/articles/17257-old-meets-new-in-sometimes-curious-ways-at-the-2024-edition-of-design-miami"
+    }
+   ],
+   "image": "data/img/me_2d84acc2cd28.jpg"
+  },
+  {
+   "nome": "GamFratesi",
+   "base": "Dinamarca (Copenhague)",
+   "marcas": "Minotti, Molteni&C",
+   "recentes": "Sofá e cama Ruffle (Minotti, 2026): costuras verticais paralelas no encosto e no assento, cantos a 45 graus, pé de metal polido de 8 cm, laterais curvas em madeira.",
+   "assinatura": "Um gesto só, repetido: a costura vira o desenho.",
+   "miami": "Vendido nos flagships Minotti e Molteni do Design District.",
+   "aprender": "A costura como desenho dá identidade ao sofá inteiro sem enfeite.",
+   "url": "https://www.minotti.com/en/ruffle",
+   "image_src": "https://www.minotti.com/media/immagini/52571_z_RUFFLE_01.jpg",
+   "fontes": [
+    {
+     "titulo": "Minotti, Ruffle",
+     "url": "https://www.minotti.com/en/ruffle"
+    },
+    {
+     "titulo": "Molteni&C, GamFratesi",
+     "url": "https://molteni.it/en/designer/gamfratesi"
+    }
+   ],
+   "image": "data/img/me_0db24f53feba.jpg"
+  },
+  {
+   "nome": "Hannes Peer",
+   "base": "Itália (Milão)",
+   "marcas": "Minotti",
+   "recentes": "Sofá Softcase (2026), casca que contorna o encosto com costura central e base de alumínio escovado; mesa Nico de mármore verde com base escultórica e poltrona Emmi (2025).",
+   "assinatura": "Casca e base escultórica, material nobre à mostra.",
+   "miami": "Vendido no flagship Minotti do Design District.",
+   "aprender": "Mesa de pedra com base escultórica é a peça de destaque que justifica preço alto.",
+   "url": "https://www.minotti.com/en/softcase",
+   "image_src": "https://www.minotti.com/media/immagini/52551_z_SOFTCASE_01.jpg",
+   "fontes": [
+    {
+     "titulo": "Minotti, Softcase",
+     "url": "https://www.minotti.com/en/softcase"
+    },
+    {
+     "titulo": "Elle Decoration UK, 14/02/2025",
+     "url": "https://www.elledecoration.co.uk/design/a63799812/minotti-designers-2025/"
+    }
+   ],
+   "image": "data/img/me_cfa30ed00af9.jpg"
+  },
+  {
+   "nome": "Giampiero Tagliaferri",
+   "base": "Itália (Milão e Los Angeles)",
+   "marcas": "Minotti",
+   "recentes": "Sistema Orion (2026): módulos retangulares, quadrados e trapezoidais em eixos retos ou oblíquos, base recuada de 11 cm que faz o sofá flutuar, tampos de mármore ou travertino.",
+   "assinatura": "Módulo com corte oblíquo, base recuada, pedra integrada.",
+   "miami": "Vendido no flagship Minotti do Design District.",
+   "aprender": "Módulos com corte oblíquo resolvem planta aberta e sala virada para a água.",
+   "url": "https://www.minotti.com/en/orion",
+   "image_src": "https://www.minotti.com/media/immagini/52528_z_ORION_01.jpg",
+   "fontes": [
+    {
+     "titulo": "Minotti, Orion",
+     "url": "https://www.minotti.com/en/orion"
+    },
+    {
+     "titulo": "Elle Decoration UK, 14/02/2025",
+     "url": "https://www.elledecoration.co.uk/design/a63799812/minotti-designers-2025/"
+    }
+   ],
+   "image": "data/img/me_0c6109fc48da.jpg"
+  }
+ ],
+ "designers_texto": "Quem desenha para as marcas que vendem ao nosso cliente, o que lançou agora e o que dá para levar para a criação. Juntos, mostram cinco coisas: sofá virou sistema modular, base leve que faz o estofado flutuar, detalhe na costura e na borda, material natural nobre (fibra, pedra, madeira maciça) e presença física em Miami.",
+ "numeros": [
+  {
+   "valor": "91%",
+   "texto": "dos imóveis preparados para venda têm a sala montada; 83% a suíte, 69% o jantar",
+   "fonte": {
+    "titulo": "NAR, mai/2025",
+    "url": "https://nar.realtor/research-and-statistics/research-reports/profile-of-home-staging"
+   }
+  },
+  {
+   "valor": "+22%",
+   "texto": "vendas acima de US$ 1 milhão no sul da Flórida no 1º semestre de 2026; Palm Beach County +27,5%",
+   "fonte": {
+    "titulo": "Miami Realtors, 23/07/2026",
+    "url": "https://www.miamirealtors.com/2026/07/23/south-florida-luxury-home-market-reaches-new-milestones/"
+   }
+  },
+  {
+   "valor": "10 pés",
+   "texto": "o jantar das casas publicadas em Miami, para até 14 lugares",
+   "fonte": {
+    "titulo": "Luxe, 2026",
+    "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
+   }
+  },
+  {
+   "valor": "43%",
+   "texto": "dos designers apontam móveis curvos como tendência de 2026",
+   "fonte": {
+    "titulo": "1stDibs, 17/11/2025",
+    "url": "https://www.businesswire.com/news/home/20251117050937/en"
+   }
+  },
+  {
+   "valor": "US$ 15 mil",
+   "texto": "gasto mediano planejado em reforma para 2026, era US$ 20 mil: cliente mais seletivo",
+   "fonte": {
+    "titulo": "Houzz 2026",
+    "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_and_Home_Study_RenovationTrends.pdf"
+   }
+  },
+  {
+   "valor": "82\"",
+   "texto": "sofá de apartamento lançado em High Point de outubro, ao lado dos sofás grandes",
+   "fonte": {
+    "titulo": "Home News Now, 23/10/2026",
+    "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/"
+   }
+  }
+ ]
 }

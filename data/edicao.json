@@ -1,23 +1,142 @@
 {
-  "numero": 2,
-  "data": "2026-12-09",
-  "capa": "https://mossandfog.com/design-miami-2026-standouts/",
-  "destaques": [
-    {
-      "titulo": "Design Miami fechou: detalhe vale mais que forma nova",
-      "texto": "O que se repetiu nas peças mais comentadas foi acabamento: debrum contrastante no estofado, ônix e pedra translúcida em móvel de apoio, madeira de raiz na base. É o caminho mais barato para renovar sofá, poltrona e aparador que já temos."
-    },
-    {
-      "titulo": "Escala: as salas novas de Miami são enormes",
-      "texto": "A cobertura do Perigon tem sala de 60 pés. Prédio de marca com entrega em 2027 pede seccional grande, mesa de jantar longa e aparador fora do padrão. Vale olhar quais peças nossas não chegam nessa escala."
-    },
-    {
-      "titulo": "Preço: casegood de pedra e madeira acima de US$ 14 mil no varejo",
-      "texto": "A Orior lançou em Nova York credenza com tampo de mármore a US$ 20.790 e cômoda a US$ 14.390. É uma régua útil para posicionar aparadores e cômodas com pedra."
-    },
-    {
-      "titulo": "Custo: 232 sobe para 30% em janeiro, agora com fonte oficial",
-      "texto": "A Proclamação 11000 confirma a alta de 25% para 30% sobre estofado com estrutura de madeira a partir de 1º de janeiro de 2027. A nova proposta da Seção 301 ainda é só proposta."
-    }
+ "numero": 2,
+ "data": "2026-12-09",
+ "capa": "https://mossandfog.com/design-miami-2026-standouts/",
+ "destaques": [
+  {
+   "titulo": "Design Miami fechou: detalhe vale mais que forma nova",
+   "texto": "O que se repetiu nas peças mais comentadas foi acabamento: debrum contrastante no estofado, ônix e pedra translúcida em móvel de apoio, madeira de raiz na base. É o caminho mais barato para renovar sofá, poltrona e aparador que já temos."
+  },
+  {
+   "titulo": "Escala: as salas novas de Miami são enormes",
+   "texto": "A cobertura do Perigon tem sala de 60 pés. Prédio de marca com entrega em 2027 pede seccional grande, mesa de jantar longa e aparador fora do padrão. Vale olhar quais peças nossas não chegam nessa escala."
+  },
+  {
+   "titulo": "Preço: casegood de pedra e madeira acima de US$ 14 mil no varejo",
+   "texto": "A Orior lançou em Nova York credenza com tampo de mármore a US$ 20.790 e cômoda a US$ 14.390. É uma régua útil para posicionar aparadores e cômodas com pedra."
+  },
+  {
+   "titulo": "Custo: 232 sobe para 30% em janeiro, agora com fonte oficial",
+   "texto": "A Proclamação 11000 confirma a alta de 25% para 30% sobre estofado com estrutura de madeira a partir de 1º de janeiro de 2027. A nova proposta da Seção 301 ainda é só proposta."
+  }
+ ],
+ "direcao": {
+  "titulo": "O que desenhar agora",
+  "texto": "Leitura cruzada das casas publicadas em Miami, dos lançamentos, das tendências e da nossa venda. Cada direção tem que servir ao vendedor amanhã e ainda assim ser nossa: original, bem executada e confortável.",
+  "briefs": [
+   {
+    "acao": "desenhar agora",
+    "tipologia": "Mesa de centro e lateral",
+    "titulo": "Mesas em par para o sofá que já vende",
+    "direcao": "Duas ou três mesas que trabalham juntas, alturas diferentes, pedra clara com madeira clara ou vidro grosso. Base monolítica, desenho simples e geométrico.",
+    "porque": "As casas publicadas trocaram a mesa única por par ou conjunto. Mesa monolítica e pedra expressiva são apostas do Radar. Nos nossos números, o vendedor monta o ambiente em volta de San Miguel, Faro e Athena.",
+    "vende": "Sim. Entra como venda casada com o sofá, e o Salim pediu foco em coffee e side tables.",
+    "evidencias": [
+     {
+      "t": "Coral Gables, Luxe",
+      "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
+     },
+     {
+      "t": "Sunset Islands, Luxe",
+      "url": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/"
+     },
+     {
+      "t": "Aba Catálogo: pares do núcleo"
+     }
+    ],
+    "image": "data/img/me_824127e4b052.jpg"
+   },
+   {
+    "acao": "desenhar agora",
+    "tipologia": "Poltrona",
+    "titulo": "Giratória de volume, virada para a vista",
+    "direcao": "Poltrona giratória de casca arredondada, estofado claro e texturizado, base baixa e discreta. Pensada para ir em par.",
+    "porque": "Torre de frente para o mar pede assento que gira para a vista. Aparece no condo de colecionadores, na Aurelia da Hickory Chair e no seccional com giro da Bernhardt. Silhueta generosa é tendência a adaptar.",
+    "vende": "Sim. Sai em par por projeto e conversa com qualquer sofá da linha.",
+    "evidencias": [
+     {
+      "t": "Condo de colecionadores, Luxe",
+      "url": "https://luxesource.com/home-tours/minimalist-modern-miami-condo-nicole-white/"
+     },
+     {
+      "t": "Hickory Chair Aurelia",
+      "url": "https://hickorychair.com/Products/ProductDetails/HC3515-27"
+     }
+    ],
+    "image": "data/img/me_bdb342d4d5e0.jpg"
+   },
+   {
+    "acao": "desenhar agora",
+    "tipologia": "Sofá",
+    "titulo": "O segundo sofá curvo",
+    "direcao": "Sofá ou seccional curvo, baixo, claro, com almofadas soltas generosas e conforto em dois níveis. Desenho próprio, sem parecer Minotti nem Andros.",
+    "porque": "Andros sozinho faz a maior parte da categoria de sofá redondo e pede medida especial com frequência. As coberturas publicadas usam estofado claro e curvo, e a Minotti lançou Orion, Ruffle e Softcase nessa linha.",
+    "vende": "Sim. A demanda já está provada pelo Andros. O risco é canibalizar, então o desenho tem que ser diferente.",
+    "evidencias": [
+     {
+      "t": "Cobertura Biscayne Bay, Luxe",
+      "url": "https://luxesource.com/home-tours/modern-miami-penthouse-alizee-brion/"
+     },
+     {
+      "t": "Minotti Softcase",
+      "url": "https://www.minotti.com/en/softcase"
+     },
+     {
+      "t": "Aba Catálogo: segundo sofá redondo"
+     }
+    ],
+    "image": "data/img/me_eac48360cb38.jpg"
+   },
+   {
+    "acao": "ajustar linha",
+    "tipologia": "Mesa de jantar",
+    "titulo": "Jantar grande de linha",
+    "direcao": "Versões de 120\" e 132\" nos modelos que mais vendem, tampo simétrico, pedra fosca resistente no lugar de travertino, e a junta acima de 106\" resolvida como desenho.",
+    "porque": "Jantar é onde o cliente mais pede medida especial: 21 mesas com 120\" ou mais em 10 projetos. Pedra inteira vai até 106\". Em torre de frente para o mar, a mesa de jantar vira a peça principal.",
+    "vende": "Sim. Hoje é custom feito como remendo. Virar linha encurta prazo e erro.",
+    "evidencias": [
+     {
+      "t": "Acqua Lina, Ocean Home",
+      "url": "https://www.oceanhomemag.com/architecture/floating-above-the-atlantic-a-sky-high-sunny-isles-sanctuary/"
+     },
+     {
+      "t": "Aba Catálogo: medida especial"
+     }
+    ],
+    "image": "data/img/me_9599cb3f4a70.jpg"
+   },
+   {
+    "acao": "versão de cor",
+    "tipologia": "Acabamento",
+    "titulo": "Uma peça em veludo de cor",
+    "direcao": "Base da linha neutra e quente. A cor entra numa peça só por ambiente (poltrona, pufe, banco), em verde menta, azul praia ou laranja queimado.",
+    "porque": "Nas casas publicadas, a casca é neutra e uma ou duas peças em veludo saturado fazem a sala. O Salim vendeu rápido o estoque de pufes verde menta. Azul-esverdeado como acento é aposta do Radar.",
+    "vende": "Sim, como versão. A cor fica fora da linha base para não travar estoque.",
+    "evidencias": [
+     {
+      "t": "Casa anos 50, Luxe",
+      "url": "https://luxesource.com/home-tours/modern-bold-miami-beach-home-taylor-abess/"
+     },
+     {
+      "t": "Pied-à-terre, Dezeen",
+      "url": "https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation"
+     }
+    ],
+    "image": "data/img/me_c1a5973d8305.jpg"
+   },
+   {
+    "acao": "próxima fila",
+    "tipologia": "Outdoor",
+    "titulo": "Outdoor próprio, começando pequeno",
+    "direcao": "Mesa lateral e cadeira de jantar de área externa com a mesma linguagem da linha interna, estética mais Minotti, material que aguenta sol e sal.",
+    "porque": "Outdoor de terceiro é o maior bloco fora do catálogo nas cotações, e a venda de outdoor quase triplicou em 2026. O Salim colocou outdoor depois de sofá, mesas e jantar.",
+    "vende": "Sim. Hoje essa venda vai para outra marca.",
+    "evidencias": [
+     {
+      "t": "Aba Catálogo: o que pedem fora"
+     }
+    ]
+   }
   ]
+ }
 }

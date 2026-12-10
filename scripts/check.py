@@ -79,7 +79,13 @@ def main(out, data_dir=None, only_check=False):
         if tt.get("veredito") not in VERS or not tt.get("porque"):
             erros.append(f"tendencias[{i}] sem veredito/porque valido ({tt.get('nome')})")
     mi = dados.get("miami") or {}
-    imgs += [(mi.get("capa") or {}).get("image")] + [x.get("image") for x in mi.get("pessoas", []) + mi.get("predios", [])]
+    imgs += [(mi.get("capa") or {}).get("image")] + [x.get("image") for x in mi.get("pessoas", []) + mi.get("predios", []) + mi.get("projetos", []) + mi.get("empreendimentos", [])]
+    for sec in ("projetos", "empreendimentos", "escritorios_novos"):
+        for i, x in enumerate(mi.get(sec, [])):
+            if not str(x.get("url", "")).startswith("http"):
+                erros.append(f"miami.{sec}[{i}] sem url ({x.get('titulo') or x.get('nome')})")
+            if x.get("data") and not DATE.match(str(x["data"])):
+                erros.append(f"miami.{sec}[{i}].data fora do formato")
     # aba O que vende (10/12): toda afirmacao com fonte; lancamento com link e data
     me = dados.get("mercado") or {}
     for sec in ("casas", "compra", "inspiracoes", "estilos", "designers"):
