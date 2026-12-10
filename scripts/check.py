@@ -80,6 +80,25 @@ def main(out, data_dir=None, only_check=False):
             erros.append(f"tendencias[{i}] sem veredito/porque valido ({tt.get('nome')})")
     mi = dados.get("miami") or {}
     imgs += [(mi.get("capa") or {}).get("image")] + [x.get("image") for x in mi.get("pessoas", []) + mi.get("predios", [])]
+    # aba O que vende (10/12): toda afirmacao com fonte; lancamento com link e data
+    me = dados.get("mercado") or {}
+    for sec in ("casas", "compra", "inspiracoes", "estilos", "designers"):
+        for i, x in enumerate(me.get(sec, [])):
+            fs = x.get("fontes") or []
+            if not fs:
+                erros.append(f"mercado.{sec}[{i}] sem fonte ({x.get('nome') or x.get('titulo')})")
+            for f in fs:
+                if not str(f.get("url", "")).startswith("http") or not f.get("titulo"):
+                    erros.append(f"mercado.{sec}[{i}] fonte invalida: {f}")
+    for i, x in enumerate(me.get("lancamentos", [])):
+        if not str(x.get("url", "")).startswith("http") or not x.get("marca") or not x.get("peca"):
+            erros.append(f"mercado.lancamentos[{i}] sem marca/peca/url")
+        if x.get("data") and not DATE.match(str(x["data"])):
+            erros.append(f"mercado.lancamentos[{i}].data fora do formato: {x['data']}")
+    for i, x in enumerate(me.get("precos", [])):
+        if not str(x.get("url", "")).startswith("http"):
+            erros.append(f"mercado.precos[{i}] sem url")
+    imgs += [x.get("image") for x in me.get("lancamentos", []) + me.get("designers", [])]
     for im in filter(None, imgs):
         if not re.match(r"^data/img/[\w.-]+$", im) or not (DATA / "img" / im.split("/")[-1]).exists():
             erros.append(f"imagem nao encontrada: {im}")
@@ -92,6 +111,9 @@ def main(out, data_dir=None, only_check=False):
         erros.append(f"texto proibido para o time: '{m}'")
     for nome, d in dados.items():
         for k, v in textos(d):
+            # designers (Steph, 10/12: "grandes designers de varios lugares, como o jader almeida"): o pais de base pode aparecer
+            if nome == "mercado" and k == "base":
+                continue
             m = FORA_DO_FOCO.search(v)
             if m:
                 erros.append(f"fora do foco em {nome}.{k}: '{m.group(0)}' -> {v[:90]}")

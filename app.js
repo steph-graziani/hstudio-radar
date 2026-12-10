@@ -1,5 +1,5 @@
 (function () {
-  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo", "miami", "catalogo"];
+  const FILES = ["edicao", "noticias", "tendencias", "feiras", "concursos", "concorrentes", "fontes", "processo", "miami", "catalogo", "mercado"];
   const CAT = { lancamento: "Lançamento", feira: "Feira", tendencia: "Tendência", mercado: "Mercado", imoveis: "Imóveis", concurso: "Concurso" };
   const TAG = { sofa: "Sofás", poltrona: "Poltronas", mesa: "Mesas", aparador: "Aparadores", cama: "Camas", material: "Materiais", cor: "Cor", miami: "Miami", tarifa: "Tarifas" };
   const D = {};
@@ -168,6 +168,26 @@
     $("#mi-vendas").innerHTML = V.texto ? `<p>${esc(V.texto)} ${link(V.url, "Zillow")}</p><div class="sales">${(V.exemplos || []).map((x) => `<div><b>${esc(x.valor)}</b><span>${esc(x.endereco)}, ${esc(x.bairro)}</span></div>`).join("")}</div>` : "";
     $("#mi-tapetes").innerHTML = (M.tapetes || []).map((t) => `<div class="brand-c"><h4>${esc(t.nome)}</h4><p>${esc(t.texto)}</p>${link(t.url, "Site")}</div>`).join("");
     $("#mi-marcas").innerHTML = (M.marcas || []).map((m) => `<a data-tab="marcas">${esc(m)}</a>`).join("");
+
+    // O que vende (mercado real)
+    const ME = D.mercado || {};
+    const fts = (arr) => (arr || []).length ? `<p class="fts">${arr.map((f) => link(f.url, esc(f.titulo))).join(" · ")}</p>` : "";
+    if ((ME.capa || {}).titulo) $("#me-tit").textContent = ME.capa.titulo;
+    $("#me-lead").textContent = (ME.capa || {}).texto || "";
+    $("#me-leitura").innerHTML = (ME.leitura || []).map((l) => `<div><h4>${esc(l.titulo)}</h4><p>${esc(l.texto)}</p></div>`).join("");
+    $("#me-casas").innerHTML = (ME.casas || []).map((c) => `<div class="me-card"><h4>${esc(c.nome)}</h4><p>${esc(c.texto)}</p>${(c.pede || []).length ? `<div class="me-pede"><b>O que pede de móvel</b><ul>${c.pede.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${fts(c.fontes)}</div>`).join("");
+    $("#me-compra").innerHTML = (ME.compra || []).map((c, i) => `<div class="me-row"><span class="n">${String(i + 1).padStart(2, "0")}</span><div><h4>${esc(c.titulo)}</h4><p>${esc(c.texto)}</p>${c.para_criacao ? `<div class="take"><b>Para a criação</b>${esc(c.para_criacao)}</div>` : ""}${fts(c.fontes)}</div></div>`).join("");
+    $("#me-insp").innerHTML = (ME.inspiracoes || []).map((l) => `<div><h4>${esc(l.titulo)}</h4><p>${esc(l.texto)}</p>${fts(l.fontes)}</div>`).join("");
+    $("#me-lanc").innerHTML = (ME.lancamentos || []).map((l) => `<div class="brand-c">${safeImg(l.image) ? `<div class="me-img"><img loading="lazy" src="${safeImg(l.image)}" alt=""></div>` : ""}<p class="sub">${[l.marca, l.tipologia, l.data ? fmt(l.data) : ""].filter(Boolean).map(esc).join(" · ")}</p><h4>${esc(l.peca)}</h4><p>${esc(l.texto)}</p>${l.leitura ? `<p class="me-lt"><b>Leitura:</b> ${esc(l.leitura)}</p>` : ""}${link(l.url, "Fonte")}</div>`).join("");
+    $("#me-dlead").textContent = ME.designers_texto || "";
+    $("#me-designers").innerHTML = (ME.designers || []).map((x) => `<div class="me-dcard">${safeImg(x.image) ? `<div class="img"><img loading="lazy" src="${safeImg(x.image)}" alt=""></div>` : `<div class="img ph"><span>${esc(x.nome)}</span></div>`}
+      <p class="sub">${[x.base, x.marcas].filter(Boolean).map(esc).join(" · ")}</p><h4>${esc(x.nome)}</h4>
+      ${x.recentes ? `<p><b>Recente:</b> ${esc(x.recentes)}</p>` : ""}${x.assinatura ? `<p><b>Assinatura:</b> ${esc(x.assinatura)}</p>` : ""}${x.miami ? `<p><b>Em Miami:</b> ${esc(x.miami)}</p>` : ""}
+      ${x.aprender ? `<div class="take"><b>O que levar para a criação</b>${esc(x.aprender)}</div>` : ""}${fts(x.fontes)}</div>`).join("");
+    $("#me-estilos").innerHTML = (ME.estilos || []).map((e, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.nome)}</h4><p>${esc(e.texto)}</p>${fts(e.fontes)}</div>`).join("");
+    $("#me-precos").innerHTML = (ME.precos || []).length ? `<tr><th>Marca</th><th>Peça</th><th>Preço publicado</th><th></th></tr>` + ME.precos.map((p) => `<tr><td>${esc(p.marca)}</td><td>${esc(p.peca)}</td><td>${esc(p.preco)}</td><td>${link(p.url, "ver")}</td></tr>`).join("") : "";
+    $("#me-precos-n").textContent = ME.precos_nota || "";
+    $("#me-equil").innerHTML = (ME.equilibrio || []).map((e) => `<div><h4>${esc(e.titulo)}</h4><p>${esc(e.texto)}</p></div>`).join("");
 
     // Catalogo (leitura interna sem valores)
     const K = D.catalogo || {};

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261209c">
+<link rel="stylesheet" href="style.css?v=20261210n">
 </head>
 <body>
 <header class="top">
@@ -18,6 +18,7 @@
   </div>
   <nav class="wrap tabs" id="tabs">
     <button data-tab="resumo" class="on">Resumo</button>
+    <button data-tab="mercado">O que vende</button>
     <button data-tab="miami">Miami</button>
     <button data-tab="catalogo">Catálogo</button>
     <button data-tab="noticias">Notícias</button>
@@ -49,6 +50,21 @@
         <div><div class="sec-head small"><div><span class="kicker">Agenda</span><h3 class="h3">Prazos de concursos</h3></div><a class="more" data-go="concursos">Todos</a></div><div id="r-concursos"></div></div>
         <div><div class="sec-head small"><div><span class="kicker">Agenda</span><h3 class="h3">Próximas feiras</h3></div><a class="more" data-go="feiras">Calendário</a></div><div id="r-feiras"></div></div>
       </div>
+    </div>
+  </section>
+
+  <section id="mercado" class="tab">
+    <div class="wrap">
+      <div class="page-head"><span class="kicker">Design real, cliente real</span><h1 class="h1" id="me-tit">O que vende</h1><p class="lead" id="me-lead"></p></div>
+      <div id="me-leitura" class="mi-read"></div>
+      <div class="mi-block"><span class="kicker">Onde o móvel vai morar</span><h2 class="h2">Como são as casas</h2><div id="me-casas" class="me-grid"></div></div>
+      <div class="mi-block"><span class="kicker">Decisão de compra</span><h2 class="h2">O que o cliente compra</h2><div id="me-compra" class="me-list"></div></div>
+      <div class="mi-block"><span class="kicker">De onde vem a referência</span><h2 class="h2">Inspirações do cliente</h2><div id="me-insp" class="mi-read"></div></div>
+      <div class="mi-block"><span class="kicker">Móveis de linha que vendem</span><h2 class="h2">Lançamentos comerciais</h2><div id="me-lanc" class="bgrid"></div></div>
+      <div class="mi-block"><span class="kicker">Referência de desenho</span><h2 class="h2">Grandes designers</h2><p class="lead me-dlead" id="me-dlead"></p><div id="me-designers" class="me-dgrid"></div></div>
+      <div class="mi-block"><span class="kicker">Linguagem que o mercado compra</span><h2 class="h2">Estilos que vendem</h2><div id="me-estilos" class="mi-style"></div></div>
+      <div class="mi-block"><span class="kicker">Régua de mercado</span><h2 class="h2">Preço público de referência</h2><table class="ca-t me-preco" id="me-precos"></table><p class="ca-note" id="me-precos-n"></p></div>
+      <div class="mi-block"><span class="kicker">Para desenhar</span><h2 class="h2">Criação e venda juntas</h2><div id="me-equil" class="me-equil"></div></div>
     </div>
   </section>
 
@@ -142,6 +158,6 @@
 </main>
 
 <footer class="foot"><div class="wrap"><span class="logo small">HStudio</span><span>Radar · uso interno do time de produto</span></div></footer>
-<script src="app.js?v=20261209c"></script>
+<script src="app.js?v=20261210n"></script>
 </body>
 </html>
