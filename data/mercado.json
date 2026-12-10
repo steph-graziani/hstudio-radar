@@ -351,7 +351,9 @@
    "texto": "O best-seller declarado da marca volta com pés de madeira de 6 polegadas. Junto, bar cabinet em carvalho branco canelado com Carrara.",
    "leitura": "Braço fino, desenho limpo e muita opção de tecido giram volume.",
    "url": "https://ir.arhaus.com/news-releases/news-release-details/arhaus-celebrates-40-years-timeless-design-fall-2026-collection",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://www.arhaus.com/cdn/shop/files/10KIP2PRSCBN_CY250522_247c8a3b-1099-42ea-95da-b4acbf282ade.jpg",
+   "image_page": "https://www.arhaus.com/products/kipton-two-piece-sectional",
+   "image": "data/img/me_89baead8407b.jpg"
   },
   {
    "marca": "Bernhardt",
@@ -361,15 +363,17 @@
    "texto": "Coleção de outono com seccional curvo que gira 360 graus, seccional de assento único em tecido de desempenho e couro com motion elétrico.",
    "leitura": "Curva, giro e conforto entrando no luxo de linha.",
    "url": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
-   "image": "data/img/me_82dc57be243c.jpg"
+   "image_src": "https://businessofhome.com/system/photos/76243/images/medium/BOH_Bernhardt_Furniture_KAtrD0_T8g.jpg?1795449499",
+   "image_page": "https://businessofhome.com/collections/fall-2026-collection-bernhardt-furniture",
+   "image": "data/img/me_c1c62a86b1ea.jpg"
   },
   {
    "marca": "Bernhardt",
    "peca": "Seccional Valenti e mesa de centro Lucia",
    "tipologia": "Seccional e mesa de centro",
    "data": "2026-05-01",
-   "texto": "Seccional novo e mesa de centro com tampo de acabamento terrazzo; buffet Cestino em madeira e metal com frente facetada.",
-   "leitura": "Tampo com textura de pedra também no segmento de linha.",
+   "texto": "Seccional novo e mesa de centro Lucia com tampo de freixo e pernas em acabamento terrazzo; buffet Cestino em madeira e metal com frente facetada.",
+   "leitura": "Textura de pedra entrando no segmento de linha, aqui na base da mesa.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
    "image": "data/img/me_8c082b5d846b.jpg"
   },
@@ -381,7 +385,9 @@
    "texto": "Formas suavemente arredondadas, pés estofados e almofadas de canto soltas.",
    "leitura": "Curva macia sem exagero, fácil de pôr em qualquer sala.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://www.highlandhousefurniture.com/ProductCatalog/prod-images/2845-120raf-c_rs_sm2026_hires.jpg",
+   "image_page": "https://www.highlandhousefurniture.com/Consumer/ShowItemDetail.aspx?SKU=2845-120RAF-C",
+   "image": "data/img/me_e285925d9787.jpg"
   },
   {
    "marca": "Hickory Chair",
@@ -391,7 +397,9 @@
    "texto": "Poltrona giratória e mesa de centro de granito levigado com base de freixo.",
    "leitura": "Poltrona giratória e pedra fosca aparecem em todas as faixas de marca.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-spring-market-2026",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://hickorychair.com/prod-images/hc3515-27_silo_sm2026_hires.jpg",
+   "image_page": "https://hickorychair.com/Products/ProductDetails/HC3515-27",
+   "image": "data/img/me_b4a30f64fb80.jpg"
   },
   {
    "marca": "McGuire",
@@ -411,7 +419,9 @@
    "texto": "Mesa de centro de travertino e bar cabinet canelado com mármore Arabescato, numa coleção de 24 peças.",
    "leitura": "Travertino e canelado como vocabulário do luxo comercial.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-   "image": "data/img/me_f5042ed922ed.jpg"
+   "image_src": "https://www.centuryfurniture.com/prod-images/i3a-607-v1_silo_0726_hires.jpg",
+   "image_page": "https://www.centuryfurniture.com/product-detail.aspx?sku=I3A-607-V1&section=",
+   "image": "data/img/me_eadacbde0a59.jpg"
   },
   {
    "marca": "Baker",
@@ -421,7 +431,9 @@
    "texto": "Jantar em nogueira com marchetaria em parquet; mesa de centro com base de madeira burl e tampo de vidro bronze.",
    "leitura": "Veio de madeira marcante e vidro bronze no topo do comercial.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://s7d2.scene7.com/is/image/bakerinteriorsgroup/BAA6132_Front_3Qrt?qlt=85,1&op_sharpen=1&wid=2000",
+   "image_page": "https://www.bakerfurniture.com/dining/tables/tables/alma-dining-table-baa6132",
+   "image": "data/img/me_7f5c7b79c87d.jpg"
   },
   {
    "marca": "Four Hands",
@@ -431,7 +443,9 @@
    "texto": "Sofá em tecido de desempenho com cara de tapeçaria, numa coleção de 124 peças.",
    "leitura": "Desempenho deixou de ter cara de tecido técnico.",
    "url": "https://businessofhome.com/articles/the-best-debuts-at-high-point-fall-market-2026",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://dd3ka9h4chfr8.cloudfront.net/image/725136000567/image_gpbtdir6m52rhd30k9ensml802/-S1200x1200-FJPG/105769-009_ROM_1.jpg",
+   "image_page": "https://fourhands.com/product/105769-009",
+   "image": "data/img/me_4f58d3ec42d9.jpg"
   },
   {
    "marca": "Eichholtz",
@@ -441,7 +455,9 @@
    "texto": "Sofá de 82 polegadas em chenille.",
    "leitura": "Tamanho de apartamento ao lado dos sofás grandes.",
    "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/",
-   "image": "data/img/me_06e4eaed3c65.jpg"
+   "image_src": "https://cdn.eichholtz.com/media/catalog/product/1/2/120623_0_1.jpg",
+   "image_page": "https://www.eichholtz.com/en/sofa-avenley-120623.html",
+   "image": "data/img/me_f5ffef2115e8.jpg"
   },
   {
    "marca": "RH",
@@ -461,7 +477,9 @@
    "texto": "Três sistemas de assento com módulos em ângulo, curvas costuradas e cascas de couro, mais a cama Ruffle e a mesa Blaine.",
    "leitura": "O modular de referência ficou mais curvo e macio.",
    "url": "https://www.minotti.com/jp/2026-collection-salone",
-   "sem_imagem": "sem foto confirmada da peça"
+   "image_src": "https://www.minotti.com/media/immagini/55361_n_MINOTTI_SCENES_OF_LIVING_SOFTCASE_01.jpg",
+   "image_page": "https://www.minotti.com/en/softcase",
+   "image": "data/img/me_2995a3d22c55.jpg"
   },
   {
    "marca": "Holly Hunt",
