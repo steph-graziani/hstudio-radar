@@ -169,25 +169,31 @@
     $("#mi-tapetes").innerHTML = (M.tapetes || []).map((t) => `<div class="brand-c"><h4>${esc(t.nome)}</h4><p>${esc(t.texto)}</p>${link(t.url, "Site")}</div>`).join("");
     $("#mi-marcas").innerHTML = (M.marcas || []).map((m) => `<a data-tab="marcas">${esc(m)}</a>`).join("");
 
-    // O que vende (mercado real)
+    // O que vende (mercado real, visual)
     const ME = D.mercado || {};
     const fts = (arr) => (arr || []).length ? `<p class="fts">${arr.map((f) => link(f.url, esc(f.titulo))).join(" · ")}</p>` : "";
-    if ((ME.capa || {}).titulo) $("#me-tit").textContent = ME.capa.titulo;
-    $("#me-lead").textContent = (ME.capa || {}).texto || "";
+    const im = (x, cls = "img") => safeImg(x.image) ? `<div class="${cls}"><img loading="lazy" src="${safeImg(x.image)}" alt="">${x.legenda ? `<span class="leg">${esc(x.legenda)}</span>` : ""}</div>` : "";
+    const C = ME.capa || {};
+    if (C.titulo) $("#me-tit").textContent = C.titulo;
+    $("#me-lead").textContent = C.texto || "";
+    $("#me-capa").innerHTML = safeImg(C.image) ? `<div class="mi-hero"><img src="${safeImg(C.image)}" alt=""><div class="mi-hero-t"><h2>Móvel para quem mora em Miami</h2><p>Casas reais, o que o cliente compra e o que as marcas de linha lançam, lado a lado com a nossa criação.</p>${C.credito ? `<small>${link(C.url, esc(C.credito))}</small>` : ""}</div></div>` : "";
     $("#me-leitura").innerHTML = (ME.leitura || []).map((l) => `<div><h4>${esc(l.titulo)}</h4><p>${esc(l.texto)}</p></div>`).join("");
-    $("#me-casas").innerHTML = (ME.casas || []).map((c) => `<div class="me-card"><h4>${esc(c.nome)}</h4><p>${esc(c.texto)}</p>${(c.pede || []).length ? `<div class="me-pede"><b>O que pede de móvel</b><ul>${c.pede.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${fts(c.fontes)}</div>`).join("");
-    $("#me-compra").innerHTML = (ME.compra || []).map((c, i) => `<div class="me-row"><span class="n">${String(i + 1).padStart(2, "0")}</span><div><h4>${esc(c.titulo)}</h4><p>${esc(c.texto)}</p>${c.para_criacao ? `<div class="take"><b>Para a criação</b>${esc(c.para_criacao)}</div>` : ""}${fts(c.fontes)}</div></div>`).join("");
-    $("#me-insp").innerHTML = (ME.inspiracoes || []).map((l) => `<div><h4>${esc(l.titulo)}</h4><p>${esc(l.texto)}</p>${fts(l.fontes)}</div>`).join("");
-    $("#me-lanc").innerHTML = (ME.lancamentos || []).map((l) => `<div class="brand-c">${safeImg(l.image) ? `<div class="me-img"><img loading="lazy" src="${safeImg(l.image)}" alt=""></div>` : ""}<p class="sub">${[l.marca, l.tipologia, l.data ? fmt(l.data) : ""].filter(Boolean).map(esc).join(" · ")}</p><h4>${esc(l.peca)}</h4><p>${esc(l.texto)}</p>${l.leitura ? `<p class="me-lt"><b>Leitura:</b> ${esc(l.leitura)}</p>` : ""}${link(l.url, "Fonte")}</div>`).join("");
+    $("#me-numeros").innerHTML = (ME.numeros || []).map((n) => `<div><b>${esc(n.valor)}</b><p>${esc(n.texto)}</p>${n.fonte ? `<small>${link(n.fonte.url, esc(n.fonte.titulo))}</small>` : ""}</div>`).join("");
+    $("#me-casas").innerHTML = (ME.casas || []).map((c) => `<article class="me-casa">${im(c)}<div class="tx"><h3>${esc(c.nome)}</h3><p>${esc(c.texto)}</p>${(c.pede || []).length ? `<div class="me-pede"><b>O que pede de móvel</b><ul>${c.pede.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${fts(c.fontes)}</div></article>`).join("");
+    const comp = ME.compra || [];
+    $("#me-compra-f").innerHTML = comp.filter((c) => safeImg(c.image)).map((c) => `<article class="me-f">${im(c)}<div class="tx"><h3>${esc(c.titulo)}</h3><p>${esc(c.texto)}</p>${c.para_criacao ? `<div class="take"><b>Para a criação</b>${esc(c.para_criacao)}</div>` : ""}${fts(c.fontes)}</div></article>`).join("");
+    $("#me-compra").innerHTML = comp.filter((c) => !safeImg(c.image)).map((c, i) => `<div class="me-row"><span class="n">${String(i + 1).padStart(2, "0")}</span><div><h4>${esc(c.titulo)}</h4><p>${esc(c.texto)}</p>${c.para_criacao ? `<div class="take"><b>Para a criação</b>${esc(c.para_criacao)}</div>` : ""}${fts(c.fontes)}</div></div>`).join("");
+    $("#me-insp").innerHTML = (ME.inspiracoes || []).map((l) => `<article class="me-in">${safeImg(l.image) ? `<img loading="lazy" src="${safeImg(l.image)}" alt="">` : ""}<div class="ov"><h3>${esc(l.titulo)}</h3>${l.legenda ? `<small>${esc(l.legenda)}</small>` : ""}</div><p class="tx">${esc(l.texto)}</p>${fts(l.fontes)}</article>`).join("");
+    $("#me-lanc").innerHTML = (ME.lancamentos || []).map((l) => `<article class="me-l">${safeImg(l.image) ? `<div class="img"><img loading="lazy" src="${safeImg(l.image)}" alt=""></div>` : `<div class="img ph"><span>${esc(l.marca)}</span></div>`}<p class="sub">${[l.marca, l.tipologia, l.data ? fmt(l.data) : ""].filter(Boolean).map(esc).join(" · ")}</p><h4>${esc(l.peca)}</h4><p>${esc(l.texto)}</p>${l.leitura ? `<p class="me-lt"><b>Leitura:</b> ${esc(l.leitura)}</p>` : ""}${link(l.url, "Fonte")}</article>`).join("");
     $("#me-dlead").textContent = ME.designers_texto || "";
     $("#me-designers").innerHTML = (ME.designers || []).map((x) => `<div class="me-dcard">${safeImg(x.image) ? `<div class="img"><img loading="lazy" src="${safeImg(x.image)}" alt=""></div>` : `<div class="img ph"><span>${esc(x.nome)}</span></div>`}
       <p class="sub">${[x.base, x.marcas].filter(Boolean).map(esc).join(" · ")}</p><h4>${esc(x.nome)}</h4>
       ${x.recentes ? `<p><b>Recente:</b> ${esc(x.recentes)}</p>` : ""}${x.assinatura ? `<p><b>Assinatura:</b> ${esc(x.assinatura)}</p>` : ""}${x.miami ? `<p><b>Em Miami:</b> ${esc(x.miami)}</p>` : ""}
       ${x.aprender ? `<div class="take"><b>O que levar para a criação</b>${esc(x.aprender)}</div>` : ""}${fts(x.fontes)}</div>`).join("");
-    $("#me-estilos").innerHTML = (ME.estilos || []).map((e, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.nome)}</h4><p>${esc(e.texto)}</p>${fts(e.fontes)}</div>`).join("");
-    $("#me-precos").innerHTML = (ME.precos || []).length ? `<tr><th>Marca</th><th>Peça</th><th>Preço publicado</th><th></th></tr>` + ME.precos.map((p) => `<tr><td>${esc(p.marca)}</td><td>${esc(p.peca)}</td><td>${esc(p.preco)}</td><td>${link(p.url, "ver")}</td></tr>`).join("") : "";
+    $("#me-estilos").innerHTML = (ME.estilos || []).map((e, i) => `<article class="me-es">${safeImg(e.image) ? `<div class="img"><img loading="lazy" src="${safeImg(e.image)}" alt=""></div>` : `<div class="img ph"><span>${String(i + 1).padStart(2, "0")}</span></div>`}<span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.nome)}</h4><p>${esc(e.texto)}</p>${fts(e.fontes)}</article>`).join("");
+    $("#me-precos").innerHTML = (ME.precos || []).map((p) => `<div class="me-p"><span class="sub">${esc(p.marca)}</span><h4>${esc(p.peca)}</h4><b>${esc(p.preco)}</b>${link(p.url, "ver")}</div>`).join("");
     $("#me-precos-n").textContent = ME.precos_nota || "";
-    $("#me-equil").innerHTML = (ME.equilibrio || []).map((e) => `<div><h4>${esc(e.titulo)}</h4><p>${esc(e.texto)}</p></div>`).join("");
+    $("#me-equil").innerHTML = (ME.equilibrio || []).map((e, i) => `<div><span class="n">${String(i + 1).padStart(2, "0")}</span><h4>${esc(e.titulo)}</h4><p>${esc(e.texto)}</p></div>`).join("");
 
     // Catalogo (leitura interna sem valores)
     const K = D.catalogo || {};

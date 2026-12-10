@@ -2,7 +2,11 @@
  "atualizado": "2026-12-10",
  "capa": {
   "titulo": "O que vende",
-  "texto": "O lado comercial da criação: como são as casas do nosso cliente, o que ele compra, de onde vem a referência e o que as marcas de linha estão lançando. Para cruzar com a nossa própria venda, ver a aba Catálogo."
+  "texto": "O lado comercial da criação: como são as casas do nosso cliente, o que ele compra, de onde vem a referência e o que as marcas de linha estão lançando. Para cruzar com a nossa própria venda, ver a aba Catálogo.",
+  "image_page": "https://luxesource.com/article/modern-miami-home-hilary-matt",
+  "credito": "Casa em Miami Beach, arquitetura Kobi Karp. Luxe, 12/05/2026",
+  "url": "https://luxesource.com/article/modern-miami-home-hilary-matt",
+  "image": "data/img/me_54a8502311f5.jpg"
  },
  "leitura": [
   {
@@ -48,7 +52,10 @@
      "titulo": "Million Luxury, 17/01/2026",
      "url": "https://www.millionluxury.com/news/ship-or-buy-new-furniture-south-florida-luxury-move-in"
     }
-   ]
+   ],
+   "image_page": "https://resident.com/amp/story/real-estate/2026/01/20/inside-rosewood-residences-hillsboro-beach-and-its-five-star-waterfront-living-experience",
+   "legenda": "Rosewood Residences Hillsboro Beach",
+   "image": "data/img/me_4b6b956b5b1b.jpg"
   },
   {
    "nome": "Casa tropical modern nova",
@@ -76,7 +83,10 @@
      "titulo": "Miami Realtors, 16/01/2026",
      "url": "https://www.miamirealtors.com/2026/01/16/south-florida-real-estate-posts-second-most-10m-up-home-sales-in-history/"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/home-tours/tropical-modern-house-south-florida-charlotte-dunagan/",
+   "legenda": "Sunset Islands, Miami Beach",
+   "image": "data/img/me_3a8e01bac2a6.jpg"
   },
   {
    "nome": "Casa comprada pronta e reformada",
@@ -95,7 +105,10 @@
      "titulo": "Design Milk, Pinecrest, 09/02/2026",
      "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/",
+   "legenda": "Coral Gables",
+   "image": "data/img/me_824127e4b052.jpg"
   },
   {
    "nome": "Unidade entregue mobiliada",
@@ -114,7 +127,10 @@
      "titulo": "CondoBlackBook, prédios de grife",
      "url": "https://www.condoblackbook.com/blog/fashion-branded-condos-in-miami"
     }
-   ]
+   ],
+   "image_page": "https://resident.com/real-estate/2025/10/29/the-rider-residences-reveals-rh-furnished-penthouses-and-lanais-in-miami",
+   "legenda": "Rider Residences, Wynwood",
+   "image": "data/img/me_4c5345eca71f.jpg"
   }
  ],
  "compra": [
@@ -161,7 +177,10 @@
      "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
      "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/home-tours/modern-earth-tones-south-florida-apartment-jorge-fuentes/",
+   "legenda": "Sunny Isles: sala e jantar Harmony; na foto, a mesa de jantar (Luxe, 2025)",
+   "image": "data/img/me_1772a0be0ce9.jpg"
   },
   {
    "titulo": "Mesa de centro de pedra",
@@ -243,7 +262,9 @@
      "titulo": "StreetInsider, Kettal em Miami, mai/2026",
      "url": "https://www.streetinsider.com/PRNewswire/CLIMA+Home+Launches+Kettal+in+Miami+Design+District/26519462.html"
     }
-   ]
+   ],
+   "image_page": "https://shopharbour.com/pages/miami-showroom",
+   "sem_imagem": "foto com pessoa em primeiro plano"
   },
   {
    "titulo": "Tamanho de apartamento",
@@ -274,7 +295,10 @@
      "titulo": "Luxe, Bal Harbour, 07/03/2025",
      "url": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/home-tours/modern-miami-home-colette-van-den-thillart/",
+   "legenda": "Bal Harbour (Luxe, 2025)",
+   "image": "data/img/me_396221cacce3.jpg"
   },
   {
    "titulo": "Tropical sem cara de praia",
@@ -288,7 +312,9 @@
      "titulo": "Luxe, casa Kobi Karp, 12/05/2026",
      "url": "https://luxesource.com/article/modern-miami-home-hilary-matt"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/article/modern-tropical-urban-miami-robert-rionda",
+   "image": "data/img/me_893ad8bd853a.jpg"
   },
   {
    "titulo": "Rio de Janeiro",
@@ -298,7 +324,10 @@
      "titulo": "Luxe, Miami Beach, 04/11/2026",
      "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/",
+   "legenda": "Miami Beach (Luxe, 2026)",
+   "image": "data/img/me_5174c476dd34.jpg"
   },
   {
    "titulo": "Tulum",
@@ -308,7 +337,9 @@
      "titulo": "DKOR Interiors, Bay Point",
      "url": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/"
     }
-   ]
+   ],
+   "image_page": "https://dkorinteriors.com/portfolio-item/earthy-bay-point-miami-home/",
+   "image": "data/img/me_556271222a7d.jpg"
   }
  ],
  "lancamentos": [
@@ -456,7 +487,9 @@
      "titulo": "Luxe, South Florida, 19/05/2025",
      "url": "https://luxesource.com/trends/design-where-you-live-south-florida/"
     }
-   ]
+   ],
+   "image_page": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing",
+   "image": "data/img/me_29a4d381bd69.jpg"
   },
   {
    "nome": "Curva com disciplina",
@@ -470,7 +503,9 @@
      "titulo": "1stDibs via Business Wire, 17/11/2025",
      "url": "https://www.businesswire.com/news/home/20251117050937/en"
     }
-   ]
+   ],
+   "image_page": "https://luxesource.com/trends/design-where-you-live-south-florida/",
+   "image": "data/img/me_8de9186447c8.jpg"
   },
   {
    "nome": "Clássico refeito",
@@ -484,7 +519,9 @@
      "titulo": "The Real Deal via Brickell Sold, 06/11/2025",
      "url": "https://www.brickellsold.com/blog/?p=1572"
     }
-   ]
+   ],
+   "image_page": "https://businessofhome.com/articles/what-happened-at-high-point-market-spring-2026",
+   "image": "data/img/me_5dcf294625c7.jpg"
   },
   {
    "nome": "Pedra natural fosca",
@@ -497,8 +534,14 @@
     {
      "titulo": "Luxe, Miami Beach, 04/11/2026",
      "url": "https://luxesource.com/home-tours/brazilian-miami-beach-jessica-jaegger/"
+    },
+    {
+     "titulo": "Design Milk, Pinecrest, 09/02/2026",
+     "url": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/"
     }
-   ]
+   ],
+   "image_page": "https://design-milk.com/marcela-cure-reimagines-miami-living-through-material-restraint/",
+   "image": "data/img/me_fc70f00bbc63.jpg"
   },
   {
    "nome": "Madeira: Miami e EUA divergem",
@@ -512,7 +555,8 @@
      "titulo": "Miami Living, outono 2026",
      "url": "https://www.miamilivingmagazine.com/post/fall-2026-home-décor-trends-miami-designers-are-currently-embracing"
     }
-   ]
+   ],
+   "image_page": "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685"
   }
  ],
  "precos": [
@@ -625,7 +669,8 @@
      "titulo": "Molteni&C, flagship Miami",
      "url": "https://www.molteni.it/us/local/miami-flagship-store"
     }
-   ]
+   ],
+   "image": "data/img/me_1a114d254c10.jpg"
   },
   {
    "nome": "Piero Lissoni",
@@ -873,5 +918,55 @@
    "image": "data/img/me_0c6109fc48da.jpg"
   }
  ],
- "designers_texto": "Quem desenha para as marcas que vendem ao nosso cliente, o que lançou agora e o que dá para levar para a criação. Juntos, mostram cinco coisas: sofá virou sistema modular, base leve que faz o estofado flutuar, detalhe na costura e na borda, material natural nobre (fibra, pedra, madeira maciça) e presença física em Miami."
+ "designers_texto": "Quem desenha para as marcas que vendem ao nosso cliente, o que lançou agora e o que dá para levar para a criação. Juntos, mostram cinco coisas: sofá virou sistema modular, base leve que faz o estofado flutuar, detalhe na costura e na borda, material natural nobre (fibra, pedra, madeira maciça) e presença física em Miami.",
+ "numeros": [
+  {
+   "valor": "91%",
+   "texto": "dos imóveis preparados para venda têm a sala montada; 83% a suíte, 69% o jantar",
+   "fonte": {
+    "titulo": "NAR, mai/2025",
+    "url": "https://nar.realtor/research-and-statistics/research-reports/profile-of-home-staging"
+   }
+  },
+  {
+   "valor": "+22%",
+   "texto": "vendas acima de US$ 1 milhão no sul da Flórida no 1º semestre de 2026; Palm Beach County +27,5%",
+   "fonte": {
+    "titulo": "Miami Realtors, 23/07/2026",
+    "url": "https://www.miamirealtors.com/2026/07/23/south-florida-luxury-home-market-reaches-new-milestones/"
+   }
+  },
+  {
+   "valor": "10 pés",
+   "texto": "o jantar das casas publicadas em Miami, para até 14 lugares",
+   "fonte": {
+    "titulo": "Luxe, 2026",
+    "url": "https://luxesource.com/home-tours/contemporary-coral-gables-constanza-collarte/"
+   }
+  },
+  {
+   "valor": "43%",
+   "texto": "dos designers apontam móveis curvos como tendência de 2026",
+   "fonte": {
+    "titulo": "1stDibs, 17/11/2025",
+    "url": "https://www.businesswire.com/news/home/20251117050937/en"
+   }
+  },
+  {
+   "valor": "US$ 15 mil",
+   "texto": "gasto mediano planejado em reforma para 2026, era US$ 20 mil: cliente mais seletivo",
+   "fonte": {
+    "titulo": "Houzz 2026",
+    "url": "https://st.hzcdn.com/static/econ/2026_U.S._Houzz_and_Home_Study_RenovationTrends.pdf"
+   }
+  },
+  {
+   "valor": "82\"",
+   "texto": "sofá de apartamento lançado em High Point de outubro, ao lado dos sofás grandes",
+   "fonte": {
+    "titulo": "Home News Now, 23/10/2026",
+    "url": "https://homenewsnow.com/blog/2026/10/23/products-seen-at-october-high-point-market/"
+   }
+  }
+ ]
 }
