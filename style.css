@@ -407,3 +407,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .mi-e p { font-size: 13.5px; color: var(--mute); margin: 8px 0 0; }
 @media (max-width: 1000px) { .mi-pad { grid-template-columns: 1fr 1fr; } .mi-pad > div + div { border-left: 0; padding-left: 0; } .mi-proj { grid-template-columns: 1fr 1fr; } .mi-esc { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .mi-pad, .mi-proj, .mi-esc { grid-template-columns: 1fr; } }
+
+.mi-pad4 { grid-template-columns: repeat(4, 1fr); }
+.mi-pj .who small { color: var(--taupe); font-size: 12px; }
+.mi-pj .fx, .mi-e .fx { font-size: 12px; margin: 8px 0 0; }
+.mi-pj .fx a, .mi-e .fx a { color: var(--taupe); border-bottom: 1px solid var(--stone); text-decoration: none; }
+#mi-emp-mais { margin-top: 48px; grid-template-columns: repeat(5, 1fr); }
+#mi-emp-mais .mi-e b { color: var(--ink); font-weight: 500; }
+@media (max-width: 1000px) { .mi-pad4 { grid-template-columns: 1fr 1fr; } #mi-emp-mais { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .mi-pad4, #mi-emp-mais { grid-template-columns: 1fr; } }
